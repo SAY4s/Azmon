@@ -330,5 +330,88 @@
       }
     ],
     "date": "2026-12-02T17:57:57.337Z"
+  },
+  {
+    "name": "علی اکبر صالحی",
+    "nationalId": "5089957029",
+    "exam": "dip_user",
+    "score": 1,
+    "total": 14,
+    "percent": 7,
+    "wrong": 1,
+    "unanswered": 12,
+    "answers": [
+      {
+        "question": "کدام گزینه صحیح نیست؟",
+        "selected": "پس از تغییر تصویر کاربر،با Log off و Log on مجدد تصویر تغییر میکند",
+        "correct": "پس از تغییر تصویر کاربر،برای مشاهده آن باید رایانه را راه اندازی مجدد کنید"
+      },
+      {
+        "question": "در پنجره خصوصیات فایل ها کدام گزینه اندازه فایل برروی دیسک را مشخص می کند؟",
+        "selected": "Size on disk",
+        "correct": "Size on disk"
+      },
+      {
+        "question": "کدام ابزار در برنامه نقاشی برای بزرگ نمایی تصویر استفاده می شود؟",
+        "selected": null,
+        "correct": "Magnifier"
+      },
+      {
+        "question": "کلید میان بر ذخیره ی یک فایل در نرم افزارهای متنی چیست؟",
+        "selected": null,
+        "correct": "Ctrl+S"
+      },
+      {
+        "question": "کدام گزینه جزدستگاه های خروجی می یاشد؟",
+        "selected": null,
+        "correct": "PLOTTER"
+      },
+      {
+        "question": "کدام گزینه برای جابه جایی سریع بین حسابهای کاربری استفاده میشود؟",
+        "selected": null,
+        "correct": "Switch User"
+      },
+      {
+        "question": "کدام یک از ویروس های زیر با کپی زدن از خود تولیدمثل کرده و در سیستم پخش میشوند؟",
+        "selected": null,
+        "correct": "Worm"
+      },
+      {
+        "question": "مسیر پوشه جاری در کدام نوار در پنجره ها نمایش داده میشود؟",
+        "selected": null,
+        "correct": "Address Bar"
+      },
+      {
+        "question": "کدام گزینه آیکن ها را بصورت لیست همراه با جزئیات نمایش می دهد؟",
+        "selected": null,
+        "correct": "Details"
+      },
+      {
+        "question": "کدام گزینه جز دستگاه های قابل حمل محسوب نمیشود؟",
+        "selected": null,
+        "correct": "دیسک منطقی"
+      },
+      {
+        "question": "کدام گزینه صحیح است؟",
+        "selected": null,
+        "correct": "با درگ یک فایل به سطل بازیافت،بطور پیش فرض امکان بازیابی آن وجود دارد"
+      },
+      {
+        "question": "کاربر مدیر یا اصلی برنامه چه نام دارد؟",
+        "selected": null,
+        "correct": "Administrator"
+      },
+      {
+        "question": "در نرم افزار Outlook، با استفاده از کدام کلیدها می توان یک نامه ی جدید جهت ارسال ایجاد کرد؟",
+        "selected": null,
+        "correct": "Ctrl+ N"
+      },
+      {
+        "question": "در پنجره ی Format کدام گزینه برای ایجاد برچسب درایو انتخاب می شود؟",
+        "selected": null,
+        "correct": "Volume label"
+      }
+    ],
+    "date": "2026-12-03T07:23:48.257Z"
   }
 ]
