@@ -662,5 +662,88 @@
       }
     ],
     "date": "2026-12-03T09:43:27.938Z"
+  },
+  {
+    "name": "حامد رحیمی",
+    "nationalId": "5940004733",
+    "exam": "dip_user",
+    "score": 13,
+    "total": 14,
+    "percent": 93,
+    "wrong": 1,
+    "unanswered": 0,
+    "answers": [
+      {
+        "question": "کاربرد برنامه Sound Recorder چیست؟",
+        "selected": "تبدیل فرمت صدا",
+        "correct": "ضبط صدا"
+      },
+      {
+        "question": "به بارگزاری فایل برروی اینترنت چه گویند؟",
+        "selected": "Upload",
+        "correct": "Upload"
+      },
+      {
+        "question": "جهت حذف کاراکترهای قبل از مکان نما از کدام کلید استفاده میشود؟",
+        "selected": "Backspace",
+        "correct": "Backspace"
+      },
+      {
+        "question": "کدام دستور برای کپی فایل ها در Dos استفاده میشود؟",
+        "selected": "copy",
+        "correct": "copy"
+      },
+      {
+        "question": "کلید میان بر جهت تغییر نام آیکن ها کدام گزینه می باشد؟",
+        "selected": "F2",
+        "correct": "F2"
+      },
+      {
+        "question": "مسیر پیش فرض ذخیره سازی فایل ها در اکثر نرم افزارها کدام گزینه می باشد؟",
+        "selected": "Documents",
+        "correct": "Documents"
+      },
+      {
+        "question": "کدام دستور زیر برای تنظیم زمان سیستم کاربرد دارد؟",
+        "selected": "Time",
+        "correct": "Time"
+      },
+      {
+        "question": "کدام گزینه پسوند فایل های متنی می باشد؟",
+        "selected": ".txt",
+        "correct": ".txt"
+      },
+      {
+        "question": "به ناحیه بالا و سمت چپ منوی Start که امکان دسترسی سریع به برنامه ها، پوشه ها و فایلها را ایجاد میکند ........... گفته میشود؟",
+        "selected": "لیست برنامه های اخیر",
+        "correct": "لیست برنامه های اخیر"
+      },
+      {
+        "question": "کدام پسوند به موسسات دولتی مربوط است؟",
+        "selected": ".gov",
+        "correct": ".gov"
+      },
+      {
+        "question": "کدام گزینه جهت فشرده سازی اطلاعات کاربرد دارد؟",
+        "selected": "Compressed Folder",
+        "correct": "Compressed Folder"
+      },
+      {
+        "question": "کدام کلید از کلیدهایی است که در بالای صفحه کلید قرار دارد و برای اجرای عملیات خاص و تابعی به کار میرود؟",
+        "selected": "F8",
+        "correct": "F8"
+      },
+      {
+        "question": "جهت مرتب سازی پنجره ها به صورت عمودی یا کاشی عمودی از کدام گزینه استفاده میگردد؟",
+        "selected": "Show Windows Side by Side",
+        "correct": "Show Windows Side by Side"
+      },
+      {
+        "question": "زمان انتظار سیستم بر حسب دقیقه در کدام قسمت محافظ صفحه نمایش تنظیم می شود؟",
+        "selected": "Wait",
+        "correct": "Wait"
+      }
+    ],
+    "date": "2026-12-03T12:10:31.429Z"
   }
 ]
