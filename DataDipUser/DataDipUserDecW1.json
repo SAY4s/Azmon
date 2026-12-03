@@ -828,5 +828,88 @@
       }
     ],
     "date": "2026-12-03T18:42:08.174Z"
+  },
+  {
+    "name": "رضا عسگری",
+    "nationalId": "5909985647",
+    "exam": "dip_user",
+    "score": 14,
+    "total": 14,
+    "percent": 100,
+    "wrong": 0,
+    "unanswered": 0,
+    "answers": [
+      {
+        "question": "کدام گزینه جهت نمایش دائمی تذکرهای برنامه ی فعال در سینی نوار وظیفه می باشد؟",
+        "selected": "Show icon and notification",
+        "correct": "Show icon and notification"
+      },
+      {
+        "question": "در برنامه نقاشی، کلید میان بر جهت بازکردن فایل های دیگر کدام گزینه است؟",
+        "selected": "Ctrl+O",
+        "correct": "Ctrl+O"
+      },
+      {
+        "question": "جهت حذف آیکن ها بصورتی که به صندوق بازیافت منتقل نشود کدام کلید در هنگام حذف باید نگه داشته شود؟",
+        "selected": "Shift",
+        "correct": "Shift"
+      },
+      {
+        "question": "در محیط IE، کاربرد گزینه History چیست؟",
+        "selected": "نمایش تاریخچه سایت های باز شده",
+        "correct": "نمایش تاریخچه سایت های باز شده"
+      },
+      {
+        "question": "به دوبار سریع و پشت سرهم کلیک با دکمه سمت چپ ماوس، ........ میگویند",
+        "selected": "Double Click",
+        "correct": "Double Click"
+      },
+      {
+        "question": "کدام یک از ویروس های زیر با کپی زدن از خود تولیدمثل کرده و در سیستم پخش میشوند؟",
+        "selected": "Worm",
+        "correct": "Worm"
+      },
+      {
+        "question": "جهت سنجاق کردن آیکن یک برنامه به نوار وظیفه با کلیک راست بر روی آن از کدام گزینه میتوان استفاده کرد؟",
+        "selected": "Pin to Taskbar",
+        "correct": "Pin to Taskbar"
+      },
+      {
+        "question": "کدام گزینه تصویر را به اندازه ی صفحه نمایش نشان می دهد و نسبت ابعاد تصویر را حفظ می کند؟",
+        "selected": "Fill",
+        "correct": "Fill"
+      },
+      {
+        "question": "کدام ابزار در برنامه نقاشی برای بزرگ نمایی تصویر استفاده می شود؟",
+        "selected": "Magnifier",
+        "correct": "Magnifier"
+      },
+      {
+        "question": "پسوند فایل های Word pad کدام گزینه می باشد؟",
+        "selected": ".rtf",
+        "correct": ".rtf"
+      },
+      {
+        "question": "کلید میان بر جهت تغییر نام آیکن ها کدام گزینه می باشد؟",
+        "selected": "F2",
+        "correct": "F2"
+      },
+      {
+        "question": "جهت پاکسازی دیسک و حذف فایل های اضافی و موقت از کدام گزینه استفاده می شود؟",
+        "selected": "Disk cleanup",
+        "correct": "Disk cleanup"
+      },
+      {
+        "question": "مسیر پوشه جاری در کدام نوار در پنجره ها نمایش داده میشود؟",
+        "selected": "Address Bar",
+        "correct": "Address Bar"
+      },
+      {
+        "question": "توسط برنامه Task Manager کدام یک از گزینه های زیر امکان پذیر نیست؟",
+        "selected": "مشاهده لیست برنامه های نصب شده",
+        "correct": "مشاهده لیست برنامه های نصب شده"
+      }
+    ],
+    "date": "2026-12-03T18:48:55.947Z"
   }
 ]
