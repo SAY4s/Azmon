@@ -579,5 +579,88 @@
       }
     ],
     "date": "2026-12-03T09:31:27.723Z"
+  },
+  {
+    "name": "بهنام کریمی",
+    "nationalId": "4310299210",
+    "exam": "dip_user",
+    "score": 13,
+    "total": 14,
+    "percent": 93,
+    "wrong": 1,
+    "unanswered": 0,
+    "answers": [
+      {
+        "question": "کدام گزینه تصویر پسزمینه را میکشد تا کل میزکار را بپوشاند و کل تصویر دیده میشود؟",
+        "selected": "Stretch",
+        "correct": "Stretch"
+      },
+      {
+        "question": "کدام گزینه جز دستگاه های خروجی میباشد؟",
+        "selected": "PLOTTER",
+        "correct": "PLOTTER"
+      },
+      {
+        "question": "کلید میان بر گزینه Reply چیست؟",
+        "selected": "Ctrl+R",
+        "correct": "Ctrl+R"
+      },
+      {
+        "question": "کدام گزینه باعث ادامه عملیات چاپ از نقطه توقف میشود؟",
+        "selected": "Resume",
+        "correct": "Resume"
+      },
+      {
+        "question": "کار گزینه Restore files from all users of this computer چیست؟",
+        "selected": "برای بازیابی فایل ها از نسخه های پشتیبان کلیه کاربران این رایانه استفاده میشود",
+        "correct": "برای بازیابی فایل ها از نسخه های پشتیبان کلیه کاربران این رایانه استفاده میشود"
+      },
+      {
+        "question": "کدام یک از انواع ویروس های زیر از طریق صندوق پستی وارد سیستم میشوند؟",
+        "selected": "Email_virus",
+        "correct": "Email_virus"
+      },
+      {
+        "question": "کلید میان بر paste کدام گزینه می باشد؟",
+        "selected": "Ctrl+ V",
+        "correct": "Ctrl+ V"
+      },
+      {
+        "question": "در کدام حالت تصویر روی میزکار را میپوشاند و به دلیل عدم تغییر تناسب تصویر، ممکن است بخش هایی از تصویر دیده نشود؟",
+        "selected": "Fill",
+        "correct": "Fill"
+      },
+      {
+        "question": "کدام گزینه جهت نمایش دائمی تذکرهای برنامه ی فعال در سینی نوار وظیفه می باشد؟",
+        "selected": "Show icon and notification",
+        "correct": "Show icon and notification"
+      },
+      {
+        "question": "در برنامه ی Notepad تیک داشتن کدام گزینه سبب می شود با رسیدن متن به انتهای پنجره متن از ناحیه مورد نظر شکسته شود و به خط بعد منتقل شود؟",
+        "selected": "Word Wrap",
+        "correct": "Word Wrap"
+      },
+      {
+        "question": "کدام ابزار در برنامه نقاشی برای رنگ آمیزی ناحیه های بسته شکل استفاده می شود؟",
+        "selected": "Fill with color",
+        "correct": "Fill with color"
+      },
+      {
+        "question": "کدام گزینه محلی برای نگهداری فایل های موسیقی می باشد؟",
+        "selected": "Music",
+        "correct": "Music"
+      },
+      {
+        "question": "زمانی که اطلاعات پنجره بیشتر از یک صفحه باشد با استفاده از کدام نوار می توان اطلاعات درون پنجره را دید؟",
+        "selected": "Status Bar",
+        "correct": "Scroll Bar"
+      },
+      {
+        "question": "کدام قسمت منوی شروع جهت کمک گرفتن از ویندوز و شناختن قسمت های مختلف آن کاربرد دارد؟",
+        "selected": "Help& support",
+        "correct": "Help& support"
+      }
+    ],
+    "date": "2026-12-03T09:43:27.938Z"
   }
 ]
