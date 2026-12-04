@@ -1,0 +1,85 @@
+[
+  {
+    "name": "زهرا حسینی",
+    "nationalId": "4311049811",
+    "exam": "dip_typing",
+    "score": 0,
+    "total": 14,
+    "percent": 0,
+    "wrong": 0,
+    "unanswered": 14,
+    "answers": [
+      {
+        "question": "با کدام گزینه میتوان مشخصات و ویژگیهای یک جدول را مشاهده کرد؟",
+        "selected": null,
+        "correct": "Properties"
+      },
+      {
+        "question": "از کدام گزینه برای تعیین نحوه ی نمایش و قالب بندی شماره ها استفاده میشود؟",
+        "selected": null,
+        "correct": "Number Format"
+      },
+      {
+        "question": "برای چسباندن همه اطلاعات موجود در حافظه موقت به نقطه ی جاری از کدام گزینه میتوان استفاده کرد؟",
+        "selected": null,
+        "correct": "Paste All"
+      },
+      {
+        "question": "برای اعمال تورفتگی به سطرهای دوم به بعد یک پاراگراف کدام گزینه مناسب است؟",
+        "selected": null,
+        "correct": "Hanging Indent"
+      },
+      {
+        "question": "برای شکستگی متن در اطراف یک تصویر از کدام گزینه استفاده می شود؟",
+        "selected": null,
+        "correct": "Wrap Text"
+      },
+      {
+        "question": "با کدام گزینه یا ابزار می توان فاصله ی بین خطوط را تنظیم کرد؟",
+        "selected": null,
+        "correct": "Line Spacing"
+      },
+      {
+        "question": "کدام گزینه جهت درج یا ایجاد یک صفحه خالی کاربرد دارد؟",
+        "selected": null,
+        "correct": "Blank Page"
+      },
+      {
+        "question": "برای ایجاد سرصفحه و پاصفحه ی مشترک برای تمام صفحه های سند کدام گزینه مناسب است؟",
+        "selected": null,
+        "correct": "Header & Footer"
+      },
+      {
+        "question": "کدام ابزار سبب پاک شدن فرمت انتخاب شده برای متن میشود؟",
+        "selected": null,
+        "correct": "Clear Formating"
+      },
+      {
+        "question": "کلید میانبر جهت اریب یا کج کردن متن کدام گزینه است؟",
+        "selected": null,
+        "correct": "Ctrl + I"
+      },
+      {
+        "question": "انتخاب کدام گزینه سبب میشود تا متن از هر دو جهت عمودی و افقی در وسط سلول قرار گیرد؟",
+        "selected": null,
+        "correct": "Align Center"
+      },
+      {
+        "question": "با فشردن کدام کلیدها می توان به اولین صفحه فایل یا سند رفت؟",
+        "selected": null,
+        "correct": "Ctrl + Home"
+      },
+      {
+        "question": "کدام گزینه یک سطر به بالای سطر انتخاب شده اضافه می کند",
+        "selected": null,
+        "correct": "Insert Rows Above"
+      },
+      {
+        "question": "برای ایجاد سبکهای عادی از کدام گزینه باید استفاده کرد؟",
+        "selected": null,
+        "correct": "Normal"
+      }
+    ],
+    "date": "2026-12-04T18:59:16.596Z"
+  }
+]
