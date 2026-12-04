@@ -1824,5 +1824,88 @@
       }
     ],
     "date": "2026-12-04T14:03:55.213Z"
+  },
+  {
+    "name": "هانیه موسوی",
+    "nationalId": "4311497539",
+    "exam": "dip_user",
+    "score": 5,
+    "total": 14,
+    "percent": 36,
+    "wrong": 9,
+    "unanswered": 0,
+    "answers": [
+      {
+        "question": "کلید میان بر paste کدام گزینه می باشد؟",
+        "selected": "Ctrl+ P",
+        "correct": "Ctrl+ V"
+      },
+      {
+        "question": "کدام گزینه جهت نمایش دائمی تذکرهای برنامه ی فعال در سینی نوار وظیفه می باشد؟",
+        "selected": "Show icon and notification",
+        "correct": "Show icon and notification"
+      },
+      {
+        "question": "پسوند فایل های پشتیبان کدام گزینه می باشد؟",
+        "selected": ".tmp",
+        "correct": ".bkf"
+      },
+      {
+        "question": "در پنجره ی Format کدام گزینه برای ایجاد برچسب درایو انتخاب می شود؟",
+        "selected": "Quick Format",
+        "correct": "Volume label"
+      },
+      {
+        "question": "کلید میان بر برای چاپ یک فایل چیست؟",
+        "selected": "Ctrl+ S",
+        "correct": "Ctrl+ P"
+      },
+      {
+        "question": "کدام گزینه در کادر Font ،در نرم افزار Notepad ،باعث ضخیم نوشتن متن ها میشود؟",
+        "selected": "Bold",
+        "correct": "Bold"
+      },
+      {
+        "question": "کدام گزینه یک کلید تابعی است؟",
+        "selected": "Alt",
+        "correct": "F10"
+      },
+      {
+        "question": "کلید میان بر ذخیره ی یک فایل در نرم افزارهای متنی چیست؟",
+        "selected": "Ctrl+P",
+        "correct": "Ctrl+S"
+      },
+      {
+        "question": "میانبر برنامه ها در کدام پوشه قرار گیرد که هنگام بالا آمدن سیستم به طور خودکار اجرا شود؟",
+        "selected": "Startup",
+        "correct": "Startup"
+      },
+      {
+        "question": "کلید میان بر گزینه Reply چیست؟",
+        "selected": "Ctrl+R",
+        "correct": "Ctrl+R"
+      },
+      {
+        "question": "به مجموعه دستورالعمل ها و عملیاتی که برروی داده صورت می گیرد تا نتیجه مورد نظرکاربر حاصل شود؟",
+        "selected": "Data",
+        "correct": "Process"
+      },
+      {
+        "question": "کدام گزینه جهت بیشینه کردن پنجره ها است؟",
+        "selected": "Close",
+        "correct": "Maximize"
+      },
+      {
+        "question": "جهت لغو فرمان و بستن کادرهای محاورهای از کدام کلید میتوان استفاده کرد؟",
+        "selected": "Enter",
+        "correct": "Esc"
+      },
+      {
+        "question": "کدام گزینه برای نمایش ابزارک های ویندوز کاربرد دارد؟",
+        "selected": "Show Desktop gadgets",
+        "correct": "Show Desktop gadgets"
+      }
+    ],
+    "date": "2026-12-04T15:17:02.381Z"
   }
 ]
