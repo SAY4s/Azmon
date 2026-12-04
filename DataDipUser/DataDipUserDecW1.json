@@ -2322,5 +2322,88 @@
       }
     ],
     "date": "2026-12-04T17:30:42.383Z"
+  },
+  {
+    "name": "زهرا حسینی",
+    "nationalId": "4311049811",
+    "exam": "dip_user",
+    "score": 13,
+    "total": 14,
+    "percent": 93,
+    "wrong": 1,
+    "unanswered": 0,
+    "answers": [
+      {
+        "question": "کدام یک از موارد زیر برای نام یک پوشه مجاز است؟",
+        "selected": "pbn.exe",
+        "correct": "pbn.exe"
+      },
+      {
+        "question": "کدام گزینه برای نمایش ابزارک های ویندوز کاربرد دارد؟",
+        "selected": "Show Desktop gadgets",
+        "correct": "Show Desktop gadgets"
+      },
+      {
+        "question": "کدام دستور زیر برای تنظیم زمان سیستم کاربرد دارد؟",
+        "selected": "Time",
+        "correct": "Time"
+      },
+      {
+        "question": "به دریافت فایل از اینترنت چه می گویند؟",
+        "selected": "Download",
+        "correct": "Download"
+      },
+      {
+        "question": "کدام گزینه پنجره ها را به صورت افقی یا کاشی افقی مرتب می کند؟",
+        "selected": "Show Windows Stacked",
+        "correct": "Show Windows Stacked"
+      },
+      {
+        "question": "در پنجره ی Format کدام گزینه برای ایجاد برچسب درایو انتخاب می شود؟",
+        "selected": "Volume label",
+        "correct": "Volume label"
+      },
+      {
+        "question": "کدام گزینه جز دستگاه های قابل حمل محسوب نمیشود؟",
+        "selected": "دیسک منطقی",
+        "correct": "دیسک منطقی"
+      },
+      {
+        "question": "محل نگهداری نامه های ارسال نشده یا نیمه کاره کدام گزینه است؟",
+        "selected": "Drafts",
+        "correct": "Drafts"
+      },
+      {
+        "question": "در پنجره خصوصیات فایل ها کدام گزینه اندازه فایل برروی دیسک را مشخص می کند؟",
+        "selected": "Size on disk",
+        "correct": "Size on disk"
+      },
+      {
+        "question": "صفحات وب با چه پسوند هایی ذخیره می شوند؟",
+        "selected": ".xml",
+        "correct": ".htm"
+      },
+      {
+        "question": "کدام کلید از کلیدهایی است که در بالای صفحه کلید قرار دارد و برای اجرای عملیات خاص و تابعی به کار میرود؟",
+        "selected": "F8",
+        "correct": "F8"
+      },
+      {
+        "question": "کلید میانبر برای نمایش پنجره Help and support چیست؟",
+        "selected": "F1",
+        "correct": "F1"
+      },
+      {
+        "question": "کدام گزینه آیکن ها را بصورت لیست همراه با جزئیات نمایش می دهد؟",
+        "selected": "Details",
+        "correct": "Details"
+      },
+      {
+        "question": "کدام گزینه در کادر Font ،در نرم افزار Notepad ،باعث ضخیم نوشتن متن ها میشود؟",
+        "selected": "Bold",
+        "correct": "Bold"
+      }
+    ],
+    "date": "2026-12-04T17:42:37.070Z"
   }
 ]
