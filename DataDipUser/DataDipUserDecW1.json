@@ -1326,5 +1326,88 @@
       }
     ],
     "date": "2026-12-04T13:24:44.467Z"
+  },
+  {
+    "name": "عباس آلبوغبیش",
+    "nationalId": "1810767237",
+    "exam": "dip_user",
+    "score": 3,
+    "total": 14,
+    "percent": 21,
+    "wrong": 11,
+    "unanswered": 0,
+    "answers": [
+      {
+        "question": "کدام گزینه یک کلید تابعی است؟",
+        "selected": "Ctrl",
+        "correct": "F10"
+      },
+      {
+        "question": "کدام گزینه صحیح است؟",
+        "selected": "سطل بازیافت تنها فایل های پاک شده با Delete را نگه میدارد",
+        "correct": "با درگ یک فایل به سطل بازیافت،بطور پیش فرض امکان بازیابی آن وجود دارد"
+      },
+      {
+        "question": "کدام گزینه یکی از راههای مقابله با برنامه های مخرب می باشد؟",
+        "selected": "اجتناب از دانلود فایل از سایت های غیر معتبر",
+        "correct": "نصب و به روزرسانی نرم افزارهای ضدویروس"
+      },
+      {
+        "question": "دستور پاک سازی صفحه ورودی Dos چیست؟",
+        "selected": "CLS",
+        "correct": "CLS"
+      },
+      {
+        "question": "کدام گزینه جهت بیشینه کردن پنجره ها است؟",
+        "selected": "Maximize",
+        "correct": "Maximize"
+      },
+      {
+        "question": "کدام یک از کلیدهای زیر یک کلید ترکیبی می باشد؟",
+        "selected": "Shift",
+        "correct": "Shift"
+      },
+      {
+        "question": "کدام کلید از کلیدهایی است که در بالای صفحه کلید قرار دارد و برای اجرای عملیات خاص و تابعی به کار میرود؟",
+        "selected": "Shift",
+        "correct": "F8"
+      },
+      {
+        "question": "کدام دستور در Run برای اجرای ماشین حساب استفاده می شود؟",
+        "selected": "Math",
+        "correct": "Calc"
+      },
+      {
+        "question": "جهت پاکسازی دیسک و حذف فایل های اضافی و موقت از کدام گزینه استفاده می شود؟",
+        "selected": "Disk defragmenter",
+        "correct": "Disk cleanup"
+      },
+      {
+        "question": "میانبر برنامه ها در کدام پوشه قرار گیرد که هنگام بالا آمدن سیستم به طور خودکار اجرا شود؟",
+        "selected": "Program Files",
+        "correct": "Startup"
+      },
+      {
+        "question": "کدام گزینه جهت نمایش دائمی تذکرهای برنامه ی فعال در سینی نوار وظیفه می باشد؟",
+        "selected": "Hide icon and notifications",
+        "correct": "Show icon and notification"
+      },
+      {
+        "question": "در برنامه ی Notepad تیک داشتن کدام گزینه سبب می شود با رسیدن متن به انتهای پنجره متن از ناحیه مورد نظر شکسته شود و به خط بعد منتقل شود؟",
+        "selected": "Font",
+        "correct": "Word Wrap"
+      },
+      {
+        "question": "کدام گزینه پنجره های باز روی میزکار را به صورت آبشاری مرتب میکند؟",
+        "selected": "Show desktop",
+        "correct": "Cascade Windows"
+      },
+      {
+        "question": "مسیر پوشه جاری در کدام نوار در پنجره ها نمایش داده میشود؟",
+        "selected": "Title Bar",
+        "correct": "Address Bar"
+      }
+    ],
+    "date": "2026-12-04T13:30:43.670Z"
   }
 ]
