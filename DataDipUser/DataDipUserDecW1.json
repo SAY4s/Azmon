@@ -2737,5 +2737,88 @@
       }
     ],
     "date": "2026-12-04T20:30:06.945Z"
+  },
+  {
+    "name": "ابوالفضل بوکانیان",
+    "nationalId": "4311232446",
+    "exam": "dip_user",
+    "score": 4,
+    "total": 14,
+    "percent": 29,
+    "wrong": 10,
+    "unanswered": 0,
+    "answers": [
+      {
+        "question": "کدام دستگاه برای برقراری ارتباط بین دو کامپیوتر کاربرد دارد؟",
+        "selected": "مودم",
+        "correct": "گزینه 1 و 2"
+      },
+      {
+        "question": "کدام دستور در Run برنامه ی مرکز کنترل را باز می کند؟",
+        "selected": "Control Panel",
+        "correct": "Control"
+      },
+      {
+        "question": "کلید میان بر گزینه Cut کدام گزینه است؟",
+        "selected": "Ctrl+V",
+        "correct": "Ctrl+X"
+      },
+      {
+        "question": "توسط برنامه Task Manager کدام یک از گزینه های زیر امکان پذیر نیست؟",
+        "selected": "مشاهده فرآیندهای در حال اجرا",
+        "correct": "مشاهده لیست برنامه های نصب شده"
+      },
+      {
+        "question": "جهت خالی نمودن صندوق بازیافت به صورت یکجا از کدام گزینه می توان استفاده نمود؟",
+        "selected": "Delete",
+        "correct": "Empty Recycle Bin"
+      },
+      {
+        "question": "کدام گزینه صحیح است؟",
+        "selected": "با درگ یک فایل به سطل بازیافت،فایل بلافاصله حذف می شود",
+        "correct": "با درگ یک فایل به سطل بازیافت،بطور پیش فرض امکان بازیابی آن وجود دارد"
+      },
+      {
+        "question": "محل نگهداری نامه های ارسال نشده یا نیمه کاره کدام گزینه است؟",
+        "selected": "Sent Items",
+        "correct": "Drafts"
+      },
+      {
+        "question": "تمامی برنامه های قابل اجرا و نصب شده ی ویندوز و کاربر داخل کدام قسمت منوی Start است؟",
+        "selected": "Recent Items",
+        "correct": "All Programs"
+      },
+      {
+        "question": "نشانه و سمبلهای روی میزکار چه نام دارند؟",
+        "selected": "Icon",
+        "correct": "Icon"
+      },
+      {
+        "question": "در ارسال یک نامه اینترنتی،کدام ستون دربرگیرنده موضوع نامه است؟",
+        "selected": "Subject",
+        "correct": "Subject"
+      },
+      {
+        "question": "به بارگزاری فایل برروی اینترنت چه گویند؟",
+        "selected": "Upload",
+        "correct": "Upload"
+      },
+      {
+        "question": "کلید میانبر برای نمایش پنجره Help and support چیست؟",
+        "selected": "F5",
+        "correct": "F1"
+      },
+      {
+        "question": "کدام گزینه یکی از انواع حافظه های اصلی است؟",
+        "selected": "RAM",
+        "correct": "RAM"
+      },
+      {
+        "question": "جهت پاکسازی دیسک و حذف فایل های اضافی و موقت از کدام گزینه استفاده می شود؟",
+        "selected": "Format",
+        "correct": "Disk cleanup"
+      }
+    ],
+    "date": "2026-12-05T07:54:17.752Z"
   }
 ]
