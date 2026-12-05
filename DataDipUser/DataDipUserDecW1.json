@@ -3152,5 +3152,88 @@
       }
     ],
     "date": "2026-12-05T10:03:26.099Z"
+  },
+  {
+    "name": "مهناز مظفری",
+    "nationalId": "4324637911",
+    "exam": "dip_user",
+    "score": 8,
+    "total": 14,
+    "percent": 57,
+    "wrong": 6,
+    "unanswered": 0,
+    "answers": [
+      {
+        "question": "کدام یک از انواع ویروس های زیر از طریق صندوق پستی وارد سیستم میشوند؟",
+        "selected": "Email_virus",
+        "correct": "Email_virus"
+      },
+      {
+        "question": "کدام گزینه عبارتهای مورد جستجو را با \"یا\" پیوند میدهد؟",
+        "selected": "OR",
+        "correct": "OR"
+      },
+      {
+        "question": "کدام گزینه برای نمایش ابزارک های ویندوز کاربرد دارد؟",
+        "selected": "Show desktop",
+        "correct": "Show Desktop gadgets"
+      },
+      {
+        "question": "کدام گزینه از وظایف سیستم عامل نمیباشد؟",
+        "selected": "ویروس یابی سیستم",
+        "correct": "ویروس یابی سیستم"
+      },
+      {
+        "question": "کدام گزینه در کادر Font ،در نرم افزار Notepad ،باعث ضخیم نوشتن متن ها میشود؟",
+        "selected": "Bold",
+        "correct": "Bold"
+      },
+      {
+        "question": "کدام گزینه تصویر پسزمینه را میکشد تا کل میزکار را بپوشاند و کل تصویر دیده میشود؟",
+        "selected": "Fit",
+        "correct": "Stretch"
+      },
+      {
+        "question": "جهت پاکسازی دیسک و حذف فایل های اضافی و موقت از کدام گزینه استفاده می شود؟",
+        "selected": "Disk cleanup",
+        "correct": "Disk cleanup"
+      },
+      {
+        "question": "کدام دستور زیر برای تنظیم زمان سیستم کاربرد دارد؟",
+        "selected": "Clock",
+        "correct": "Time"
+      },
+      {
+        "question": "کدام بخش از یک پنجره، اطلاعاتی راجع به آیتم انتخاب شده را نمایش میدهد؟",
+        "selected": "پانل جزئیات",
+        "correct": "پانل جزئیات"
+      },
+      {
+        "question": "کدام گزینه آیکن ها را بصورت لیست همراه با جزئیات نمایش می دهد؟",
+        "selected": "Tiles",
+        "correct": "Details"
+      },
+      {
+        "question": "مسیر پیش فرض ذخیره سازی فایل ها در اکثر نرم افزارها کدام گزینه می باشد؟",
+        "selected": "Desktop",
+        "correct": "Documents"
+      },
+      {
+        "question": "در پنجره مدیریت برنامه کدام زبانه برای برنامه های در حال اجرا است ؟",
+        "selected": "Services",
+        "correct": "Applications"
+      },
+      {
+        "question": "جهت سنجاق کردن آیکن یک برنامه به نوار وظیفه با کلیک راست بر روی آن از کدام گزینه میتوان استفاده کرد؟",
+        "selected": "Pin to Taskbar",
+        "correct": "Pin to Taskbar"
+      },
+      {
+        "question": "به دوبار سریع و پشت سرهم کلیک با دکمه سمت چپ ماوس، ........ میگویند",
+        "selected": "Double Click",
+        "correct": "Double Click"
+      }
+    ],
+    "date": "2026-12-05T10:20:00.972Z"
   }
 ]
