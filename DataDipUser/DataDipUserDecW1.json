@@ -4646,5 +4646,88 @@
       }
     ],
     "date": "2026-12-05T19:50:08.968Z"
+  },
+  {
+    "name": "مهناز مظفری",
+    "nationalId": "4324637911",
+    "exam": "dip_user",
+    "score": 6,
+    "total": 14,
+    "percent": 43,
+    "wrong": 8,
+    "unanswered": 0,
+    "answers": [
+      {
+        "question": "کدام گزینه در خصوصیات درایو، فضای استفاده شده ی درایو را نمایش می دهد؟",
+        "selected": "File System",
+        "correct": "Used Space"
+      },
+      {
+        "question": "به مجموعه دستورالعمل ها و عملیاتی که برروی داده صورت می گیرد تا نتیجه مورد نظرکاربر حاصل شود؟",
+        "selected": "Data",
+        "correct": "Process"
+      },
+      {
+        "question": "کلید میان بر برای چاپ یک فایل چیست؟",
+        "selected": "Ctrl+ P",
+        "correct": "Ctrl+ P"
+      },
+      {
+        "question": "کدام سوئیچ در فرمان Dir ،باعث نمایش اطلاعات به صورت صفحه به صفحه میشود؟",
+        "selected": "/p",
+        "correct": "/p"
+      },
+      {
+        "question": "کاربرد برنامه Disk Defragmenter چیست؟",
+        "selected": "پاکسازی فضای سخت",
+        "correct": "یکپارچه سازی فضای سخت"
+      },
+      {
+        "question": "کدام گزینه تصویر پسزمینه را میکشد تا کل میزکار را بپوشاند و کل تصویر دیده میشود؟",
+        "selected": "Tile",
+        "correct": "Stretch"
+      },
+      {
+        "question": "جایگاه ذخیره سازی اطلاعات حذف شده به طور موقت، در کدام قسمت است؟",
+        "selected": "Recycle Bin",
+        "correct": "Recycle Bin"
+      },
+      {
+        "question": "کدام پسوند به موسسات دولتی مربوط است؟",
+        "selected": ".gov",
+        "correct": ".gov"
+      },
+      {
+        "question": "محل نگهداری نامه های ارسال نشده یا نیمه کاره کدام گزینه است؟",
+        "selected": "Inbox",
+        "correct": "Drafts"
+      },
+      {
+        "question": "کار گزینه ی Rename چیست؟",
+        "selected": "تغییر نام یک فایل یا پوشه",
+        "correct": "تغییر نام یک فایل یا پوشه"
+      },
+      {
+        "question": "کلید میان بر گزینه Reply چیست؟",
+        "selected": "Ctrl+R",
+        "correct": "Ctrl+R"
+      },
+      {
+        "question": "جهت حذف آیکن ها بصورتی که به صندوق بازیافت منتقل نشود کدام کلید در هنگام حذف باید نگه داشته شود؟",
+        "selected": "Ctrl",
+        "correct": "Shift"
+      },
+      {
+        "question": "فایل wav چه نوع فایلی محسوب میشود؟",
+        "selected": "فایل فشرده",
+        "correct": "فایل صوتی"
+      },
+      {
+        "question": "کدام گزینه از متداول ترین دستگاههای ورودی است که برای واردکردن داده ها و دستورات به رایانه استفاده می شود؟",
+        "selected": "Scanner",
+        "correct": "Keyboard"
+      }
+    ],
+    "date": "2026-12-05T20:37:19.215Z"
   }
 ]
