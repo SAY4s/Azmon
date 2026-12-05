@@ -3650,5 +3650,88 @@
       }
     ],
     "date": "2026-12-05T16:26:42.319Z"
+  },
+  {
+    "name": "رضا عسگری",
+    "nationalId": "5909985647",
+    "exam": "dip_user",
+    "score": 13,
+    "total": 14,
+    "percent": 93,
+    "wrong": 1,
+    "unanswered": 0,
+    "answers": [
+      {
+        "question": "کدام گزینه در کادر Font ،در نرم افزار Notepad ،باعث ضخیم نوشتن متن ها میشود؟",
+        "selected": "Bold",
+        "correct": "Bold"
+      },
+      {
+        "question": "جهت سنجاق کردن آیکن یک برنامه به نوار وظیفه با کلیک راست بر روی آن از کدام گزینه میتوان استفاده کرد؟",
+        "selected": "Pin to Taskbar",
+        "correct": "Pin to Taskbar"
+      },
+      {
+        "question": "کدام گزینه یکی از راههای مقابله با برنامه های مخرب می باشد؟",
+        "selected": "عدم بازکردن ایمیل های ناشناس",
+        "correct": "نصب و به روزرسانی نرم افزارهای ضدویروس"
+      },
+      {
+        "question": "کدام گزینه یکی از انواع حافظه های اصلی است؟",
+        "selected": "RAM",
+        "correct": "RAM"
+      },
+      {
+        "question": "کدام دستور در Run برای اجرای برنامه ی Paint استفاده می شود؟",
+        "selected": "Mspaint",
+        "correct": "Mspaint"
+      },
+      {
+        "question": "کدام پسوند به موسسات دولتی مربوط است؟",
+        "selected": ".gov",
+        "correct": ".gov"
+      },
+      {
+        "question": "کدام گزینه در کادر Font ،در نرم افزار Notepad ،باعث ضخیم نوشتن متن ها میشود؟",
+        "selected": "Bold",
+        "correct": "Bold"
+      },
+      {
+        "question": "مسیر پوشه جاری در کدام نوار در پنجره ها نمایش داده میشود؟",
+        "selected": "Address Bar",
+        "correct": "Address Bar"
+      },
+      {
+        "question": "کار کلید Enter چیست؟",
+        "selected": "اجرای فرمان ها و ورود اطلاعات",
+        "correct": "اجرای فرمان ها و ورود اطلاعات"
+      },
+      {
+        "question": "کدام دستور در Run برای اجرای ماشین حساب استفاده می شود؟",
+        "selected": "Calc",
+        "correct": "Calc"
+      },
+      {
+        "question": "کدام گزینه جهت تنظیم محافظ صفحه نمایش کاربرد دارد؟",
+        "selected": "Screen Saver",
+        "correct": "Screen Saver"
+      },
+      {
+        "question": "به مجموعه دستورالعمل ها و عملیاتی که برروی داده صورت می گیرد تا نتیجه مورد نظرکاربر حاصل شود؟",
+        "selected": "Process",
+        "correct": "Process"
+      },
+      {
+        "question": "کدام یک از موارد زیر برای نام یک پوشه مجاز است؟",
+        "selected": "pbn.exe",
+        "correct": "pbn.exe"
+      },
+      {
+        "question": "کدام ابزار در نقاشی جهت تایپ متن استفاده می شود؟",
+        "selected": "Text",
+        "correct": "Text"
+      }
+    ],
+    "date": "2026-12-05T16:41:58.409Z"
   }
 ]
