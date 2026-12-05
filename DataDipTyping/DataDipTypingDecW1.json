@@ -81,5 +81,88 @@
       }
     ],
     "date": "2026-12-04T18:59:16.596Z"
+  },
+  {
+    "name": "ابوالفضل بوکانیان",
+    "nationalId": "4311232446",
+    "exam": "dip_typing",
+    "score": 0,
+    "total": 14,
+    "percent": 0,
+    "wrong": 0,
+    "unanswered": 14,
+    "answers": [
+      {
+        "question": "برای درج شماره صفحه از کدام گزینه می توان استفاده کرد؟",
+        "selected": null,
+        "correct": "Page Number"
+      },
+      {
+        "question": "کدام گزینه یک سطر به بالای سطر انتخاب شده اضافه می کند",
+        "selected": null,
+        "correct": "Insert Rows Above"
+      },
+      {
+        "question": "کدام گزینه سبب قرینه عمودی شکل می شود؟",
+        "selected": null,
+        "correct": "Flip Vertical"
+      },
+      {
+        "question": "برای حذف تمام Tabها از کدام دکمه استفاده می شود؟",
+        "selected": null,
+        "correct": "Clear All"
+      },
+      {
+        "question": "کدام یک از قابلیت های زیر در Word وجود دارد؟",
+        "selected": null,
+        "correct": "همه موارد (تایپ، جدول، رسم شکل، فرمول نویسی)"
+      },
+      {
+        "question": "کدام گزینه برای تعیین و تغییر رنگ خطوط جدول مناسب است؟",
+        "selected": null,
+        "correct": "Pen Color"
+      },
+      {
+        "question": "برای فقط خواندنی کردن یک فایل کدام گزینه کاربرد دارد؟",
+        "selected": null,
+        "correct": "Read only"
+      },
+      {
+        "question": "کدام یک از روشهای زیر برای انتخاب کل جدول صحیح است؟",
+        "selected": null,
+        "correct": "گزینه 2 و 3)"
+      },
+      {
+        "question": "برای ایجاد سرصفحه و پاصفحه ی مشترک برای تمام صفحه های سند کدام گزینه مناسب است؟",
+        "selected": null,
+        "correct": "Header & Footer"
+      },
+      {
+        "question": "کدام دستور ستونها را حذف می کند؟",
+        "selected": null,
+        "correct": "Delete Columns"
+      },
+      {
+        "question": "نام فایل جاری در کدام بخش از پنجره ی Word دیده میشود؟",
+        "selected": null,
+        "correct": "نوار عنوان"
+      },
+      {
+        "question": "کدام گزینه جهت چرخش اشکال کاربرد دارد؟",
+        "selected": null,
+        "correct": "Rotate"
+      },
+      {
+        "question": "با فشردن کدام دکمه مکان نما به انتهای سطر منتقل میشود؟",
+        "selected": null,
+        "correct": "End"
+      },
+      {
+        "question": "برای درج ستون یا ستونها در سمت چپ ستون جاری در یک جدول از کدام گزینه استفاده میشود؟",
+        "selected": null,
+        "correct": "Insert Left"
+      }
+    ],
+    "date": "2026-12-05T08:07:59.028Z"
   }
 ]
