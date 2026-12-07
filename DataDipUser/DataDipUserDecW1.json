@@ -6721,5 +6721,88 @@
       }
     ],
     "date": "2026-12-07T12:10:04.954Z"
+  },
+  {
+    "name": "رضا عسگری",
+    "nationalId": "5909985647",
+    "exam": "dip_user",
+    "score": 14,
+    "total": 14,
+    "percent": 100,
+    "wrong": 0,
+    "unanswered": 0,
+    "answers": [
+      {
+        "question": "کدام بخش از یک پنجره، اطلاعاتی راجع به آیتم انتخاب شده را نمایش میدهد؟",
+        "selected": "پانل جزئیات",
+        "correct": "پانل جزئیات"
+      },
+      {
+        "question": "کار ابزار Rotate در برنامه Paint چیست؟",
+        "selected": "چرخاندن تمام یا بخشی از تصویر",
+        "correct": "چرخاندن تمام یا بخشی از تصویر"
+      },
+      {
+        "question": "کدام گزینه جهت نمایش دائمی تذکرهای برنامه ی فعال در سینی نوار وظیفه می باشد؟",
+        "selected": "Show icon and notification",
+        "correct": "Show icon and notification"
+      },
+      {
+        "question": "پسوند فایل های پشتیبان کدام گزینه می باشد؟",
+        "selected": ".bkf",
+        "correct": ".bkf"
+      },
+      {
+        "question": "کدام گزینه تصویر پسزمینه را میکشد تا کل میزکار را بپوشاند و کل تصویر دیده میشود؟",
+        "selected": "Stretch",
+        "correct": "Stretch"
+      },
+      {
+        "question": "علامت تیک کنار نام چاپگر به چه معنی است؟",
+        "selected": "چاپگر پیشفرض است",
+        "correct": "چاپگر پیشفرض است"
+      },
+      {
+        "question": "کلید میان بر گزینه Cut کدام گزینه است؟",
+        "selected": "Ctrl+X",
+        "correct": "Ctrl+X"
+      },
+      {
+        "question": "در برنامه ی Player Media Windows کدام دکمه جهت فعال یا غیرفعال کردن حالت تکرار است؟",
+        "selected": "Repeat",
+        "correct": "Repeat"
+      },
+      {
+        "question": "کدام گزینه جهت فشرده سازی اطلاعات کاربرد دارد؟",
+        "selected": "Compressed Folder",
+        "correct": "Compressed Folder"
+      },
+      {
+        "question": "تمامی برنامه های قابل اجرا و نصب شده ی ویندوز و کاربر داخل کدام قسمت منوی Start است؟",
+        "selected": "All Programs",
+        "correct": "All Programs"
+      },
+      {
+        "question": "مسیر پوشه جاری در کدام نوار در پنجره ها نمایش داده میشود؟",
+        "selected": "Address Bar",
+        "correct": "Address Bar"
+      },
+      {
+        "question": "کدام گزینه برای جابه جایی سریع بین حسابهای کاربری استفاده میشود؟",
+        "selected": "Switch User",
+        "correct": "Switch User"
+      },
+      {
+        "question": "توسط برنامه Task Manager کدام یک از گزینه های زیر امکان پذیر نیست؟",
+        "selected": "مشاهده لیست برنامه های نصب شده",
+        "correct": "مشاهده لیست برنامه های نصب شده"
+      },
+      {
+        "question": "کدام گزینه یک کلید تابعی است؟",
+        "selected": "F10",
+        "correct": "F10"
+      }
+    ],
+    "date": "2026-12-07T15:37:54.199Z"
   }
 ]
