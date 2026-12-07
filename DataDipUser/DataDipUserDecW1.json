@@ -6306,5 +6306,88 @@
       }
     ],
     "date": "2026-12-07T07:56:40.573Z"
+  },
+  {
+    "name": "فائزه داداشی",
+    "nationalId": "4312151679",
+    "exam": "dip_user",
+    "score": 13,
+    "total": 14,
+    "percent": 93,
+    "wrong": 1,
+    "unanswered": 0,
+    "answers": [
+      {
+        "question": "کدام گزینه تصویر را به اندازه ی صفحه نمایش نشان می دهد و نسبت ابعاد تصویر را حفظ می کند؟",
+        "selected": "Stretch",
+        "correct": "Fill"
+      },
+      {
+        "question": "جهت حذف کاراکترهای قبل از مکان نما از کدام کلید استفاده میشود؟",
+        "selected": "Backspace",
+        "correct": "Backspace"
+      },
+      {
+        "question": "به دریافت فایل از اینترنت چه می گویند؟",
+        "selected": "Download",
+        "correct": "Download"
+      },
+      {
+        "question": "کدام نوار ابزار، امکان تغییر زبان را به کار میدهد؟",
+        "selected": "Language Bar",
+        "correct": "Language Bar"
+      },
+      {
+        "question": "به بارگزاری فایل برروی اینترنت چه گویند؟",
+        "selected": "Upload",
+        "correct": "Upload"
+      },
+      {
+        "question": "کار گزینه ی Auto_hide the taskbar ،در کادر خصوصیات نوار وظیفه چیست؟",
+        "selected": "باعث پنهان شدن نوار وظیفه میشود",
+        "correct": "باعث پنهان شدن نوار وظیفه میشود"
+      },
+      {
+        "question": "وجود علامت پیکان کوچک کنار یک آیکن، نشانه چیست؟",
+        "selected": "آیکن میانبر",
+        "correct": "آیکن میانبر"
+      },
+      {
+        "question": "وجود کدام کاراکتر در جلوی عبارت مورد جستجو باعث میشود که همه ی عبارتها به جز عبارت مورد جستجو بررسی شوند؟",
+        "selected": "-",
+        "correct": "-"
+      },
+      {
+        "question": "کدام گزینه جز دستگاه های قابل حمل محسوب نمیشود؟",
+        "selected": "دیسک منطقی",
+        "correct": "دیسک منطقی"
+      },
+      {
+        "question": "کدام گزینه از متداول ترین دستگاههای ورودی است که برای واردکردن داده ها و دستورات به رایانه استفاده می شود؟",
+        "selected": "Keyboard",
+        "correct": "Keyboard"
+      },
+      {
+        "question": "جهت سنجاق کردن آیکن یک برنامه به نوار وظیفه با کلیک راست بر روی آن از کدام گزینه میتوان استفاده کرد؟",
+        "selected": "Pin to Taskbar",
+        "correct": "Pin to Taskbar"
+      },
+      {
+        "question": "دستور پاک سازی صفحه ورودی Dos چیست؟",
+        "selected": "CLS",
+        "correct": "CLS"
+      },
+      {
+        "question": "پسوند فایل های پشتیبان کدام گزینه می باشد؟",
+        "selected": ".bkf",
+        "correct": ".bkf"
+      },
+      {
+        "question": "کدام گزینه پنجره ها را به صورت افقی یا کاشی افقی مرتب می کند؟",
+        "selected": "Show Windows Stacked",
+        "correct": "Show Windows Stacked"
+      }
+    ],
+    "date": "2026-12-07T08:17:47.055Z"
   }
 ]
