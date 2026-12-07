@@ -6555,5 +6555,88 @@
       }
     ],
     "date": "2026-12-07T10:38:16.406Z"
+  },
+  {
+    "name": "مهناز مظفری",
+    "nationalId": "4324637911",
+    "exam": "dip_user",
+    "score": 9,
+    "total": 14,
+    "percent": 64,
+    "wrong": 5,
+    "unanswered": 0,
+    "answers": [
+      {
+        "question": "کدام یک از پسوندهای زیر جهت فایل های اجرایی می باشد؟",
+        "selected": ".jpg",
+        "correct": ".exe"
+      },
+      {
+        "question": "کدام گزینه کادر محاورهی وضعیت اتصال سرعت نقل و انتقال داده ها را نمایش میدهد؟",
+        "selected": "Speed",
+        "correct": "Speed"
+      },
+      {
+        "question": "دستور پاک سازی صفحه ورودی Dos چیست؟",
+        "selected": "DEL",
+        "correct": "CLS"
+      },
+      {
+        "question": "نشانه و سمبلهای روی میزکار چه نام دارند؟",
+        "selected": "Icon",
+        "correct": "Icon"
+      },
+      {
+        "question": "کلید میان بر برای ذخیره سازی یک سند کدام گزینه می باشد؟",
+        "selected": "Ctrl+S",
+        "correct": "Ctrl+S"
+      },
+      {
+        "question": "به مجموعه دستورالعمل ها و عملیاتی که برروی داده صورت می گیرد تا نتیجه مورد نظرکاربر حاصل شود؟",
+        "selected": "Data",
+        "correct": "Process"
+      },
+      {
+        "question": "جهت حذف کاراکترهای قبل از مکان نما از کدام کلید استفاده میشود؟",
+        "selected": "Backspace",
+        "correct": "Backspace"
+      },
+      {
+        "question": "کدام گزینه در خصوصیات درایو، فضای استفاده شده ی درایو را نمایش می دهد؟",
+        "selected": "Used Space",
+        "correct": "Used Space"
+      },
+      {
+        "question": "کدام گزینه جهت فشرده سازی اطلاعات کاربرد دارد؟",
+        "selected": "New Folder",
+        "correct": "Compressed Folder"
+      },
+      {
+        "question": "به عمل فشردن و رهاکردن سریع یکی از کلیدهای ماوس چه گفته میشود؟",
+        "selected": "کلیک",
+        "correct": "کلیک"
+      },
+      {
+        "question": "کدام کلید از کلیدهایی است که در بالای صفحه کلید قرار دارد و برای اجرای عملیات خاص و تابعی به کار میرود؟",
+        "selected": "F8",
+        "correct": "F8"
+      },
+      {
+        "question": "کدام گزینه جهت فشرده سازی اطلاعات کاربرد دارد؟",
+        "selected": "New Folder",
+        "correct": "Compressed Folder"
+      },
+      {
+        "question": "پسوند فایل های Word pad کدام گزینه می باشد؟",
+        "selected": ".rtf",
+        "correct": ".rtf"
+      },
+      {
+        "question": "در پنجره خصوصیات فایل ها کدام گزینه اندازه فایل برروی دیسک را مشخص می کند؟",
+        "selected": "Size on disk",
+        "correct": "Size on disk"
+      }
+    ],
+    "date": "2026-12-07T10:43:57.102Z"
   }
 ]
