@@ -81,5 +81,88 @@
       }
     ],
     "date": "2026-12-08T02:24:11.313Z"
+  },
+  {
+    "name": "فائزه داداشی",
+    "nationalId": "4312151679",
+    "exam": "dip_user",
+    "score": 0,
+    "total": 14,
+    "percent": 0,
+    "wrong": 0,
+    "unanswered": 14,
+    "answers": [
+      {
+        "question": "کدام گزینه جهت فشرده سازی اطلاعات کاربرد دارد؟",
+        "selected": null,
+        "correct": "Compressed Folder"
+      },
+      {
+        "question": "کاربر مدیر یا اصلی برنامه چه نام دارد؟",
+        "selected": null,
+        "correct": "Administrator"
+      },
+      {
+        "question": "کدام گزینه کادر محاورهی وضعیت اتصال سرعت نقل و انتقال داده ها را نمایش میدهد؟",
+        "selected": null,
+        "correct": "Speed"
+      },
+      {
+        "question": "کدام گزینه یکی از راههای مقابله با برنامه های مخرب می باشد؟",
+        "selected": null,
+        "correct": "همه موارد"
+      },
+      {
+        "question": "کدام گزینه یکی از راه های تشخیص آلودگی سیستم است؟",
+        "selected": null,
+        "correct": "همه موارد"
+      },
+      {
+        "question": "به عمل فشردن و رهاکردن سریع یکی از کلیدهای ماوس چه گفته میشود؟",
+        "selected": null,
+        "correct": "کلیک"
+      },
+      {
+        "question": "کدام گزینه جهت نمایش دائمی تذکرهای برنامه ی فعال در سینی نوار وظیفه می باشد؟",
+        "selected": null,
+        "correct": "Show icon and notification"
+      },
+      {
+        "question": "کدام کادر محل قرارگرفتن آدرس گیرنده اصلی است؟",
+        "selected": null,
+        "correct": "To"
+      },
+      {
+        "question": "کدام گزینه جهت تنظیم محافظ صفحه نمایش کاربرد دارد؟",
+        "selected": null,
+        "correct": "Screen Saver"
+      },
+      {
+        "question": "نشانه و سمبلهای روی میزکار چه نام دارند؟",
+        "selected": null,
+        "correct": "Icon"
+      },
+      {
+        "question": "زمانی که یک پنجره بیشینه میگردد با استفاده از کدام گزینه میتوان آن را به حالت اولیه برگرداند؟",
+        "selected": null,
+        "correct": "Restore"
+      },
+      {
+        "question": "کدام گزینه یک کلید تابعی است؟",
+        "selected": null,
+        "correct": "F10"
+      },
+      {
+        "question": "دستور Ali Rd چه عملی را در پنجره CMD انجام می دهد؟",
+        "selected": null,
+        "correct": "پوشه خالی Ali را حذف می کند"
+      },
+      {
+        "question": "جایگاه ذخیره سازی اطلاعات حذف شده به طور موقت، در کدام قسمت است؟",
+        "selected": null,
+        "correct": "Recycle Bin"
+      }
+    ],
+    "date": "2026-12-08T08:18:22.995Z"
   }
 ]
