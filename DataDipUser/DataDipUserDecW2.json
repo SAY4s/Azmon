@@ -745,5 +745,88 @@
       }
     ],
     "date": "2026-12-09T09:11:54.409Z"
+  },
+  {
+    "name": "مهناز مظفری",
+    "nationalId": "4324637911",
+    "exam": "dip_user",
+    "score": 14,
+    "total": 14,
+    "percent": 100,
+    "wrong": 0,
+    "unanswered": 0,
+    "answers": [
+      {
+        "question": "مسیر پیش فرض ذخیره سازی فایل ها در اکثر نرم افزارها کدام گزینه می باشد؟",
+        "selected": "Documents",
+        "correct": "Documents"
+      },
+      {
+        "question": "کلید میان بر paste کدام گزینه می باشد؟",
+        "selected": "Ctrl+ V",
+        "correct": "Ctrl+ V"
+      },
+      {
+        "question": "کدام گزینه برای تنظیم تعداد پیکسل، جهت نمایش وضوح مانیتور است؟",
+        "selected": "Resolution",
+        "correct": "Resolution"
+      },
+      {
+        "question": "پسوند فایل های پشتیبان کدام گزینه می باشد؟",
+        "selected": ".bkf",
+        "correct": ".bkf"
+      },
+      {
+        "question": "کدام گزینه یک کلید تابعی است؟",
+        "selected": "F10",
+        "correct": "F10"
+      },
+      {
+        "question": "در پنجره ی Format کدام گزینه برای ایجاد برچسب درایو انتخاب می شود؟",
+        "selected": "Volume label",
+        "correct": "Volume label"
+      },
+      {
+        "question": "وجود علامت پیکان کوچک کنار یک آیکن، نشانه چیست؟",
+        "selected": "آیکن میانبر",
+        "correct": "آیکن میانبر"
+      },
+      {
+        "question": "در ویروس یاب ها، کدام گزینه سبب میشود که عمل بروزرسانی انجام شود؟",
+        "selected": "Update",
+        "correct": "Update"
+      },
+      {
+        "question": "جهت سنجاق کردن آیکن یک برنامه به نوار وظیفه با کلیک راست بر روی آن از کدام گزینه میتوان استفاده کرد؟",
+        "selected": "Pin to Taskbar",
+        "correct": "Pin to Taskbar"
+      },
+      {
+        "question": "کدام گزینه تصویر را به اندازه ی صفحه نمایش نشان می دهد و نسبت ابعاد تصویر را حفظ می کند؟",
+        "selected": "Fill",
+        "correct": "Fill"
+      },
+      {
+        "question": "کدام گزینه جهت فشرده سازی اطلاعات کاربرد دارد؟",
+        "selected": "Compressed Folder",
+        "correct": "Compressed Folder"
+      },
+      {
+        "question": "کدام دسته از نرم افزارها برای بهینه شدن نرم افزارهای دیگر مورد استفاده قرار می گیرند؟",
+        "selected": "نرم افزارهای کمکی",
+        "correct": "نرم افزارهای کمکی"
+      },
+      {
+        "question": "کار گزینه ی Sounds ،در پنجره تنظیمات صفحه نمایش چیست؟",
+        "selected": "صدایی را به رویدادهای ویندوز اختصاص میدهد",
+        "correct": "صدایی را به رویدادهای ویندوز اختصاص میدهد"
+      },
+      {
+        "question": "کلید میان بر گزینه Reply چیست؟",
+        "selected": "Ctrl+R",
+        "correct": "Ctrl+R"
+      }
+    ],
+    "date": "2026-12-09T09:59:53.231Z"
   }
 ]
