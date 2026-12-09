@@ -1077,5 +1077,88 @@
       }
     ],
     "date": "2026-12-09T18:36:06.743Z"
+  },
+  {
+    "name": "حمید قنبری",
+    "nationalId": "4310201415",
+    "exam": "dip_user",
+    "score": 7,
+    "total": 14,
+    "percent": 50,
+    "wrong": 7,
+    "unanswered": 0,
+    "answers": [
+      {
+        "question": "زمانی که اطلاعات پنجره بیشتر از یک صفحه باشد با استفاده از کدام نوار می توان اطلاعات درون پنجره را دید؟",
+        "selected": "Menu Bar",
+        "correct": "Scroll Bar"
+      },
+      {
+        "question": "کدام قسمت منوی شروع جهت کمک گرفتن از ویندوز و شناختن قسمت های مختلف آن کاربرد دارد؟",
+        "selected": "Help& support",
+        "correct": "Help& support"
+      },
+      {
+        "question": "کدام گزینه پنجره ها را به صورت افقی یا کاشی افقی مرتب می کند؟",
+        "selected": "Show Windows Side by Side",
+        "correct": "Show Windows Stacked"
+      },
+      {
+        "question": "مسیر پیش فرض ذخیره سازی فایل ها در اکثر نرم افزارها کدام گزینه می باشد؟",
+        "selected": "My Computer",
+        "correct": "Documents"
+      },
+      {
+        "question": "جهت خالی نمودن صندوق بازیافت به صورت یکجا از کدام گزینه می توان استفاده نمود؟",
+        "selected": "Empty Recycle Bin",
+        "correct": "Empty Recycle Bin"
+      },
+      {
+        "question": "کار گزینه ی Sounds ،در پنجره تنظیمات صفحه نمایش چیست؟",
+        "selected": "صدایی را به رویدادهای ویندوز اختصاص میدهد",
+        "correct": "صدایی را به رویدادهای ویندوز اختصاص میدهد"
+      },
+      {
+        "question": "کلید میان بر گزینه copy کدام گزینه است؟",
+        "selected": "Ctrl+C",
+        "correct": "Ctrl+C"
+      },
+      {
+        "question": "کدام گزینه برای نمایش ابزارک های ویندوز کاربرد دارد؟",
+        "selected": "Show Desktop gadgets",
+        "correct": "Show Desktop gadgets"
+      },
+      {
+        "question": "کدام گزینه عبارتهای مورد جستجو را با \"یا\" پیوند میدهد؟",
+        "selected": "AND",
+        "correct": "OR"
+      },
+      {
+        "question": "کدام کادر محل قرارگرفتن آدرس گیرنده اصلی است؟",
+        "selected": "Bcc",
+        "correct": "To"
+      },
+      {
+        "question": "کدام گزینه از عوامل تأثیرگذار برسرعت کامپیوتر است؟",
+        "selected": "گزینه 1 و 2",
+        "correct": "گزینه 1 و 2"
+      },
+      {
+        "question": "کدام گزینه برای حذف یک کار از صف چاپ به کار میرود؟",
+        "selected": "Cancel",
+        "correct": "Cancel"
+      },
+      {
+        "question": "کلید میان بر جهت تغییر نام آیکن ها کدام گزینه می باشد؟",
+        "selected": "Ctrl+R",
+        "correct": "F2"
+      },
+      {
+        "question": "کدام سوئیچ در فرمان Dir ،باعث نمایش اطلاعات به صورت صفحه به صفحه میشود؟",
+        "selected": "/a",
+        "correct": "/p"
+      }
+    ],
+    "date": "2026-12-09T18:39:12.498Z"
   }
 ]
