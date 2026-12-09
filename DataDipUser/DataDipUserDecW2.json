@@ -1741,5 +1741,88 @@
       }
     ],
     "date": "2026-12-09T20:04:47.866Z"
+  },
+  {
+    "name": "رضا عسگری",
+    "nationalId": "5909985647",
+    "exam": "dip_user",
+    "score": 7,
+    "total": 14,
+    "percent": 50,
+    "wrong": 7,
+    "unanswered": 0,
+    "answers": [
+      {
+        "question": "به عمل فشردن و رهاکردن سریع یکی از کلیدهای ماوس چه گفته میشود؟",
+        "selected": "کلیک",
+        "correct": "کلیک"
+      },
+      {
+        "question": "کدام کلید روی Case جهت راه اندازی دوباره رایانه میباشد؟",
+        "selected": "Reset",
+        "correct": "Reset"
+      },
+      {
+        "question": "کلید میان بر paste کدام گزینه می باشد؟",
+        "selected": "Ctrl+ X",
+        "correct": "Ctrl+ V"
+      },
+      {
+        "question": "کدام گزینه یک کلید تابعی است؟",
+        "selected": "Alt",
+        "correct": "F10"
+      },
+      {
+        "question": "مسیر پیش فرض ذخیره سازی فایل ها در اکثر نرم افزارها کدام گزینه می باشد؟",
+        "selected": "Desktop",
+        "correct": "Documents"
+      },
+      {
+        "question": "کار گزینه Restore files from all users of this computer چیست؟",
+        "selected": "برای بازیابی فایل ها از نسخه های پشتیبان کلیه کاربران این رایانه استفاده میشود",
+        "correct": "برای بازیابی فایل ها از نسخه های پشتیبان کلیه کاربران این رایانه استفاده میشود"
+      },
+      {
+        "question": "کدام گزینه در کادر Font ،در نرم افزار Notepad ،باعث ضخیم نوشتن متن ها میشود؟",
+        "selected": "Strikethrough",
+        "correct": "Bold"
+      },
+      {
+        "question": "به مجموعه دستورالعمل ها و عملیاتی که برروی داده صورت می گیرد تا نتیجه مورد نظرکاربر حاصل شود؟",
+        "selected": "Process",
+        "correct": "Process"
+      },
+      {
+        "question": "کلید میان بر جهت تغییر نام آیکن ها کدام گزینه می باشد؟",
+        "selected": "F2",
+        "correct": "F2"
+      },
+      {
+        "question": "در برنامه ی Player Media Windows کدام دکمه جهت فعال یا غیرفعال کردن حالت تکرار است؟",
+        "selected": "Shuffle",
+        "correct": "Repeat"
+      },
+      {
+        "question": "کلید میان بر برای ذخیره سازی یک سند کدام گزینه می باشد؟",
+        "selected": "Ctrl+P",
+        "correct": "Ctrl+S"
+      },
+      {
+        "question": "کدام گزینه آیکن ها را بصورت لیست همراه با جزئیات نمایش می دهد؟",
+        "selected": "Content",
+        "correct": "Details"
+      },
+      {
+        "question": "علامت تیک کنار نام چاپگر به چه معنی است؟",
+        "selected": "چاپگر پیشفرض است",
+        "correct": "چاپگر پیشفرض است"
+      },
+      {
+        "question": "در پنجره خصوصیات فایل ها کدام گزینه اندازه فایل برروی دیسک را مشخص می کند؟",
+        "selected": "Size on disk",
+        "correct": "Size on disk"
+      }
+    ],
+    "date": "2026-12-09T20:14:52.693Z"
   }
 ]
