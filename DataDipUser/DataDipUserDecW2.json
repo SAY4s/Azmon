@@ -2488,5 +2488,88 @@
       }
     ],
     "date": "2026-12-10T12:12:40.479Z"
+  },
+  {
+    "name": "مهناز مظفری",
+    "nationalId": "4324637911",
+    "exam": "dip_user",
+    "score": 10,
+    "total": 14,
+    "percent": 71,
+    "wrong": 4,
+    "unanswered": 0,
+    "answers": [
+      {
+        "question": "کلید میان بر paste کدام گزینه می باشد؟",
+        "selected": "Ctrl+ V",
+        "correct": "Ctrl+ V"
+      },
+      {
+        "question": "کدام نوار ابزار، امکان تغییر زبان را به کار میدهد؟",
+        "selected": "Language Bar",
+        "correct": "Language Bar"
+      },
+      {
+        "question": "کدام نوار ابزار، امکان تغییر زبان را به کار میدهد؟",
+        "selected": "Language Bar",
+        "correct": "Language Bar"
+      },
+      {
+        "question": "کلید میان بر گزینه Cut کدام گزینه است؟",
+        "selected": "Ctrl+X",
+        "correct": "Ctrl+X"
+      },
+      {
+        "question": "در ویروس یاب ها، کدام گزینه سبب میشود که عمل بروزرسانی انجام شود؟",
+        "selected": "Quarantine",
+        "correct": "Update"
+      },
+      {
+        "question": "کدام گزینه یکی از انواع حافظه های اصلی است؟",
+        "selected": "RAM",
+        "correct": "RAM"
+      },
+      {
+        "question": "به بارگزاری فایل برروی اینترنت چه گویند؟",
+        "selected": "Download",
+        "correct": "Upload"
+      },
+      {
+        "question": "کدام گزینه یکی از راه های تشخیص آلودگی سیستم است؟",
+        "selected": "کاهش غیرعادی سرعت سیستم",
+        "correct": "کاهش غیرعادی سرعت سیستم"
+      },
+      {
+        "question": "کدام یک از کلیدهای زیر یک کلید ترکیبی می باشد؟",
+        "selected": "F1",
+        "correct": "Shift"
+      },
+      {
+        "question": "کلید میان بر ذخیره ی یک فایل در نرم افزارهای متنی چیست؟",
+        "selected": "Ctrl+S",
+        "correct": "Ctrl+S"
+      },
+      {
+        "question": "کدام گزینه از وظایف سیستم عامل نمیباشد؟",
+        "selected": "ویروس یابی سیستم",
+        "correct": "ویروس یابی سیستم"
+      },
+      {
+        "question": "به مجموعه دستورالعمل ها و عملیاتی که برروی داده صورت می گیرد تا نتیجه مورد نظرکاربر حاصل شود؟",
+        "selected": "Information",
+        "correct": "Process"
+      },
+      {
+        "question": "کدام گزینه یک کلید تابعی است؟",
+        "selected": "F10",
+        "correct": "F10"
+      },
+      {
+        "question": "جهت پاکسازی دیسک و حذف فایل های اضافی و موقت از کدام گزینه استفاده می شود؟",
+        "selected": "Disk cleanup",
+        "correct": "Disk cleanup"
+      }
+    ],
+    "date": "2026-12-10T12:20:58.196Z"
   }
 ]
