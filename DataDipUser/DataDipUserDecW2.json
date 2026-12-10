@@ -2571,5 +2571,88 @@
       }
     ],
     "date": "2026-12-10T12:20:58.196Z"
+  },
+  {
+    "name": "سهیلا افشار",
+    "nationalId": "5889752881",
+    "exam": "dip_user",
+    "score": 14,
+    "total": 14,
+    "percent": 100,
+    "wrong": 0,
+    "unanswered": 0,
+    "answers": [
+      {
+        "question": "در برنامه Notepad کدام منو برای انجام کارهای ویرایشی برروی متن می باشد؟",
+        "selected": "Edit",
+        "correct": "Edit"
+      },
+      {
+        "question": "کدام گزینه یک کلید تابعی است؟",
+        "selected": "F10",
+        "correct": "F10"
+      },
+      {
+        "question": "کدام سوئیچ در فرمان Dir ،باعث نمایش اطلاعات به صورت صفحه به صفحه میشود؟",
+        "selected": "/p",
+        "correct": "/p"
+      },
+      {
+        "question": "مسیر پوشه جاری در کدام نوار در پنجره ها نمایش داده میشود؟",
+        "selected": "Address Bar",
+        "correct": "Address Bar"
+      },
+      {
+        "question": "مسیر پیش فرض ذخیره سازی فایل ها در اکثر نرم افزارها کدام گزینه می باشد؟",
+        "selected": "Documents",
+        "correct": "Documents"
+      },
+      {
+        "question": "عملکرد کدام ویروس ساده و خطرناک می باشد و غالباً با تصاویر گرافیکی زیبا همراه است؟",
+        "selected": "Trojan",
+        "correct": "Trojan"
+      },
+      {
+        "question": "کدام یک از گزینه های زیر در قوانین نام گذاری صحیح نمی باشد؟",
+        "selected": "حداقل طول نام باید 255 کاراکتر باشد",
+        "correct": "حداقل طول نام باید 255 کاراکتر باشد"
+      },
+      {
+        "question": "گزینه Open each folder in the same window در پنجره Folder Options چه عملی را انجام می دهد؟",
+        "selected": "هر پوشه را در پنجره فعلی باز میکند",
+        "correct": "هر پوشه را در پنجره فعلی باز میکند"
+      },
+      {
+        "question": "کدام دستور زیر برای تنظیم زمان سیستم کاربرد دارد؟",
+        "selected": "Time",
+        "correct": "Time"
+      },
+      {
+        "question": "در پنجره خصوصیات فایل ها کدام گزینه اندازه فایل برروی دیسک را مشخص می کند؟",
+        "selected": "Size on disk",
+        "correct": "Size on disk"
+      },
+      {
+        "question": "کدام گزینه جز دستگاه های قابل حمل محسوب نمیشود؟",
+        "selected": "دیسک منطقی",
+        "correct": "دیسک منطقی"
+      },
+      {
+        "question": "کدام گزینه پنجره ها را به صورت افقی یا کاشی افقی مرتب می کند؟",
+        "selected": "Show Windows Stacked",
+        "correct": "Show Windows Stacked"
+      },
+      {
+        "question": "کدام دستور در Run برای اجرای برنامه ی Paint استفاده می شود؟",
+        "selected": "Mspaint",
+        "correct": "Mspaint"
+      },
+      {
+        "question": "کدام گزینه صحیح است؟",
+        "selected": "با درگ یک فایل به سطل بازیافت،بطور پیش فرض امکان بازیابی آن وجود دارد",
+        "correct": "با درگ یک فایل به سطل بازیافت،بطور پیش فرض امکان بازیابی آن وجود دارد"
+      }
+    ],
+    "date": "2026-12-10T12:21:28.397Z"
   }
 ]
