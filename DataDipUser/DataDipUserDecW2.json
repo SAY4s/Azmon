@@ -5891,5 +5891,88 @@
       }
     ],
     "date": "2026-12-11T18:41:04.865Z"
+  },
+  {
+    "name": "مهدی کشته کار",
+    "nationalId": "4311849011",
+    "exam": "dip_user",
+    "score": 12,
+    "total": 14,
+    "percent": 86,
+    "wrong": 2,
+    "unanswered": 0,
+    "answers": [
+      {
+        "question": "کدام دستور در Run برنامه ی مرکز کنترل را باز می کند؟",
+        "selected": "Control Panel",
+        "correct": "Control"
+      },
+      {
+        "question": "کلید میان بر برای چاپ یک فایل چیست؟",
+        "selected": "Ctrl+ P",
+        "correct": "Ctrl+ P"
+      },
+      {
+        "question": "کدام نوار ابزار، امکان تغییر زبان را به کار میدهد؟",
+        "selected": "Language Bar",
+        "correct": "Language Bar"
+      },
+      {
+        "question": "کلید میان بر گزینه copy کدام گزینه است؟",
+        "selected": "Ctrl+C",
+        "correct": "Ctrl+C"
+      },
+      {
+        "question": "کدام گزینه جهت فشرده سازی اطلاعات کاربرد دارد؟",
+        "selected": "Compressed Folder",
+        "correct": "Compressed Folder"
+      },
+      {
+        "question": "محل نگهداری نامه های ارسال نشده یا نیمه کاره کدام گزینه است؟",
+        "selected": "Drafts",
+        "correct": "Drafts"
+      },
+      {
+        "question": "کدام دستور در Run برای اجرای ماشین حساب استفاده می شود؟",
+        "selected": "Calc",
+        "correct": "Calc"
+      },
+      {
+        "question": "جهت خالی نمودن صندوق بازیافت به صورت یکجا از کدام گزینه می توان استفاده نمود؟",
+        "selected": "Empty Recycle Bin",
+        "correct": "Empty Recycle Bin"
+      },
+      {
+        "question": "در صورتی که بر روی میزکار پنجرهای باز نباشد فشردن کدام کلیدها منجر به باز شدن پنجره ی Down Shut میشود؟",
+        "selected": "Alt+ F4",
+        "correct": "Alt+ F4"
+      },
+      {
+        "question": "به ناحیه بالا و سمت چپ منوی Start که امکان دسترسی سریع به برنامه ها، پوشه ها و فایلها را ایجاد میکند ........... گفته میشود؟",
+        "selected": "Control Panel",
+        "correct": "لیست برنامه های اخیر"
+      },
+      {
+        "question": "کدام گزینه پنجره ها را به صورت افقی یا کاشی افقی مرتب می کند؟",
+        "selected": "Show Windows Stacked",
+        "correct": "Show Windows Stacked"
+      },
+      {
+        "question": "کدام دستور برای کپی فایل ها در Dos استفاده میشود؟",
+        "selected": "copy",
+        "correct": "copy"
+      },
+      {
+        "question": "کدام گزینه یکی از راههای مقابله با برنامه های مخرب می باشد؟",
+        "selected": "نصب و به روزرسانی نرم افزارهای ضدویروس",
+        "correct": "نصب و به روزرسانی نرم افزارهای ضدویروس"
+      },
+      {
+        "question": "کاربر مدیر یا اصلی برنامه چه نام دارد؟",
+        "selected": "Administrator",
+        "correct": "Administrator"
+      }
+    ],
+    "date": "2026-12-11T18:42:57.560Z"
   }
 ]
