@@ -4729,5 +4729,88 @@
       }
     ],
     "date": "2026-12-11T17:50:03.981Z"
+  },
+  {
+    "name": "مهدی کشته کار",
+    "nationalId": "4311849011",
+    "exam": "dip_user",
+    "score": 8,
+    "total": 14,
+    "percent": 57,
+    "wrong": 6,
+    "unanswered": 0,
+    "answers": [
+      {
+        "question": "کدام گزینه جز دستگاه های قابل حمل محسوب نمیشود؟",
+        "selected": "هارد اکسترنال",
+        "correct": "دیسک منطقی"
+      },
+      {
+        "question": "کدام گزینه یکی از راه های تشخیص آلودگی سیستم است؟",
+        "selected": "عدم توانایی در بوت سیستم",
+        "correct": "کاهش غیرعادی سرعت سیستم"
+      },
+      {
+        "question": "کلید میان بر برای چاپ یک فایل چیست؟",
+        "selected": "Ctrl+ P",
+        "correct": "Ctrl+ P"
+      },
+      {
+        "question": "مسیر پیش فرض ذخیره سازی فایل ها در اکثر نرم افزارها کدام گزینه می باشد؟",
+        "selected": "Documents",
+        "correct": "Documents"
+      },
+      {
+        "question": "به دریافت فایل از اینترنت چه می گویند؟",
+        "selected": "Download",
+        "correct": "Download"
+      },
+      {
+        "question": "کدام یک از انواع ویروس های زیر از طریق صندوق پستی وارد سیستم میشوند؟",
+        "selected": "Email_virus",
+        "correct": "Email_virus"
+      },
+      {
+        "question": "کدام یک از گزینه های زیر در قوانین نام گذاری صحیح نمی باشد؟",
+        "selected": "حداقل طول نام باید 255 کاراکتر باشد",
+        "correct": "حداقل طول نام باید 255 کاراکتر باشد"
+      },
+      {
+        "question": "به مجموعه دستورالعمل ها و عملیاتی که برروی داده صورت می گیرد تا نتیجه مورد نظرکاربر حاصل شود؟",
+        "selected": "Data",
+        "correct": "Process"
+      },
+      {
+        "question": "کدام گزینه جهت نمایش دائمی تذکرهای برنامه ی فعال در سینی نوار وظیفه می باشد؟",
+        "selected": "Only show notifications",
+        "correct": "Show icon and notification"
+      },
+      {
+        "question": "کدام گزینه محلی برای نگهداری فایل های موسیقی می باشد؟",
+        "selected": "Music",
+        "correct": "Music"
+      },
+      {
+        "question": "مهمترین و اصلی ترین آیکن ویندوز که برای نمایش و مدیریت همه فایلها، پوشه ها و... استفاده میشود، چیست؟",
+        "selected": "Control Panel",
+        "correct": "Computer"
+      },
+      {
+        "question": "مسیر پوشه جاری در کدام نوار در پنجره ها نمایش داده میشود؟",
+        "selected": "Menu Bar",
+        "correct": "Address Bar"
+      },
+      {
+        "question": "کدام گزینه جزدستگاه های خروجی می یاشد؟",
+        "selected": "PLOTTER",
+        "correct": "PLOTTER"
+      },
+      {
+        "question": "توسط برنامه Task Manager کدام یک از گزینه های زیر امکان پذیر نیست؟",
+        "selected": "مشاهده لیست برنامه های نصب شده",
+        "correct": "مشاهده لیست برنامه های نصب شده"
+      }
+    ],
+    "date": "2026-12-11T17:52:32.890Z"
   }
 ]
