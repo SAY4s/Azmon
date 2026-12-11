@@ -3567,5 +3567,88 @@
       }
     ],
     "date": "2026-12-11T14:40:14.997Z"
+  },
+  {
+    "name": "فاطمه غلامی",
+    "nationalId": "6310059564",
+    "exam": "dip_user",
+    "score": 6,
+    "total": 14,
+    "percent": 43,
+    "wrong": 8,
+    "unanswered": 0,
+    "answers": [
+      {
+        "question": "کدام گزینه یکی از انواع حافظه های اصلی است؟",
+        "selected": "RAM",
+        "correct": "RAM"
+      },
+      {
+        "question": "جهت حذف کاراکترهای قبل از مکان نما از کدام کلید استفاده میشود؟",
+        "selected": "Delete",
+        "correct": "Backspace"
+      },
+      {
+        "question": "دستور پاک سازی صفحه ورودی Dos چیست؟",
+        "selected": "DEL",
+        "correct": "CLS"
+      },
+      {
+        "question": "کلید میان بر گزینه copy کدام گزینه است؟",
+        "selected": "Ctrl+V",
+        "correct": "Ctrl+C"
+      },
+      {
+        "question": "محل نگهداری نامه های ارسال نشده یا نیمه کاره کدام گزینه است؟",
+        "selected": "Sent Items",
+        "correct": "Drafts"
+      },
+      {
+        "question": "کدام یک از موارد زیر برای نام یک پوشه مجاز است؟",
+        "selected": "pbn.exe",
+        "correct": "pbn.exe"
+      },
+      {
+        "question": "پسوند فایل های Word pad کدام گزینه می باشد؟",
+        "selected": ".rtf",
+        "correct": ".rtf"
+      },
+      {
+        "question": "کدام گزینه جهت تنظیم محافظ صفحه نمایش کاربرد دارد؟",
+        "selected": "Screen Saver",
+        "correct": "Screen Saver"
+      },
+      {
+        "question": "به ناحیه بالا و سمت چپ منوی Start که امکان دسترسی سریع به برنامه ها، پوشه ها و فایلها را ایجاد میکند ........... گفته میشود؟",
+        "selected": "لیست برنامه های اخیر",
+        "correct": "لیست برنامه های اخیر"
+      },
+      {
+        "question": "فایل wav چه نوع فایلی محسوب میشود؟",
+        "selected": "فایل صوتی",
+        "correct": "فایل صوتی"
+      },
+      {
+        "question": "کلید میان بر گزینه Reply چیست؟",
+        "selected": "Ctrl+S",
+        "correct": "Ctrl+R"
+      },
+      {
+        "question": "کدام دستگاه برای برقراری ارتباط بین دو کامپیوتر کاربرد دارد؟",
+        "selected": "کارت شبکه",
+        "correct": "گزینه 1 و 2"
+      },
+      {
+        "question": "وجود علامت پیکان کوچک کنار یک آیکن، نشانه چیست؟",
+        "selected": "آیکن سیستم",
+        "correct": "آیکن میانبر"
+      },
+      {
+        "question": "کدام دستگاه سیگنال های آنالوگ را به دیجیتال (وبالعکس) تبدیل می کند؟",
+        "selected": "Switch",
+        "correct": "Modem"
+      }
+    ],
+    "date": "2026-12-11T14:50:36.696Z"
   }
 ]
