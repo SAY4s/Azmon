@@ -4397,5 +4397,88 @@
       }
     ],
     "date": "2026-12-11T17:39:55.982Z"
+  },
+  {
+    "name": "مهدی کشته کار",
+    "nationalId": "4311849011",
+    "exam": "dip_user",
+    "score": 8,
+    "total": 14,
+    "percent": 57,
+    "wrong": 6,
+    "unanswered": 0,
+    "answers": [
+      {
+        "question": "جهت لغو فرمان و بستن کادرهای محاورهای از کدام کلید میتوان استفاده کرد؟",
+        "selected": "Esc",
+        "correct": "Esc"
+      },
+      {
+        "question": "کدام گزینه یکی از انواع حافظه های اصلی است؟",
+        "selected": "Hard Disk",
+        "correct": "RAM"
+      },
+      {
+        "question": "به بارگزاری فایل برروی اینترنت چه گویند؟",
+        "selected": "Upload",
+        "correct": "Upload"
+      },
+      {
+        "question": "عملکرد کدام ویروس ساده و خطرناک می باشد و غالباً با تصاویر گرافیکی زیبا همراه است؟",
+        "selected": "Trojan",
+        "correct": "Trojan"
+      },
+      {
+        "question": "علامت تیک کنار نام چاپگر به چه معنی است؟",
+        "selected": "چاپگر در شبکه به اشتراک گذاشته شده است",
+        "correct": "چاپگر پیشفرض است"
+      },
+      {
+        "question": "زمانی که یک پنجره بیشینه میگردد با استفاده از کدام گزینه میتوان آن را به حالت اولیه برگرداند؟",
+        "selected": "Minimize",
+        "correct": "Restore"
+      },
+      {
+        "question": "مهمترین و اصلی ترین آیکن ویندوز که برای نمایش و مدیریت همه فایلها، پوشه ها و ... استفاده میشود، چیست؟",
+        "selected": "Computer",
+        "correct": "Computer"
+      },
+      {
+        "question": "صفحات وب با چه پسوند هایی ذخیره می شوند؟",
+        "selected": ".html",
+        "correct": ".htm"
+      },
+      {
+        "question": "کدام گزینه تصویر را به اندازه ی صفحه نمایش نشان می دهد و نسبت ابعاد تصویر را حفظ می کند؟",
+        "selected": "Stretch",
+        "correct": "Fill"
+      },
+      {
+        "question": "کلید میانبر برای نمایش پنجره Help and support چیست؟",
+        "selected": "F3",
+        "correct": "F1"
+      },
+      {
+        "question": "کدام گزینه باعث ادامه عملیات چاپ از نقطه توقف میشود؟",
+        "selected": "Resume",
+        "correct": "Resume"
+      },
+      {
+        "question": "کلید میان بر paste کدام گزینه می باشد؟",
+        "selected": "Ctrl+ V",
+        "correct": "Ctrl+ V"
+      },
+      {
+        "question": "جهت سنجاق کردن آیکن یک برنامه به نوار وظیفه با کلیک راست بر روی آن از کدام گزینه میتوان استفاده کرد؟",
+        "selected": "Pin to Taskbar",
+        "correct": "Pin to Taskbar"
+      },
+      {
+        "question": "مهمترین و اصلی ترین آیکن ویندوز که برای نمایش و مدیریت همه فایلها، پوشه ها و... استفاده میشود، چیست؟",
+        "selected": "Computer",
+        "correct": "Computer"
+      }
+    ],
+    "date": "2026-12-11T17:42:41.433Z"
   }
 ]
