@@ -5642,5 +5642,88 @@
       }
     ],
     "date": "2026-12-11T18:36:12.823Z"
+  },
+  {
+    "name": "مهدی کشته کار",
+    "nationalId": "4311849011",
+    "exam": "dip_user",
+    "score": 11,
+    "total": 14,
+    "percent": 79,
+    "wrong": 3,
+    "unanswered": 0,
+    "answers": [
+      {
+        "question": "کاربرد برنامه Sound Recorder چیست؟",
+        "selected": "ضبط صدا",
+        "correct": "ضبط صدا"
+      },
+      {
+        "question": "محل نگهداری نامه های ارسال نشده یا نیمه کاره کدام گزینه است؟",
+        "selected": "Drafts",
+        "correct": "Drafts"
+      },
+      {
+        "question": "کدام گزینه باعث ادامه عملیات چاپ از نقطه توقف میشود؟",
+        "selected": "Cancel",
+        "correct": "Resume"
+      },
+      {
+        "question": "جهت خالی نمودن صندوق بازیافت به صورت یکجا از کدام گزینه می توان استفاده نمود؟",
+        "selected": "Empty Recycle Bin",
+        "correct": "Empty Recycle Bin"
+      },
+      {
+        "question": "کدام گزینه برای حذف یک کار از صف چاپ به کار میرود؟",
+        "selected": "Resume",
+        "correct": "Cancel"
+      },
+      {
+        "question": "پسوند فایل های پشتیبان کدام گزینه می باشد؟",
+        "selected": ".bkf",
+        "correct": ".bkf"
+      },
+      {
+        "question": "کدام گزینه جز دستگاه های قابل حمل محسوب نمیشود؟",
+        "selected": "دیسک منطقی",
+        "correct": "دیسک منطقی"
+      },
+      {
+        "question": "کدام قسمت منوی شروع جهت کمک گرفتن از ویندوز و شناختن قسمت های مختلف آن کاربرد دارد؟",
+        "selected": "Help& support",
+        "correct": "Help& support"
+      },
+      {
+        "question": "کدام یک از انواع ویروس های زیر از طریق صندوق پستی وارد سیستم میشوند؟",
+        "selected": "Email_virus",
+        "correct": "Email_virus"
+      },
+      {
+        "question": "مسیر پیش فرض ذخیره سازی فایل ها در اکثر نرم افزارها کدام گزینه می باشد؟",
+        "selected": "Documents",
+        "correct": "Documents"
+      },
+      {
+        "question": "کلید میان بر ذخیره ی یک فایل در نرم افزارهای متنی چیست؟",
+        "selected": "Ctrl+S",
+        "correct": "Ctrl+S"
+      },
+      {
+        "question": "کدام گزینه از موتورهای جستجو نیست؟",
+        "selected": "Roshd",
+        "correct": "Roshd"
+      },
+      {
+        "question": "وجود علامت پیکان کوچک کنار یک آیکن، نشانه چیست؟",
+        "selected": "آیکن میانبر",
+        "correct": "آیکن میانبر"
+      },
+      {
+        "question": "به مجموعه دستورالعمل ها و عملیاتی که برروی داده صورت می گیرد تا نتیجه مورد نظرکاربر حاصل شود؟",
+        "selected": "Program",
+        "correct": "Process"
+      }
+    ],
+    "date": "2026-12-11T18:37:50.944Z"
   }
 ]
