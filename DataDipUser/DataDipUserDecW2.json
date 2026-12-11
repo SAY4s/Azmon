@@ -5476,5 +5476,88 @@
       }
     ],
     "date": "2026-12-11T18:31:44.901Z"
+  },
+  {
+    "name": "مهدی کشته کار",
+    "nationalId": "4311849011",
+    "exam": "dip_user",
+    "score": 10,
+    "total": 14,
+    "percent": 71,
+    "wrong": 4,
+    "unanswered": 0,
+    "answers": [
+      {
+        "question": "کدام گزینه جهت فشرده سازی اطلاعات کاربرد دارد؟",
+        "selected": "Compressed Folder",
+        "correct": "Compressed Folder"
+      },
+      {
+        "question": "کدام دستور در Run برای اجرای ماشین حساب استفاده می شود؟",
+        "selected": "Calculator",
+        "correct": "Calc"
+      },
+      {
+        "question": "جهت حذف کاراکترهای قبل از مکان نما از کدام کلید استفاده میشود؟",
+        "selected": "Backspace",
+        "correct": "Backspace"
+      },
+      {
+        "question": "کدام گزینه جز دستگاه های قابل حمل محسوب نمیشود؟",
+        "selected": "هارد اکسترنال",
+        "correct": "دیسک منطقی"
+      },
+      {
+        "question": "زمانی که یک پنجره بیشینه میگردد با استفاده از کدام گزینه میتوان آن را به حالت اولیه برگرداند؟",
+        "selected": "Restore",
+        "correct": "Restore"
+      },
+      {
+        "question": "کدام دسته از نرم افزارها برای بهینه شدن نرم افزارهای دیگر مورد استفاده قرار می گیرند؟",
+        "selected": "نرم افزارهای کمکی",
+        "correct": "نرم افزارهای کمکی"
+      },
+      {
+        "question": "کدام گزینه یکی از انواع حافظه های اصلی است؟",
+        "selected": "RAM",
+        "correct": "RAM"
+      },
+      {
+        "question": "کدام گزینه جهت بیشینه کردن پنجره ها است؟",
+        "selected": "Minimize",
+        "correct": "Maximize"
+      },
+      {
+        "question": "در منوی سیستم یک پنجره، کدام گزینه پنجره را جا به جا میکند؟",
+        "selected": "Move",
+        "correct": "Move"
+      },
+      {
+        "question": "کدام کادر محل قرارگرفتن آدرس گیرنده اصلی است؟",
+        "selected": "To",
+        "correct": "To"
+      },
+      {
+        "question": "پسوند فایل های پشتیبان کدام گزینه می باشد؟",
+        "selected": ".bkf",
+        "correct": ".bkf"
+      },
+      {
+        "question": "کدام گزینه به پوشه نامه های فرستاده شده اشاره دارد؟",
+        "selected": "Outbox",
+        "correct": "Sent"
+      },
+      {
+        "question": "در نرم افزار Outlook، با استفاده از کدام کلیدها می توان یک نامه ی جدید جهت ارسال ایجاد کرد؟",
+        "selected": "Ctrl+ N",
+        "correct": "Ctrl+ N"
+      },
+      {
+        "question": "کدام گزینه در کادر Font ،در نرم افزار Notepad ،باعث ضخیم نوشتن متن ها میشود؟",
+        "selected": "Bold",
+        "correct": "Bold"
+      }
+    ],
+    "date": "2026-12-11T18:33:24.015Z"
   }
 ]
