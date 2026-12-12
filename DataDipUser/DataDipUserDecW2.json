@@ -9128,5 +9128,88 @@
       }
     ],
     "date": "2026-12-12T16:47:52.610Z"
+  },
+  {
+    "name": "رضا عسگری",
+    "nationalId": "5909985647",
+    "exam": "dip_user",
+    "score": 0,
+    "total": 14,
+    "percent": 0,
+    "wrong": 0,
+    "unanswered": 14,
+    "answers": [
+      {
+        "question": "کاربرد برنامه Sound Recorder چیست؟",
+        "selected": null,
+        "correct": "ضبط صدا"
+      },
+      {
+        "question": "به بارگزاری فایل برروی اینترنت چه گویند؟",
+        "selected": null,
+        "correct": "Upload"
+      },
+      {
+        "question": "در یک ریزپردازنده کدام واحد کنترل کلیه ی عملیات سیستم رایانه ای را بر عهده دارد؟",
+        "selected": null,
+        "correct": "CU"
+      },
+      {
+        "question": "کدام سوئیچ در فرمان Dir ،باعث نمایش اطلاعات به صورت صفحه به صفحه میشود؟",
+        "selected": null,
+        "correct": "/p"
+      },
+      {
+        "question": "کدام حساب کاربری دارای اختیارات کامل بوده و میتواند اطلاعات سایر کاربران را مدیریت کند؟",
+        "selected": null,
+        "correct": "Administrator"
+      },
+      {
+        "question": "کدام یک از ویروس های زیر با کپی زدن از خود تولیدمثل کرده و در سیستم پخش میشوند؟",
+        "selected": null,
+        "correct": "Worm"
+      },
+      {
+        "question": "به دوبار سریع و پشت سرهم کلیک با دکمه سمت چپ ماوس، ........ میگویند",
+        "selected": null,
+        "correct": "Double Click"
+      },
+      {
+        "question": "کدام یک از موارد زیر برای نام یک پوشه مجاز است؟",
+        "selected": null,
+        "correct": "pbn.exe"
+      },
+      {
+        "question": "کدام گزینه کادر محاورهی وضعیت اتصال سرعت نقل و انتقال داده ها را نمایش میدهد؟",
+        "selected": null,
+        "correct": "Speed"
+      },
+      {
+        "question": "کدام ابزار در برنامه نقاشی برای بزرگ نمایی تصویر استفاده می شود؟",
+        "selected": null,
+        "correct": "Magnifier"
+      },
+      {
+        "question": "در برنامه مدیریت وظیفه کدام زبانه برای نمایش برنامه های درحال اجرا میباشد؟",
+        "selected": null,
+        "correct": "Applications"
+      },
+      {
+        "question": "جهت حذف آیکن ها بصورتی که به صندوق بازیافت منتقل نشود کدام کلید در هنگام حذف باید نگه داشته شود؟",
+        "selected": null,
+        "correct": "Shift"
+      },
+      {
+        "question": "معمولا اولین حرفی که به درایوهای دیسک سخت اختصاص داده میشود چیست؟",
+        "selected": null,
+        "correct": "C"
+      },
+      {
+        "question": "کار کلید Enter چیست؟",
+        "selected": null,
+        "correct": "اجرای فرمان ها و ورود اطلاعات"
+      }
+    ],
+    "date": "2026-12-12T16:52:01.386Z"
   }
 ]
