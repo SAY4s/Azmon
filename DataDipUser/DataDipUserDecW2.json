@@ -8215,5 +8215,88 @@
       }
     ],
     "date": "2026-12-12T08:21:12.216Z"
+  },
+  {
+    "name": "مهدی کشته کار",
+    "nationalId": "4311849011",
+    "exam": "dip_user",
+    "score": 13,
+    "total": 14,
+    "percent": 93,
+    "wrong": 1,
+    "unanswered": 0,
+    "answers": [
+      {
+        "question": "کدام ابزار در برنامه نقاشی برای رنگ آمیزی ناحیه های بسته شکل استفاده می شود؟",
+        "selected": "Fill with color",
+        "correct": "Fill with color"
+      },
+      {
+        "question": "کدام گزینه برای تنظیم تعداد پیکسل، جهت نمایش وضوح مانیتور است؟",
+        "selected": "Resolution",
+        "correct": "Resolution"
+      },
+      {
+        "question": "در پنجره ی Format کدام گزینه برای ایجاد برچسب درایو انتخاب می شود؟",
+        "selected": "Volume label",
+        "correct": "Volume label"
+      },
+      {
+        "question": "جهت خالی نمودن صندوق بازیافت به صورت یکجا از کدام گزینه می توان استفاده نمود؟",
+        "selected": "Empty Recycle Bin",
+        "correct": "Empty Recycle Bin"
+      },
+      {
+        "question": "کدام بخش از یک پنجره، اطلاعاتی راجع به آیتم انتخاب شده را نمایش میدهد؟",
+        "selected": "پانل جزئیات",
+        "correct": "پانل جزئیات"
+      },
+      {
+        "question": "کدام گزینه جهت فشرده سازی اطلاعات کاربرد دارد؟",
+        "selected": "Compressed Folder",
+        "correct": "Compressed Folder"
+      },
+      {
+        "question": "کلید میان بر برای ذخیره سازی یک سند کدام گزینه می باشد؟",
+        "selected": "Ctrl+S",
+        "correct": "Ctrl+S"
+      },
+      {
+        "question": "پسوند فایل های Word pad کدام گزینه می باشد؟",
+        "selected": ".rtf",
+        "correct": ".rtf"
+      },
+      {
+        "question": "کدام گزینه پسوند فایل های متنی می باشد؟",
+        "selected": ".doc",
+        "correct": ".txt"
+      },
+      {
+        "question": "کدام گزینه یک کلید تابعی است؟",
+        "selected": "F10",
+        "correct": "F10"
+      },
+      {
+        "question": "کلید میان بر گزینه copy کدام گزینه است؟",
+        "selected": "Ctrl+C",
+        "correct": "Ctrl+C"
+      },
+      {
+        "question": "کدام سوئیچ در فرمان Dir ،باعث نمایش اطلاعات به صورت صفحه به صفحه میشود؟",
+        "selected": "/p",
+        "correct": "/p"
+      },
+      {
+        "question": "در برنامه نقاشی، کلید میان بر جهت بازکردن فایل های دیگر کدام گزینه است؟",
+        "selected": "Ctrl+O",
+        "correct": "Ctrl+O"
+      },
+      {
+        "question": "در زمان جستجو از کدام گزینه برای جستجوی فایلهایی که در یک بازهی زمانی معین تغییرداده شدهاند، استفاده میشود؟",
+        "selected": "Date Modified",
+        "correct": "Date Modified"
+      }
+    ],
+    "date": "2026-12-12T09:34:37.556Z"
   }
 ]
