@@ -9045,5 +9045,88 @@
       }
     ],
     "date": "2026-12-12T16:46:16.091Z"
+  },
+  {
+    "name": "مهدی کشته کار",
+    "nationalId": "4311849011",
+    "exam": "dip_user",
+    "score": 14,
+    "total": 14,
+    "percent": 100,
+    "wrong": 0,
+    "unanswered": 0,
+    "answers": [
+      {
+        "question": "کلید میان بر گزینه copy کدام گزینه است؟",
+        "selected": "Ctrl+C",
+        "correct": "Ctrl+C"
+      },
+      {
+        "question": "کدام گزینه یکی از راههای مقابله با برنامه های مخرب می باشد؟",
+        "selected": "نصب و به روزرسانی نرم افزارهای ضدویروس",
+        "correct": "نصب و به روزرسانی نرم افزارهای ضدویروس"
+      },
+      {
+        "question": "کدام یک از کلیدهای زیر یک کلید ترکیبی می باشد؟",
+        "selected": "Shift",
+        "correct": "Shift"
+      },
+      {
+        "question": "صفحه ی وبی که به محض باز شدن IE مشاهده میشود چه نام دارد؟",
+        "selected": "Home Page",
+        "correct": "Home Page"
+      },
+      {
+        "question": "کدام گزینه جهت بیشینه کردن پنجره ها است؟",
+        "selected": "Maximize",
+        "correct": "Maximize"
+      },
+      {
+        "question": "کدام ابزار در برنامه نقاشی برای رنگ آمیزی ناحیه های بسته شکل استفاده می شود؟",
+        "selected": "Fill with color",
+        "correct": "Fill with color"
+      },
+      {
+        "question": "به دریافت فایل از اینترنت چه می گویند؟",
+        "selected": "Download",
+        "correct": "Download"
+      },
+      {
+        "question": "مسیر پوشه جاری در کدام نوار در پنجره ها نمایش داده میشود؟",
+        "selected": "Address Bar",
+        "correct": "Address Bar"
+      },
+      {
+        "question": "کدام گزینه جهت تنظیم محافظ صفحه نمایش کاربرد دارد؟",
+        "selected": "Screen Saver",
+        "correct": "Screen Saver"
+      },
+      {
+        "question": "کدام گزینه جز دستگاه های خروجی میباشد؟",
+        "selected": "PLOTTER",
+        "correct": "PLOTTER"
+      },
+      {
+        "question": "کدام یک از موارد زیر برای نام یک پوشه مجاز است؟",
+        "selected": "pbn.exe",
+        "correct": "pbn.exe"
+      },
+      {
+        "question": "کدام بخش از یک پنجره، اطلاعاتی راجع به آیتم انتخاب شده را نمایش میدهد؟",
+        "selected": "پانل جزئیات",
+        "correct": "پانل جزئیات"
+      },
+      {
+        "question": "کدام یک از موارد زیر برای نام یک پوشه مجاز است؟",
+        "selected": "pbn.exe",
+        "correct": "pbn.exe"
+      },
+      {
+        "question": "کدام گزینه باعث ادامه عملیات چاپ از نقطه توقف میشود؟",
+        "selected": "Resume",
+        "correct": "Resume"
+      }
+    ],
+    "date": "2026-12-12T16:47:52.610Z"
   }
 ]
