@@ -9377,5 +9377,88 @@
       }
     ],
     "date": "2026-12-12T18:43:27.929Z"
+  },
+  {
+    "name": "حمید قنبری",
+    "nationalId": "4310201415",
+    "exam": "dip_user",
+    "score": 7,
+    "total": 14,
+    "percent": 50,
+    "wrong": 6,
+    "unanswered": 1,
+    "answers": [
+      {
+        "question": "جهت پاکسازی دیسک و حذف فایل های اضافی و موقت از کدام گزینه استفاده می شود؟",
+        "selected": "Disk cleanup",
+        "correct": "Disk cleanup"
+      },
+      {
+        "question": "کدام گزینه پنجره های باز روی میزکار را به صورت آبشاری مرتب میکند؟",
+        "selected": "Show desktop",
+        "correct": "Cascade Windows"
+      },
+      {
+        "question": "به عمل فشردن و رهاکردن سریع یکی از کلیدهای ماوس چه گفته میشود؟",
+        "selected": "کلیک",
+        "correct": "کلیک"
+      },
+      {
+        "question": "زمان انتظار سیستم بر حسب دقیقه در کدام قسمت محافظ صفحه نمایش تنظیم می شود؟",
+        "selected": "Wait",
+        "correct": "Wait"
+      },
+      {
+        "question": "کدام ابزار در برنامه نقاشی برای بزرگ نمایی تصویر استفاده می شود؟",
+        "selected": null,
+        "correct": "Magnifier"
+      },
+      {
+        "question": "کدام گزینه در کادر Font ،در نرم افزار Notepad ،باعث ضخیم نوشتن متن ها میشود؟",
+        "selected": "Bold",
+        "correct": "Bold"
+      },
+      {
+        "question": "کدام گزینه یک کلید تابعی است؟",
+        "selected": "F10",
+        "correct": "F10"
+      },
+      {
+        "question": "کدام گزینه پسوند فایل های متنی می باشد؟",
+        "selected": ".txt",
+        "correct": ".txt"
+      },
+      {
+        "question": "کدام نوار ابزار، امکان تغییر زبان را به کار میدهد؟",
+        "selected": "Language Bar",
+        "correct": "Language Bar"
+      },
+      {
+        "question": "کدام کلید روی Case جهت راه اندازی دوباره رایانه میباشد؟",
+        "selected": "Power",
+        "correct": "Reset"
+      },
+      {
+        "question": "کدام دستور زیر برای تنظیم زمان سیستم کاربرد دارد؟",
+        "selected": "Timedate.cpl",
+        "correct": "Time"
+      },
+      {
+        "question": "کدام گزینه پنجره ها را به صورت افقی یا کاشی افقی مرتب می کند؟",
+        "selected": "Show Windows Side by Side",
+        "correct": "Show Windows Stacked"
+      },
+      {
+        "question": "میانبر برنامه ها در کدام پوشه قرار گیرد که هنگام بالا آمدن سیستم به طور خودکار اجرا شود؟",
+        "selected": "Users",
+        "correct": "Startup"
+      },
+      {
+        "question": "کلید میان بر جهت تغییر نام آیکن ها کدام گزینه می باشد؟",
+        "selected": "Ctrl+R",
+        "correct": "F2"
+      }
+    ],
+    "date": "2026-12-12T18:46:21.114Z"
   }
 ]
