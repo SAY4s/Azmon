@@ -8547,5 +8547,88 @@
       }
     ],
     "date": "2026-12-12T10:43:18.003Z"
+  },
+  {
+    "name": "حمید قنبری",
+    "nationalId": "4310201415",
+    "exam": "dip_user",
+    "score": 9,
+    "total": 14,
+    "percent": 64,
+    "wrong": 5,
+    "unanswered": 0,
+    "answers": [
+      {
+        "question": "کدام یک از کلیدهای زیر یک کلید ترکیبی می باشد؟",
+        "selected": "Shift",
+        "correct": "Shift"
+      },
+      {
+        "question": "کدام گزینه برای جابه جایی سریع بین حسابهای کاربری استفاده میشود؟",
+        "selected": "Sleep",
+        "correct": "Switch User"
+      },
+      {
+        "question": "کلید میانبر برای نمایش پنجره Help and support چیست؟",
+        "selected": "F1",
+        "correct": "F1"
+      },
+      {
+        "question": "کلید میان بر گزینه copy کدام گزینه است؟",
+        "selected": "Ctrl+C",
+        "correct": "Ctrl+C"
+      },
+      {
+        "question": "نشانه و سمبلهای روی میزکار چه نام دارند؟",
+        "selected": "Icon",
+        "correct": "Icon"
+      },
+      {
+        "question": "پسوند فایل های پشتیبان کدام گزینه می باشد؟",
+        "selected": ".bak",
+        "correct": ".bkf"
+      },
+      {
+        "question": "به دوبار سریع و پشت سرهم کلیک با دکمه سمت چپ ماوس، ........ میگویند",
+        "selected": "Double Click",
+        "correct": "Double Click"
+      },
+      {
+        "question": "کدام گزینه عبارتهای مورد جستجو را با \"یا\" پیوند میدهد؟",
+        "selected": "AND",
+        "correct": "OR"
+      },
+      {
+        "question": "کدام یک از انواع ویروس های زیر از طریق صندوق پستی وارد سیستم میشوند؟",
+        "selected": "Email_virus",
+        "correct": "Email_virus"
+      },
+      {
+        "question": "کدام گزینه یکی از راههای مقابله با برنامه های مخرب می باشد؟",
+        "selected": "پشتیبان گیری منظم از اطلاعات",
+        "correct": "نصب و به روزرسانی نرم افزارهای ضدویروس"
+      },
+      {
+        "question": "جهت پاکسازی دیسک و حذف فایل های اضافی و موقت از کدام گزینه استفاده می شود؟",
+        "selected": "Format",
+        "correct": "Disk cleanup"
+      },
+      {
+        "question": "کار گزینه ی Sounds ،در پنجره تنظیمات صفحه نمایش چیست؟",
+        "selected": "صدایی را به رویدادهای ویندوز اختصاص میدهد",
+        "correct": "صدایی را به رویدادهای ویندوز اختصاص میدهد"
+      },
+      {
+        "question": "در پنجره مدیریت برنامه کدام زبانه برای برنامه های در حال اجرا است ؟",
+        "selected": "Applications",
+        "correct": "Applications"
+      },
+      {
+        "question": "کدام یک از موارد زیر برای نام یک پوشه مجاز است؟",
+        "selected": "pbn.exe",
+        "correct": "pbn.exe"
+      }
+    ],
+    "date": "2026-12-12T10:48:48.515Z"
   }
 ]
