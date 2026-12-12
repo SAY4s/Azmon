@@ -8132,5 +8132,88 @@
       }
     ],
     "date": "2026-12-12T08:03:43.931Z"
+  },
+  {
+    "name": "فائزه داداشی",
+    "nationalId": "4312151679",
+    "exam": "dip_user",
+    "score": 14,
+    "total": 14,
+    "percent": 100,
+    "wrong": 0,
+    "unanswered": 0,
+    "answers": [
+      {
+        "question": "کدام حساب کاربری دارای اختیارات کامل بوده و میتواند اطلاعات سایر کاربران را مدیریت کند؟",
+        "selected": "Administrator",
+        "correct": "Administrator"
+      },
+      {
+        "question": "معمولا اولین حرفی که به درایوهای دیسک سخت اختصاص داده میشود چیست؟",
+        "selected": "C",
+        "correct": "C"
+      },
+      {
+        "question": "کدام دستور در Run برنامه ی مرکز کنترل را باز می کند؟",
+        "selected": "Control",
+        "correct": "Control"
+      },
+      {
+        "question": "در خصوصیات درایو کدام قسمت نشان دهنده فضای استفاده شده درایو است ؟",
+        "selected": "Used Space",
+        "correct": "Used Space"
+      },
+      {
+        "question": "کلید میان بر paste کدام گزینه می باشد؟",
+        "selected": "Ctrl+ V",
+        "correct": "Ctrl+ V"
+      },
+      {
+        "question": "کدام ابزار در نقاشی جهت تایپ متن استفاده می شود؟",
+        "selected": "Text",
+        "correct": "Text"
+      },
+      {
+        "question": "در محیط IE، کاربرد گزینه History چیست؟",
+        "selected": "نمایش تاریخچه سایت های باز شده",
+        "correct": "نمایش تاریخچه سایت های باز شده"
+      },
+      {
+        "question": "کدام گزینه تعریف مناسبی از Web Site ارائه میدهد؟",
+        "selected": "صفحات وبی که به شخص یا گروه خاصی تعلق داشته و روی یک سرویس گیرندهی اینترنتی قرار دارد",
+        "correct": "صفحات وبی که به شخص یا گروه خاصی تعلق داشته و روی یک سرویس گیرندهی اینترنتی قرار دارد"
+      },
+      {
+        "question": "کدام گزینه پنجره ها را به صورت افقی یا کاشی افقی مرتب می کند؟",
+        "selected": "Show Windows Stacked",
+        "correct": "Show Windows Stacked"
+      },
+      {
+        "question": "کدام گزینه پنجره های باز روی میزکار را به صورت آبشاری مرتب میکند؟",
+        "selected": "Cascade Windows",
+        "correct": "Cascade Windows"
+      },
+      {
+        "question": "کلید میانبر برای نمایش پنجره Help and support چیست؟",
+        "selected": "F1",
+        "correct": "F1"
+      },
+      {
+        "question": "وجود کدام کاراکتر در جلوی عبارت مورد جستجو باعث میشود که همه ی عبارتها به جز عبارت مورد جستجو بررسی شوند؟",
+        "selected": "-",
+        "correct": "-"
+      },
+      {
+        "question": "کلید میان بر گزینه Cut کدام گزینه است؟",
+        "selected": "Ctrl+X",
+        "correct": "Ctrl+X"
+      },
+      {
+        "question": "کدام گزینه یکی از انواع حافظه های اصلی است؟",
+        "selected": "RAM",
+        "correct": "RAM"
+      }
+    ],
+    "date": "2026-12-12T08:21:12.216Z"
   }
 ]
