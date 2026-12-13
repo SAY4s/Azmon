@@ -10705,5 +10705,88 @@
       }
     ],
     "date": "2026-12-13T19:17:54.182Z"
+  },
+  {
+    "name": "هانیه موسوی",
+    "nationalId": "4311497539",
+    "exam": "dip_user",
+    "score": 7,
+    "total": 14,
+    "percent": 50,
+    "wrong": 7,
+    "unanswered": 0,
+    "answers": [
+      {
+        "question": "مسیر پوشه جاری در کدام نوار در پنجره ها نمایش داده میشود؟",
+        "selected": "Menu Bar",
+        "correct": "Address Bar"
+      },
+      {
+        "question": "عملکرد کدام ویروس ساده و خطرناک می باشد و غالباً با تصاویر گرافیکی زیبا همراه است؟",
+        "selected": "Worm",
+        "correct": "Trojan"
+      },
+      {
+        "question": "در خصوصیات درایو کدام قسمت نشان دهنده فضای استفاده شده درایو است ؟",
+        "selected": "Used Space",
+        "correct": "Used Space"
+      },
+      {
+        "question": "کلید میان بر گزینه Reply چیست؟",
+        "selected": "Ctrl+R",
+        "correct": "Ctrl+R"
+      },
+      {
+        "question": "کاربرد برنامه Sound Recorder چیست؟",
+        "selected": "پخش صدا",
+        "correct": "ضبط صدا"
+      },
+      {
+        "question": "کلید میانبر برای نمایش پنجره Help and support چیست؟",
+        "selected": "F5",
+        "correct": "F1"
+      },
+      {
+        "question": "کدام گزینه برای تنظیم تعداد پیکسل، جهت نمایش وضوح مانیتور است؟",
+        "selected": "Refresh rate",
+        "correct": "Resolution"
+      },
+      {
+        "question": "جهت پاکسازی دیسک و حذف فایل های اضافی و موقت از کدام گزینه استفاده می شود؟",
+        "selected": "Disk cleanup",
+        "correct": "Disk cleanup"
+      },
+      {
+        "question": "نشانه و سمبلهای روی میزکار چه نام دارند؟",
+        "selected": "Icon",
+        "correct": "Icon"
+      },
+      {
+        "question": "کدام گزینه به لیست توزیع اشاره دارد؟",
+        "selected": "Contacts",
+        "correct": "Distribution list"
+      },
+      {
+        "question": "در برنامه ی Player Media Windows کدام دکمه جهت فعال یا غیرفعال کردن حالت تکرار است؟",
+        "selected": "Shuffle",
+        "correct": "Repeat"
+      },
+      {
+        "question": "مسیر پوشه جاری در کدام نوار در پنجره ها نمایش داده میشود؟",
+        "selected": "Address Bar",
+        "correct": "Address Bar"
+      },
+      {
+        "question": "کلید میان بر برای چاپ یک فایل چیست؟",
+        "selected": "Ctrl+ P",
+        "correct": "Ctrl+ P"
+      },
+      {
+        "question": "توسط برنامه Task Manager کدام یک از گزینه های زیر امکان پذیر نیست؟",
+        "selected": "مشاهده لیست برنامه های نصب شده",
+        "correct": "مشاهده لیست برنامه های نصب شده"
+      }
+    ],
+    "date": "2026-12-13T19:23:06.764Z"
   }
 ]
