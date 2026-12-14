@@ -81,5 +81,88 @@
       }
     ],
     "date": "2026-12-14T22:08:03.196Z"
+  },
+  {
+    "name": "محمدسجاد کرمی ها",
+    "nationalId": "4312126161",
+    "exam": "dip_user",
+    "score": 1,
+    "total": 14,
+    "percent": 7,
+    "wrong": 0,
+    "unanswered": 13,
+    "answers": [
+      {
+        "question": "کدام نوار ابزار، امکان تغییر زبان را به کار میدهد؟",
+        "selected": "Language Bar",
+        "correct": "Language Bar"
+      },
+      {
+        "question": "کدام گزینه جهت نمایش دائمی تذکرهای برنامه ی فعال در سینی نوار وظیفه می باشد؟",
+        "selected": null,
+        "correct": "Show icon and notification"
+      },
+      {
+        "question": "در صورتی که بر روی میزکار پنجرهای باز نباشد فشردن کدام کلیدها منجر به باز شدن پنجره ی Down Shut میشود؟",
+        "selected": null,
+        "correct": "Alt+ F4"
+      },
+      {
+        "question": "کدام گزینه به لیست توزیع اشاره دارد؟",
+        "selected": null,
+        "correct": "Distribution list"
+      },
+      {
+        "question": "کدام گزینه یکی از راه های تشخیص آلودگی سیستم است؟",
+        "selected": null,
+        "correct": "کاهش غیرعادی سرعت سیستم"
+      },
+      {
+        "question": "کدام گزینه برای جابه جایی سریع بین حسابهای کاربری استفاده میشود؟",
+        "selected": null,
+        "correct": "Switch User"
+      },
+      {
+        "question": "کدام گزینه یکی از راه های تشخیص آلودگی سیستم است؟",
+        "selected": null,
+        "correct": "همه موارد"
+      },
+      {
+        "question": "کلید میان بر paste کدام گزینه می باشد؟",
+        "selected": null,
+        "correct": "Ctrl+ V"
+      },
+      {
+        "question": "کدام گزینه به پوشه نامه های فرستاده شده اشاره دارد؟",
+        "selected": null,
+        "correct": "Sent"
+      },
+      {
+        "question": "کدام یک از ویروس های زیر با کپی زدن از خود تولیدمثل کرده و در سیستم پخش میشوند؟",
+        "selected": null,
+        "correct": "Worm"
+      },
+      {
+        "question": "جایگاه ذخیره سازی اطلاعات حذف شده به طور موقت، در کدام قسمت است؟",
+        "selected": null,
+        "correct": "Recycle Bin"
+      },
+      {
+        "question": "کدام دستگاه سیگنال های آنالوگ را به دیجیتال (وبالعکس) تبدیل می کند؟",
+        "selected": null,
+        "correct": "Modem"
+      },
+      {
+        "question": "کدام گزینه جهت بیشینه کردن پنجره ها است؟",
+        "selected": null,
+        "correct": "Maximize"
+      },
+      {
+        "question": "وجود علامت پیکان کوچک کنار یک آیکن، نشانه چیست؟",
+        "selected": null,
+        "correct": "آیکن میانبر"
+      }
+    ],
+    "date": "2026-12-14T22:08:12.581Z"
   }
 ]
