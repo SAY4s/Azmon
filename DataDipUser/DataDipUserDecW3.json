@@ -745,5 +745,88 @@
       }
     ],
     "date": "2026-12-15T09:45:29.444Z"
+  },
+  {
+    "name": "امیرحسین جوی",
+    "nationalId": "4311975147",
+    "exam": "dip_user",
+    "score": 8,
+    "total": 14,
+    "percent": 57,
+    "wrong": 6,
+    "unanswered": 0,
+    "answers": [
+      {
+        "question": "جهت پاکسازی دیسک و حذف فایل های اضافی و موقت از کدام گزینه استفاده می شود؟",
+        "selected": "Disk cleanup",
+        "correct": "Disk cleanup"
+      },
+      {
+        "question": "میانبر برنامه ها در کدام پوشه قرار گیرد که هنگام بالا آمدن سیستم به طور خودکار اجرا شود؟",
+        "selected": "Startup",
+        "correct": "Startup"
+      },
+      {
+        "question": "کدام گزینه تصویر را به اندازه ی صفحه نمایش نشان می دهد و نسبت ابعاد تصویر را حفظ می کند؟",
+        "selected": "Fill",
+        "correct": "Fill"
+      },
+      {
+        "question": "کدام یک از پسوندهای زیر جهت فایل های اجرایی می باشد؟",
+        "selected": ".exe",
+        "correct": ".exe"
+      },
+      {
+        "question": "کدام یک از پسوندهای زیر جهت فایل های اجرایی می باشد؟",
+        "selected": ".exe",
+        "correct": ".exe"
+      },
+      {
+        "question": "به بارگزاری فایل برروی اینترنت چه گویند؟",
+        "selected": "Download",
+        "correct": "Upload"
+      },
+      {
+        "question": "گزینه Open each folder in the same window در پنجره Folder Options چه عملی را انجام می دهد؟",
+        "selected": "هر پوشه را در پنجره فعلی باز میکند",
+        "correct": "هر پوشه را در پنجره فعلی باز میکند"
+      },
+      {
+        "question": "کدام گزینه از متداول ترین دستگاههای ورودی است که برای واردکردن داده ها و دستورات به رایانه استفاده می شود؟",
+        "selected": "Mouse",
+        "correct": "Keyboard"
+      },
+      {
+        "question": "کلید میانبر برای نمایش پنجره Help and support چیست؟",
+        "selected": "F2",
+        "correct": "F1"
+      },
+      {
+        "question": "کار گزینه ی Auto_hide the taskbar ،در کادر خصوصیات نوار وظیفه چیست؟",
+        "selected": "باعث کوچک شدن آیکن های نوار وظیفه میشود",
+        "correct": "باعث پنهان شدن نوار وظیفه میشود"
+      },
+      {
+        "question": "کلید میان بر گزینه copy کدام گزینه است؟",
+        "selected": "Ctrl+C",
+        "correct": "Ctrl+C"
+      },
+      {
+        "question": "کدام گزینه برای تنظیم تعداد پیکسل، جهت نمایش وضوح مانیتور است؟",
+        "selected": "Orientation",
+        "correct": "Resolution"
+      },
+      {
+        "question": "کدام گزینه جز دستگاه های خروجی میباشد؟",
+        "selected": "Microphone",
+        "correct": "PLOTTER"
+      },
+      {
+        "question": "کدام گزینه در کادر Font ،در نرم افزار Notepad ،باعث ضخیم نوشتن متن ها میشود؟",
+        "selected": "Bold",
+        "correct": "Bold"
+      }
+    ],
+    "date": "2026-12-15T11:38:11.882Z"
   }
 ]
