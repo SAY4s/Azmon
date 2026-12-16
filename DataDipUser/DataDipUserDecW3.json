@@ -4065,5 +4065,88 @@
       }
     ],
     "date": "2026-12-16T19:14:00.442Z"
+  },
+  {
+    "name": "رضا عسگری",
+    "nationalId": "5909985647",
+    "exam": "dip_user",
+    "score": 9,
+    "total": 14,
+    "percent": 64,
+    "wrong": 5,
+    "unanswered": 0,
+    "answers": [
+      {
+        "question": "کدام دستور در Run برای اجرای برنامه ی Paint استفاده می شود؟",
+        "selected": "Mspaint",
+        "correct": "Mspaint"
+      },
+      {
+        "question": "کلید میان بر گزینه Reply چیست؟",
+        "selected": "Ctrl+R",
+        "correct": "Ctrl+R"
+      },
+      {
+        "question": "کدام گزینه محلی برای نگهداری فایل های موسیقی می باشد؟",
+        "selected": "Music",
+        "correct": "Music"
+      },
+      {
+        "question": "فایل wav چه نوع فایلی محسوب میشود؟",
+        "selected": "فایل صوتی",
+        "correct": "فایل صوتی"
+      },
+      {
+        "question": "وجود علامت پیکان کوچک کنار یک آیکن، نشانه چیست؟",
+        "selected": "آیکن میانبر",
+        "correct": "آیکن میانبر"
+      },
+      {
+        "question": "کدام یک از پسوندهای زیر جهت فایل های اجرایی می باشد؟",
+        "selected": ".txt",
+        "correct": ".exe"
+      },
+      {
+        "question": "کدام یک از موارد زیر برای نام یک پوشه مجاز است؟",
+        "selected": "pbn.exe",
+        "correct": "pbn.exe"
+      },
+      {
+        "question": "کدام گزینه جهت نمایش دائمی تذکرهای برنامه ی فعال در سینی نوار وظیفه می باشد؟",
+        "selected": "Show all icons",
+        "correct": "Show icon and notification"
+      },
+      {
+        "question": "مهمترین و اصلی ترین آیکن ویندوز که برای نمایش و مدیریت همه فایلها، پوشه ها و ... استفاده میشود، چیست؟",
+        "selected": "Recycle Bin",
+        "correct": "Computer"
+      },
+      {
+        "question": "کلید میان بر ذخیره ی یک فایل در نرم افزارهای متنی چیست؟",
+        "selected": "Ctrl+P",
+        "correct": "Ctrl+S"
+      },
+      {
+        "question": "کلید میان بر برای ذخیره سازی یک سند کدام گزینه می باشد؟",
+        "selected": "Ctrl+S",
+        "correct": "Ctrl+S"
+      },
+      {
+        "question": "کار گزینه ی Auto_hide the taskbar ،در کادر خصوصیات نوار وظیفه چیست؟",
+        "selected": "باعث پنهان شدن نوار وظیفه میشود",
+        "correct": "باعث پنهان شدن نوار وظیفه میشود"
+      },
+      {
+        "question": "کار کلید Enter چیست؟",
+        "selected": "اجرای فرمان ها و ورود اطلاعات",
+        "correct": "اجرای فرمان ها و ورود اطلاعات"
+      },
+      {
+        "question": "کدام دستگاه سیگنال های آنالوگ را به دیجیتال (وبالعکس) تبدیل می کند؟",
+        "selected": "Router",
+        "correct": "Modem"
+      }
+    ],
+    "date": "2026-12-16T19:18:14.781Z"
   }
 ]
