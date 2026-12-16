@@ -2903,5 +2903,88 @@
       }
     ],
     "date": "2026-12-16T16:34:33.417Z"
+  },
+  {
+    "name": "رضا عسگری",
+    "nationalId": "5909985647",
+    "exam": "dip_user",
+    "score": 11,
+    "total": 14,
+    "percent": 79,
+    "wrong": 3,
+    "unanswered": 0,
+    "answers": [
+      {
+        "question": "در صورتی که بر روی میزکار پنجرهای باز نباشد فشردن کدام کلیدها منجر به باز شدن پنجره ی Down Shut میشود؟",
+        "selected": "Alt+ F4",
+        "correct": "Alt+ F4"
+      },
+      {
+        "question": "کاربر مدیر یا اصلی برنامه چه نام دارد؟",
+        "selected": "Standard User",
+        "correct": "Administrator"
+      },
+      {
+        "question": "کدام گزینه پسوند فایل های متنی می باشد؟",
+        "selected": ".txt",
+        "correct": ".txt"
+      },
+      {
+        "question": "کدام گزینه صحیح است؟",
+        "selected": "با درگ یک فایل به سطل بازیافت،بطور پیش فرض امکان بازیابی آن وجود دارد",
+        "correct": "با درگ یک فایل به سطل بازیافت،بطور پیش فرض امکان بازیابی آن وجود دارد"
+      },
+      {
+        "question": "کدام گزینه یکی از راه های تشخیص آلودگی سیستم است؟",
+        "selected": "همه موارد",
+        "correct": "همه موارد"
+      },
+      {
+        "question": "کدام نوار ابزار، امکان تغییر زبان را به کار میدهد؟",
+        "selected": "Menu Bar",
+        "correct": "Language Bar"
+      },
+      {
+        "question": "کدام پسوند به موسسات دولتی مربوط است؟",
+        "selected": ".gov",
+        "correct": ".gov"
+      },
+      {
+        "question": "کدام گزینه پنجره های باز روی میزکار را به صورت آبشاری مرتب میکند؟",
+        "selected": "Show Windows Stacked",
+        "correct": "Cascade Windows"
+      },
+      {
+        "question": "علامت تیک کنار نام چاپگر به چه معنی است؟",
+        "selected": "چاپگر پیشفرض است",
+        "correct": "چاپگر پیشفرض است"
+      },
+      {
+        "question": "شرکتی که وظیفه ی ارائه ی خدمات اینترنتی به کاربران را بر عهده دارد چه نامیده میشود؟",
+        "selected": "ISP",
+        "correct": "ISP"
+      },
+      {
+        "question": "کار گزینه ی Panel Control در منوی Start چیست؟",
+        "selected": "تنظیم و پیکربندی ویندوز",
+        "correct": "تنظیم و پیکربندی ویندوز"
+      },
+      {
+        "question": "کدام گزینه تصویر را به اندازه ی صفحه نمایش نشان می دهد و نسبت ابعاد تصویر را حفظ می کند؟",
+        "selected": "Fill",
+        "correct": "Fill"
+      },
+      {
+        "question": "کدام یک از انواع ویروس های زیر از طریق صندوق پستی وارد سیستم میشوند؟",
+        "selected": "Email_virus",
+        "correct": "Email_virus"
+      },
+      {
+        "question": "کلید میان بر گزینه Reply چیست؟",
+        "selected": "Ctrl+R",
+        "correct": "Ctrl+R"
+      }
+    ],
+    "date": "2026-12-16T16:39:07.071Z"
   }
 ]
