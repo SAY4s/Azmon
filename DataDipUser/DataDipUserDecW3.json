@@ -4148,5 +4148,88 @@
       }
     ],
     "date": "2026-12-16T19:18:14.781Z"
+  },
+  {
+    "name": "رضا عسگری",
+    "nationalId": "5909985647",
+    "exam": "dip_user",
+    "score": 7,
+    "total": 14,
+    "percent": 50,
+    "wrong": 7,
+    "unanswered": 0,
+    "answers": [
+      {
+        "question": "مسیر پوشه جاری در کدام نوار در پنجره ها نمایش داده میشود؟",
+        "selected": "Address Bar",
+        "correct": "Address Bar"
+      },
+      {
+        "question": "به مجموعه دستورالعمل ها و عملیاتی که برروی داده صورت می گیرد تا نتیجه مورد نظرکاربر حاصل شود؟",
+        "selected": "Process",
+        "correct": "Process"
+      },
+      {
+        "question": "کدام نوار ابزار، امکان تغییر زبان را به کار میدهد؟",
+        "selected": "Language Bar",
+        "correct": "Language Bar"
+      },
+      {
+        "question": "کدام گزینه باعث ادامه عملیات چاپ از نقطه توقف میشود؟",
+        "selected": "Pause",
+        "correct": "Resume"
+      },
+      {
+        "question": "کدام گزینه صحیح است؟",
+        "selected": "با درگ یک فایل به سطل بازیافت،بطور پیش فرض امکان بازیابی آن وجود دارد",
+        "correct": "با درگ یک فایل به سطل بازیافت،بطور پیش فرض امکان بازیابی آن وجود دارد"
+      },
+      {
+        "question": "کدام دستور در Run برای اجرای ماشین حساب استفاده می شود؟",
+        "selected": "Math",
+        "correct": "Calc"
+      },
+      {
+        "question": "گزینه Open each folder in the same window در پنجره Folder Options چه عملی را انجام می دهد؟",
+        "selected": "هر پوشه را در پنجره جدید باز میکند",
+        "correct": "هر پوشه را در پنجره فعلی باز میکند"
+      },
+      {
+        "question": "کدام یک از موارد زیر برای نام یک پوشه مجاز است؟",
+        "selected": "com1",
+        "correct": "pbn.exe"
+      },
+      {
+        "question": "کدام دستگاه سیگنال های آنالوگ را به دیجیتال (وبالعکس) تبدیل می کند؟",
+        "selected": "Switch",
+        "correct": "Modem"
+      },
+      {
+        "question": "کدام گزینه به لیست توزیع اشاره دارد؟",
+        "selected": "Address Book",
+        "correct": "Distribution list"
+      },
+      {
+        "question": "کدام گزینه جهت نمایش دائمی تذکرهای برنامه ی فعال در سینی نوار وظیفه می باشد؟",
+        "selected": "Show icon and notification",
+        "correct": "Show icon and notification"
+      },
+      {
+        "question": "زمان انتظار سیستم بر حسب دقیقه در کدام قسمت محافظ صفحه نمایش تنظیم می شود؟",
+        "selected": "Wait",
+        "correct": "Wait"
+      },
+      {
+        "question": "به ناحیه بالا و سمت چپ منوی Start که امکان دسترسی سریع به برنامه ها، پوشه ها و فایلها را ایجاد میکند ........... گفته میشود؟",
+        "selected": "لیست برنامه های اخیر",
+        "correct": "لیست برنامه های اخیر"
+      },
+      {
+        "question": "معمولا اولین حرفی که به درایوهای دیسک سخت اختصاص داده میشود چیست؟",
+        "selected": "D",
+        "correct": "C"
+      }
+    ],
+    "date": "2026-12-16T19:21:38.906Z"
   }
 ]
