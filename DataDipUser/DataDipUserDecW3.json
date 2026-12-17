@@ -7883,5 +7883,88 @@
       }
     ],
     "date": "2026-12-17T18:41:03.708Z"
+  },
+  {
+    "name": "حمید قنبری",
+    "nationalId": "4310201415",
+    "exam": "dip_user",
+    "score": 7,
+    "total": 14,
+    "percent": 50,
+    "wrong": 7,
+    "unanswered": 0,
+    "answers": [
+      {
+        "question": "جهت پاکسازی دیسک و حذف فایل های اضافی و موقت از کدام گزینه استفاده می شود؟",
+        "selected": "Format",
+        "correct": "Disk cleanup"
+      },
+      {
+        "question": "وجود علامت پیکان کوچک کنار یک آیکن، نشانه چیست؟",
+        "selected": "آیکن میانبر",
+        "correct": "آیکن میانبر"
+      },
+      {
+        "question": "کدام نوار ابزار، امکان تغییر زبان را به کار میدهد؟",
+        "selected": "Language Bar",
+        "correct": "Language Bar"
+      },
+      {
+        "question": "کدام گزینه برای جابه جایی سریع بین حسابهای کاربری استفاده میشود؟",
+        "selected": "Sleep",
+        "correct": "Switch User"
+      },
+      {
+        "question": "کدام حساب کاربری دارای اختیارات کامل بوده و میتواند اطلاعات سایر کاربران را مدیریت کند؟",
+        "selected": "Administrator",
+        "correct": "Administrator"
+      },
+      {
+        "question": "محل نگهداری نامه های ارسال نشده یا نیمه کاره کدام گزینه است؟",
+        "selected": "Drafts",
+        "correct": "Drafts"
+      },
+      {
+        "question": "کدام یک از ویروس های زیر با کپی زدن از خود تولیدمثل کرده و در سیستم پخش میشوند؟",
+        "selected": "Worm",
+        "correct": "Worm"
+      },
+      {
+        "question": "جهت سنجاق کردن آیکن یک برنامه به نوار وظیفه با کلیک راست بر روی آن از کدام گزینه میتوان استفاده کرد؟",
+        "selected": "Pin to Start Menu",
+        "correct": "Pin to Taskbar"
+      },
+      {
+        "question": "کلید میان بر گزینه Cut کدام گزینه است؟",
+        "selected": "Ctrl+C",
+        "correct": "Ctrl+X"
+      },
+      {
+        "question": "کلید میان بر paste کدام گزینه می باشد؟",
+        "selected": "Ctrl+ P",
+        "correct": "Ctrl+ V"
+      },
+      {
+        "question": "کدام گزینه تصویر پسزمینه را میکشد تا کل میزکار را بپوشاند و کل تصویر دیده میشود؟",
+        "selected": "Fit",
+        "correct": "Stretch"
+      },
+      {
+        "question": "کلید میان بر برای ذخیره سازی یک سند کدام گزینه می باشد؟",
+        "selected": "Ctrl+O",
+        "correct": "Ctrl+S"
+      },
+      {
+        "question": "کدام ابزار در نقاشی جهت تایپ متن استفاده می شود؟",
+        "selected": "Text",
+        "correct": "Text"
+      },
+      {
+        "question": "در زمان جستجو از کدام گزینه برای جستجوی فایلهایی که در یک بازهی زمانی معین تغییرداده شدهاند، استفاده میشود؟",
+        "selected": "Date Modified",
+        "correct": "Date Modified"
+      }
+    ],
+    "date": "2026-12-17T18:44:22.422Z"
   }
 ]
