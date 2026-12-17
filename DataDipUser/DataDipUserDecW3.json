@@ -6389,5 +6389,88 @@
       }
     ],
     "date": "2026-12-17T12:56:54.032Z"
+  },
+  {
+    "name": "رضا عسگری",
+    "nationalId": "5909985647",
+    "exam": "dip_user",
+    "score": 10,
+    "total": 14,
+    "percent": 71,
+    "wrong": 4,
+    "unanswered": 0,
+    "answers": [
+      {
+        "question": "کدام یک از انواع ویروس های زیر از طریق صندوق پستی وارد سیستم میشوند؟",
+        "selected": "Email_virus",
+        "correct": "Email_virus"
+      },
+      {
+        "question": "کدام گزینه یک کلید تابعی است؟",
+        "selected": "F10",
+        "correct": "F10"
+      },
+      {
+        "question": "به دریافت فایل از اینترنت چه می گویند؟",
+        "selected": "Upload",
+        "correct": "Download"
+      },
+      {
+        "question": "کلید میان بر گزینه copy کدام گزینه است؟",
+        "selected": "Ctrl+C",
+        "correct": "Ctrl+C"
+      },
+      {
+        "question": "شرکتی که وظیفه ی ارائه ی خدمات اینترنتی به کاربران را بر عهده دارد چه نامیده میشود؟",
+        "selected": "ISP",
+        "correct": "ISP"
+      },
+      {
+        "question": "کدام یک از پسوندهای زیر جهت فایل های اجرایی می باشد؟",
+        "selected": ".exe",
+        "correct": ".exe"
+      },
+      {
+        "question": "جهت پاکسازی دیسک و حذف فایل های اضافی و موقت از کدام گزینه استفاده می شود؟",
+        "selected": "Check disk",
+        "correct": "Disk cleanup"
+      },
+      {
+        "question": "کار گزینه ی Auto_hide the taskbar ،در کادر خصوصیات نوار وظیفه چیست؟",
+        "selected": "باعث پنهان شدن نوار وظیفه میشود",
+        "correct": "باعث پنهان شدن نوار وظیفه میشود"
+      },
+      {
+        "question": "کدام کلید روی Case جهت راه اندازی دوباره رایانه میباشد؟",
+        "selected": "Reset",
+        "correct": "Reset"
+      },
+      {
+        "question": "دستور پاک سازی صفحه ورودی Dos چیست؟",
+        "selected": "CLS",
+        "correct": "CLS"
+      },
+      {
+        "question": "کلید میان بر گزینه Reply چیست؟",
+        "selected": "Ctrl+R",
+        "correct": "Ctrl+R"
+      },
+      {
+        "question": "کدام گزینه در کادر Font ،در نرم افزار Notepad ،باعث ضخیم نوشتن متن ها میشود؟",
+        "selected": "Strikethrough",
+        "correct": "Bold"
+      },
+      {
+        "question": "فایل wav چه نوع فایلی محسوب میشود؟",
+        "selected": "فایل صوتی",
+        "correct": "فایل صوتی"
+      },
+      {
+        "question": "کدام گزینه آیکن ها را بصورت لیست همراه با جزئیات نمایش می دهد؟",
+        "selected": "List",
+        "correct": "Details"
+      }
+    ],
+    "date": "2026-12-17T13:00:57.798Z"
   }
 ]
