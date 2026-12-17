@@ -6140,5 +6140,88 @@
       }
     ],
     "date": "2026-12-17T12:42:16.388Z"
+  },
+  {
+    "name": "رضا عسگری",
+    "nationalId": "5909985647",
+    "exam": "dip_user",
+    "score": 7,
+    "total": 14,
+    "percent": 50,
+    "wrong": 7,
+    "unanswered": 0,
+    "answers": [
+      {
+        "question": "صفحات وب با چه پسوند هایی ذخیره می شوند؟",
+        "selected": ".htm",
+        "correct": ".htm"
+      },
+      {
+        "question": "به مجموعه دستورالعمل ها و عملیاتی که برروی داده صورت می گیرد تا نتیجه مورد نظرکاربر حاصل شود؟",
+        "selected": "Process",
+        "correct": "Process"
+      },
+      {
+        "question": "علامت تیک کنار نام چاپگر به چه معنی است؟",
+        "selected": "چاپگر پیشفرض است",
+        "correct": "چاپگر پیشفرض است"
+      },
+      {
+        "question": "کدام گزینه جهت نمایش دائمی تذکرهای برنامه ی فعال در سینی نوار وظیفه می باشد؟",
+        "selected": "Show all icons",
+        "correct": "Show icon and notification"
+      },
+      {
+        "question": "محل نگهداری نامه های ارسال نشده یا نیمه کاره کدام گزینه است؟",
+        "selected": "Sent Items",
+        "correct": "Drafts"
+      },
+      {
+        "question": "کدام گزینه صحیح نیست؟",
+        "selected": "پس از تغییر تصویر کاربر،برای مشاهده آن باید رایانه را راه اندازی مجدد کنید",
+        "correct": "پس از تغییر تصویر کاربر،برای مشاهده آن باید رایانه را راه اندازی مجدد کنید"
+      },
+      {
+        "question": "در دستور format کدام گزینه عملیات قالب بندی سریع را انجام می دهد؟",
+        "selected": "Compress",
+        "correct": "Quick Format"
+      },
+      {
+        "question": "مسیر پیش فرض ذخیره سازی فایل ها در اکثر نرم افزارها کدام گزینه می باشد؟",
+        "selected": "Desktop",
+        "correct": "Documents"
+      },
+      {
+        "question": "پسوند فایل های پشتیبان کدام گزینه می باشد؟",
+        "selected": ".bkf",
+        "correct": ".bkf"
+      },
+      {
+        "question": "کدام دستور زیر برای تنظیم زمان سیستم کاربرد دارد؟",
+        "selected": "Date",
+        "correct": "Time"
+      },
+      {
+        "question": "شرکتی که وظیفه ی ارائه ی خدمات اینترنتی به کاربران را بر عهده دارد چه نامیده میشود؟",
+        "selected": "URL",
+        "correct": "ISP"
+      },
+      {
+        "question": "دستور پاک سازی صفحه ورودی Dos چیست؟",
+        "selected": "COPY",
+        "correct": "CLS"
+      },
+      {
+        "question": "کار گزینه ی Panel Control در منوی Start چیست؟",
+        "selected": "تنظیم و پیکربندی ویندوز",
+        "correct": "تنظیم و پیکربندی ویندوز"
+      },
+      {
+        "question": "کدام پسوند به موسسات دولتی مربوط است؟",
+        "selected": ".gov",
+        "correct": ".gov"
+      }
+    ],
+    "date": "2026-12-17T12:48:29.511Z"
   }
 ]
