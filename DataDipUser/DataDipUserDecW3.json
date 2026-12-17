@@ -5476,5 +5476,88 @@
       }
     ],
     "date": "2026-12-17T09:47:28.006Z"
+  },
+  {
+    "name": "رضا عسگری",
+    "nationalId": "5909985647",
+    "exam": "dip_user",
+    "score": 9,
+    "total": 14,
+    "percent": 64,
+    "wrong": 5,
+    "unanswered": 0,
+    "answers": [
+      {
+        "question": "مهمترین و اصلی ترین آیکن ویندوز که برای نمایش و مدیریت همه فایلها، پوشه ها و ... استفاده میشود، چیست؟",
+        "selected": "Computer",
+        "correct": "Computer"
+      },
+      {
+        "question": "کدام گزینه برای حذف یک کار از صف چاپ به کار میرود؟",
+        "selected": "Cancel",
+        "correct": "Cancel"
+      },
+      {
+        "question": "کدام گزینه جهت نمایش دائمی تذکرهای برنامه ی فعال در سینی نوار وظیفه می باشد؟",
+        "selected": "Show all icons",
+        "correct": "Show icon and notification"
+      },
+      {
+        "question": "شرکتی که وظیفه ی ارائه ی خدمات اینترنتی به کاربران را بر عهده دارد چه نامیده میشود؟",
+        "selected": "URL",
+        "correct": "ISP"
+      },
+      {
+        "question": "کدام حساب کاربری دارای اختیارات کامل بوده و میتواند اطلاعات سایر کاربران را مدیریت کند؟",
+        "selected": "Administrator",
+        "correct": "Administrator"
+      },
+      {
+        "question": "در کدام حالت تصویر روی میزکار را میپوشاند و به دلیل عدم تغییر تناسب تصویر، ممکن است بخش هایی از تصویر دیده نشود؟",
+        "selected": "Fill",
+        "correct": "Fill"
+      },
+      {
+        "question": "کدام گزینه عبارتهای مورد جستجو را با \"یا\" پیوند میدهد؟",
+        "selected": "OR",
+        "correct": "OR"
+      },
+      {
+        "question": "جهت پاکسازی دیسک و حذف فایل های اضافی و موقت از کدام گزینه استفاده می شود؟",
+        "selected": "Check disk",
+        "correct": "Disk cleanup"
+      },
+      {
+        "question": "کدام ابزار در نقاشی جهت تایپ متن استفاده می شود؟",
+        "selected": "Text",
+        "correct": "Text"
+      },
+      {
+        "question": "کاربرد برنامه Disk Defragmenter چیست؟",
+        "selected": "یکپارچه سازی فضای سخت",
+        "correct": "یکپارچه سازی فضای سخت"
+      },
+      {
+        "question": "کدام گزینه جهت تنظیم محافظ صفحه نمایش کاربرد دارد؟",
+        "selected": "Desktop Background",
+        "correct": "Screen Saver"
+      },
+      {
+        "question": "کدام نوار ابزار، امکان تغییر زبان را به کار میدهد؟",
+        "selected": "Status Bar",
+        "correct": "Language Bar"
+      },
+      {
+        "question": "کدام یک از کلیدهای زیر یک کلید ترکیبی می باشد؟",
+        "selected": "Shift",
+        "correct": "Shift"
+      },
+      {
+        "question": "کدام گزینه تصویر را به اندازه ی صفحه نمایش نشان می دهد و نسبت ابعاد تصویر را حفظ می کند؟",
+        "selected": "Fill",
+        "correct": "Fill"
+      }
+    ],
+    "date": "2026-12-17T09:53:47.588Z"
   }
 ]
