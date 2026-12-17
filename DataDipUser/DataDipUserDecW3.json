@@ -7385,5 +7385,88 @@
       }
     ],
     "date": "2026-12-17T15:04:37.973Z"
+  },
+  {
+    "name": "رضا عسگری",
+    "nationalId": "5909985647",
+    "exam": "dip_user",
+    "score": 10,
+    "total": 14,
+    "percent": 71,
+    "wrong": 4,
+    "unanswered": 0,
+    "answers": [
+      {
+        "question": "زمان انتظار سیستم بر حسب دقیقه در کدام قسمت محافظ صفحه نمایش تنظیم می شود؟",
+        "selected": "Wait",
+        "correct": "Wait"
+      },
+      {
+        "question": "کار گزینه ی Panel Control در منوی Start چیست؟",
+        "selected": "تنظیم و پیکربندی ویندوز",
+        "correct": "تنظیم و پیکربندی ویندوز"
+      },
+      {
+        "question": "کدام گزینه یک کلید تابعی است؟",
+        "selected": "F10",
+        "correct": "F10"
+      },
+      {
+        "question": "در منوی سیستم یک پنجره، کدام گزینه پنجره را جا به جا میکند؟",
+        "selected": "Maximize",
+        "correct": "Move"
+      },
+      {
+        "question": "کدام گزینه از عوامل تأثیرگذار برسرعت کامپیوتر است؟",
+        "selected": "گزینه 1 و 2",
+        "correct": "گزینه 1 و 2"
+      },
+      {
+        "question": "صفحه ی وبی که به محض باز شدن IE مشاهده میشود چه نام دارد؟",
+        "selected": "Bookmarks",
+        "correct": "Home Page"
+      },
+      {
+        "question": "کدام گزینه جهت فشرده سازی اطلاعات کاربرد دارد؟",
+        "selected": "Library",
+        "correct": "Compressed Folder"
+      },
+      {
+        "question": "وجود کدام کاراکتر در جلوی عبارت مورد جستجو باعث میشود که همه ی عبارتها به جز عبارت مورد جستجو بررسی شوند؟",
+        "selected": "-",
+        "correct": "-"
+      },
+      {
+        "question": "جهت پاکسازی دیسک و حذف فایل های اضافی و موقت از کدام گزینه استفاده می شود؟",
+        "selected": "Disk defragmenter",
+        "correct": "Disk cleanup"
+      },
+      {
+        "question": "کدام گزینه یکی از راههای مقابله با برنامه های مخرب می باشد؟",
+        "selected": "نصب و به روزرسانی نرم افزارهای ضدویروس",
+        "correct": "نصب و به روزرسانی نرم افزارهای ضدویروس"
+      },
+      {
+        "question": "کدام گزینه جهت نمایش دائمی تذکرهای برنامه ی فعال در سینی نوار وظیفه می باشد؟",
+        "selected": "Show icon and notification",
+        "correct": "Show icon and notification"
+      },
+      {
+        "question": "کلید میان بر برای ذخیره سازی یک سند کدام گزینه می باشد؟",
+        "selected": "Ctrl+S",
+        "correct": "Ctrl+S"
+      },
+      {
+        "question": "کدام گزینه عبارتهای مورد جستجو را با \"یا\" پیوند میدهد؟",
+        "selected": "OR",
+        "correct": "OR"
+      },
+      {
+        "question": "کدام گزینه پسوند فایل های متنی می باشد؟",
+        "selected": ".txt",
+        "correct": ".txt"
+      }
+    ],
+    "date": "2026-12-17T15:07:59.138Z"
   }
 ]
