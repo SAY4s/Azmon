@@ -6057,5 +6057,88 @@
       }
     ],
     "date": "2026-12-17T12:37:20.834Z"
+  },
+  {
+    "name": "رضا عسگری",
+    "nationalId": "5909985647",
+    "exam": "dip_user",
+    "score": 8,
+    "total": 14,
+    "percent": 57,
+    "wrong": 6,
+    "unanswered": 0,
+    "answers": [
+      {
+        "question": "کدام گزینه جهت نمایش دائمی تذکرهای برنامه ی فعال در سینی نوار وظیفه می باشد؟",
+        "selected": "Show icon and notification",
+        "correct": "Show icon and notification"
+      },
+      {
+        "question": "کار گزینه Restore files from all users of this computer چیست؟",
+        "selected": "برای بازیابی فایل ها از نسخه های پشتیبان کلیه کاربران این رایانه استفاده میشود",
+        "correct": "برای بازیابی فایل ها از نسخه های پشتیبان کلیه کاربران این رایانه استفاده میشود"
+      },
+      {
+        "question": "کار گزینه ی Rename چیست؟",
+        "selected": "جابجایی یک فایل یا پوشه",
+        "correct": "تغییر نام یک فایل یا پوشه"
+      },
+      {
+        "question": "میانبر برنامه ها در کدام پوشه قرار گیرد که هنگام بالا آمدن سیستم به طور خودکار اجرا شود؟",
+        "selected": "Startup",
+        "correct": "Startup"
+      },
+      {
+        "question": "مسیر پوشه جاری در کدام نوار در پنجره ها نمایش داده میشود؟",
+        "selected": "Address Bar",
+        "correct": "Address Bar"
+      },
+      {
+        "question": "کدام گزینه در کادر Font ،در نرم افزار Notepad ،باعث ضخیم نوشتن متن ها میشود؟",
+        "selected": "Bold",
+        "correct": "Bold"
+      },
+      {
+        "question": "کدام گزینه یک کلید تابعی است؟",
+        "selected": "F10",
+        "correct": "F10"
+      },
+      {
+        "question": "محل نگهداری نامه های ارسال نشده یا نیمه کاره کدام گزینه است؟",
+        "selected": "Sent Items",
+        "correct": "Drafts"
+      },
+      {
+        "question": "به بارگزاری فایل برروی اینترنت چه گویند؟",
+        "selected": "Upload",
+        "correct": "Upload"
+      },
+      {
+        "question": "کدام گزینه برای حذف یک کار از صف چاپ به کار میرود؟",
+        "selected": "Properties",
+        "correct": "Cancel"
+      },
+      {
+        "question": "کلید میان بر ذخیره ی یک فایل در نرم افزارهای متنی چیست؟",
+        "selected": "Ctrl+N",
+        "correct": "Ctrl+S"
+      },
+      {
+        "question": "کدام کلیدها برای جابه جایی مکان نما در اسناد، صفحات وب و محیطهای ویرایشی کاربرد دارد؟",
+        "selected": "کلیدهای تابعی",
+        "correct": "کلیدهای پیمایشی"
+      },
+      {
+        "question": "کدام گزینه پنجره های باز روی میزکار را به صورت آبشاری مرتب میکند؟",
+        "selected": "Show Windows Stacked",
+        "correct": "Cascade Windows"
+      },
+      {
+        "question": "مسیر پیش فرض ذخیره سازی فایل ها در اکثر نرم افزارها کدام گزینه می باشد؟",
+        "selected": "Documents",
+        "correct": "Documents"
+      }
+    ],
+    "date": "2026-12-17T12:42:16.388Z"
   }
 ]
