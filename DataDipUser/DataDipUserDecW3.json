@@ -9792,5 +9792,88 @@
       }
     ],
     "date": "2026-12-18T09:37:44.373Z"
+  },
+  {
+    "name": "مهدی کشته کار",
+    "nationalId": "4311849011",
+    "exam": "dip_user",
+    "score": 14,
+    "total": 14,
+    "percent": 100,
+    "wrong": 0,
+    "unanswered": 0,
+    "answers": [
+      {
+        "question": "مهمترین و اصلی ترین آیکن ویندوز که برای نمایش و مدیریت همه فایلها، پوشه ها و... استفاده میشود، چیست؟",
+        "selected": "Computer",
+        "correct": "Computer"
+      },
+      {
+        "question": "کدام گزینه درباره Taskbar نادرست است؟",
+        "selected": "لیست برنامه های نصب شده روی ویندوز را نمایش میدهد",
+        "correct": "لیست برنامه های نصب شده روی ویندوز را نمایش میدهد"
+      },
+      {
+        "question": "جهت حذف کاراکترهای قبل از مکان نما از کدام کلید استفاده میشود؟",
+        "selected": "Backspace",
+        "correct": "Backspace"
+      },
+      {
+        "question": "کدام کلید از کلیدهایی است که در بالای صفحه کلید قرار دارد و برای اجرای عملیات خاص و تابعی به کار میرود؟",
+        "selected": "F8",
+        "correct": "F8"
+      },
+      {
+        "question": "کار گزینه ی Panel Control در منوی Start چیست؟",
+        "selected": "تنظیم و پیکربندی ویندوز",
+        "correct": "تنظیم و پیکربندی ویندوز"
+      },
+      {
+        "question": "کار کلید Enter چیست؟",
+        "selected": "اجرای فرمان ها و ورود اطلاعات",
+        "correct": "اجرای فرمان ها و ورود اطلاعات"
+      },
+      {
+        "question": "عمل کشیدن و رها کردن یک آیکن با ماوس چه نام دارد؟",
+        "selected": "Drag& Drop",
+        "correct": "Drag& Drop"
+      },
+      {
+        "question": "کدام گزینه به لیست توزیع اشاره دارد؟",
+        "selected": "Distribution list",
+        "correct": "Distribution list"
+      },
+      {
+        "question": "پسوند فایل های Word pad کدام گزینه می باشد؟",
+        "selected": ".rtf",
+        "correct": ".rtf"
+      },
+      {
+        "question": "کدام گزینه از موتورهای جستجو نیست؟",
+        "selected": "Roshd",
+        "correct": "Roshd"
+      },
+      {
+        "question": "کلید میانبر برای نمایش پنجره Help and support چیست؟",
+        "selected": "F1",
+        "correct": "F1"
+      },
+      {
+        "question": "به بارگزاری فایل برروی اینترنت چه گویند؟",
+        "selected": "Upload",
+        "correct": "Upload"
+      },
+      {
+        "question": "کاربر مدیر یا اصلی برنامه چه نام دارد؟",
+        "selected": "Administrator",
+        "correct": "Administrator"
+      },
+      {
+        "question": "کلید میان بر ذخیره ی یک فایل در نرم افزارهای متنی چیست؟",
+        "selected": "Ctrl+S",
+        "correct": "Ctrl+S"
+      }
+    ],
+    "date": "2026-12-18T09:38:49.532Z"
   }
 ]
