@@ -11037,5 +11037,88 @@
       }
     ],
     "date": "2026-12-18T18:09:14.957Z"
+  },
+  {
+    "name": "رضا عسگری",
+    "nationalId": "5909985647",
+    "exam": "dip_user",
+    "score": 10,
+    "total": 14,
+    "percent": 71,
+    "wrong": 4,
+    "unanswered": 0,
+    "answers": [
+      {
+        "question": "در محیط IE، کاربرد گزینه History چیست؟",
+        "selected": "نمایش تاریخچه سایت های باز شده",
+        "correct": "نمایش تاریخچه سایت های باز شده"
+      },
+      {
+        "question": "کدام گزینه جهت تنظیم محافظ صفحه نمایش کاربرد دارد؟",
+        "selected": "Window Color",
+        "correct": "Screen Saver"
+      },
+      {
+        "question": "کدام گزینه درباره Taskbar نادرست است؟",
+        "selected": "لیست برنامه های نصب شده روی ویندوز را نمایش میدهد",
+        "correct": "لیست برنامه های نصب شده روی ویندوز را نمایش میدهد"
+      },
+      {
+        "question": "به عمل فشردن و رهاکردن سریع یکی از کلیدهای ماوس چه گفته میشود؟",
+        "selected": "کلیک",
+        "correct": "کلیک"
+      },
+      {
+        "question": "کلید میان بر ذخیره ی یک فایل در نرم افزارهای متنی چیست؟",
+        "selected": "Ctrl+S",
+        "correct": "Ctrl+S"
+      },
+      {
+        "question": "به مجموعه دستورالعمل ها و عملیاتی که برروی داده صورت می گیرد تا نتیجه مورد نظرکاربر حاصل شود؟",
+        "selected": "Process",
+        "correct": "Process"
+      },
+      {
+        "question": "کلید میان بر برای ذخیره سازی یک سند کدام گزینه می باشد؟",
+        "selected": "Ctrl+S",
+        "correct": "Ctrl+S"
+      },
+      {
+        "question": "کدام یک از موارد زیر برای نام یک پوشه مجاز است؟",
+        "selected": "pbn.exe",
+        "correct": "pbn.exe"
+      },
+      {
+        "question": "کدام گزینه جهت فشرده سازی اطلاعات کاربرد دارد؟",
+        "selected": "Compressed Folder",
+        "correct": "Compressed Folder"
+      },
+      {
+        "question": "کلید میانبر برای نمایش پنجره Help and support چیست؟",
+        "selected": "F2",
+        "correct": "F1"
+      },
+      {
+        "question": "کدام دسته از نرم افزارها برای بهینه شدن نرم افزارهای دیگر مورد استفاده قرار می گیرند؟",
+        "selected": "نرم افزارهای کمکی",
+        "correct": "نرم افزارهای کمکی"
+      },
+      {
+        "question": "کدام گزینه تصویر پسزمینه را میکشد تا کل میزکار را بپوشاند و کل تصویر دیده میشود؟",
+        "selected": "Stretch",
+        "correct": "Stretch"
+      },
+      {
+        "question": "کدام گزینه برای حذف یک کار از صف چاپ به کار میرود؟",
+        "selected": "Properties",
+        "correct": "Cancel"
+      },
+      {
+        "question": "صفحه ی وبی که به محض باز شدن IE مشاهده میشود چه نام دارد؟",
+        "selected": "Bookmarks",
+        "correct": "Home Page"
+      }
+    ],
+    "date": "2026-12-18T18:12:41.015Z"
   }
 ]
