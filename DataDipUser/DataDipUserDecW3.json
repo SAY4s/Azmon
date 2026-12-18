@@ -11535,5 +11535,88 @@
       }
     ],
     "date": "2026-12-18T19:44:40.281Z"
+  },
+  {
+    "name": "مهدی کشته کار",
+    "nationalId": "4311849011",
+    "exam": "dip_user",
+    "score": 14,
+    "total": 14,
+    "percent": 100,
+    "wrong": 0,
+    "unanswered": 0,
+    "answers": [
+      {
+        "question": "عملکرد کدام ویروس ساده و خطرناک می باشد و غالباً با تصاویر گرافیکی زیبا همراه است؟",
+        "selected": "Trojan",
+        "correct": "Trojan"
+      },
+      {
+        "question": "کلید میانبر برای نمایش پنجره Help and support چیست؟",
+        "selected": "F1",
+        "correct": "F1"
+      },
+      {
+        "question": "در برنامه مدیریت وظیفه کدام زبانه برای نمایش برنامه های درحال اجرا میباشد؟",
+        "selected": "Applications",
+        "correct": "Applications"
+      },
+      {
+        "question": "تمامی برنامه های قابل اجرا و نصب شده ی ویندوز و کاربر داخل کدام قسمت منوی Start است؟",
+        "selected": "All Programs",
+        "correct": "All Programs"
+      },
+      {
+        "question": "به دریافت فایل از اینترنت چه می گویند؟",
+        "selected": "Download",
+        "correct": "Download"
+      },
+      {
+        "question": "در برنامه ی Notepad تیک داشتن کدام گزینه سبب می شود با رسیدن متن به انتهای پنجره متن از ناحیه مورد نظر شکسته شود و به خط بعد منتقل شود؟",
+        "selected": "Word Wrap",
+        "correct": "Word Wrap"
+      },
+      {
+        "question": "کدام دستگاه برای برقراری ارتباط بین دو کامپیوتر کاربرد دارد؟",
+        "selected": "گزینه 1 و 2",
+        "correct": "گزینه 1 و 2"
+      },
+      {
+        "question": "کدام گزینه به لیست توزیع اشاره دارد؟",
+        "selected": "Distribution list",
+        "correct": "Distribution list"
+      },
+      {
+        "question": "کدام گزینه جهت نمایش دائمی تذکرهای برنامه ی فعال در سینی نوار وظیفه می باشد؟",
+        "selected": "Show icon and notification",
+        "correct": "Show icon and notification"
+      },
+      {
+        "question": "کلید میان بر برای ذخیره سازی یک سند کدام گزینه می باشد؟",
+        "selected": "Ctrl+S",
+        "correct": "Ctrl+S"
+      },
+      {
+        "question": "مسیر پوشه جاری در کدام نوار در پنجره ها نمایش داده میشود؟",
+        "selected": "Address Bar",
+        "correct": "Address Bar"
+      },
+      {
+        "question": "کدام نوار ابزار، امکان تغییر زبان را به کار میدهد؟",
+        "selected": "Language Bar",
+        "correct": "Language Bar"
+      },
+      {
+        "question": "وجود کدام کاراکتر در جلوی عبارت مورد جستجو باعث میشود که همه ی عبارتها به جز عبارت مورد جستجو بررسی شوند؟",
+        "selected": "-",
+        "correct": "-"
+      },
+      {
+        "question": "کدام ابزار در برنامه نقاشی برای بزرگ نمایی تصویر استفاده می شود؟",
+        "selected": "Magnifier",
+        "correct": "Magnifier"
+      }
+    ],
+    "date": "2026-12-18T19:45:55.700Z"
   }
 ]
