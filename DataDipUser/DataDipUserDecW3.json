@@ -9211,5 +9211,88 @@
       }
     ],
     "date": "2026-12-18T08:56:36.722Z"
+  },
+  {
+    "name": "رضا عسگری",
+    "nationalId": "5909985647",
+    "exam": "dip_user",
+    "score": 11,
+    "total": 14,
+    "percent": 79,
+    "wrong": 3,
+    "unanswered": 0,
+    "answers": [
+      {
+        "question": "در برنامه نقاشی، کلید میان بر جهت بازکردن فایل های دیگر کدام گزینه است؟",
+        "selected": "Ctrl+O",
+        "correct": "Ctrl+O"
+      },
+      {
+        "question": "کدام گزینه در کادر Font ،در نرم افزار Notepad ،باعث ضخیم نوشتن متن ها میشود؟",
+        "selected": "Bold",
+        "correct": "Bold"
+      },
+      {
+        "question": "کلید میان بر گزینه copy کدام گزینه است؟",
+        "selected": "Ctrl+V",
+        "correct": "Ctrl+C"
+      },
+      {
+        "question": "کدام حساب کاربری دارای اختیارات کامل بوده و میتواند اطلاعات سایر کاربران را مدیریت کند؟",
+        "selected": "Limited User",
+        "correct": "Administrator"
+      },
+      {
+        "question": "کدام گزینه در خصوصیات درایو، فضای استفاده شده ی درایو را نمایش می دهد؟",
+        "selected": "Used Space",
+        "correct": "Used Space"
+      },
+      {
+        "question": "کدام گزینه باعث ادامه عملیات چاپ از نقطه توقف میشود؟",
+        "selected": "Restart",
+        "correct": "Resume"
+      },
+      {
+        "question": "جهت سنجاق کردن آیکن یک برنامه به نوار وظیفه با کلیک راست بر روی آن از کدام گزینه میتوان استفاده کرد؟",
+        "selected": "Pin to Taskbar",
+        "correct": "Pin to Taskbar"
+      },
+      {
+        "question": "مسیر پیش فرض ذخیره سازی فایل ها در اکثر نرم افزارها کدام گزینه می باشد؟",
+        "selected": "Documents",
+        "correct": "Documents"
+      },
+      {
+        "question": "در پنجره خصوصیات فایل ها کدام گزینه اندازه فایل برروی دیسک را مشخص می کند؟",
+        "selected": "Size on disk",
+        "correct": "Size on disk"
+      },
+      {
+        "question": "کدام گزینه محلی برای نگهداری فایل های موسیقی می باشد؟",
+        "selected": "Music",
+        "correct": "Music"
+      },
+      {
+        "question": "کدام بخش از یک پنجره، اطلاعاتی راجع به آیتم انتخاب شده را نمایش میدهد؟",
+        "selected": "پانل جزئیات",
+        "correct": "پانل جزئیات"
+      },
+      {
+        "question": "کار گزینه ی Panel Control در منوی Start چیست؟",
+        "selected": "تنظیم و پیکربندی ویندوز",
+        "correct": "تنظیم و پیکربندی ویندوز"
+      },
+      {
+        "question": "کار گزینه Restore files from all users of this computer چیست؟",
+        "selected": "برای بازیابی فایل ها از نسخه های پشتیبان کلیه کاربران این رایانه استفاده میشود",
+        "correct": "برای بازیابی فایل ها از نسخه های پشتیبان کلیه کاربران این رایانه استفاده میشود"
+      },
+      {
+        "question": "پسوند فایل های Word pad کدام گزینه می باشد؟",
+        "selected": ".rtf",
+        "correct": ".rtf"
+      }
+    ],
+    "date": "2026-12-18T09:02:51.111Z"
   }
 ]
