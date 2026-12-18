@@ -9709,5 +9709,88 @@
       }
     ],
     "date": "2026-12-18T09:36:39.013Z"
+  },
+  {
+    "name": "مهدی کشته کار",
+    "nationalId": "4311849011",
+    "exam": "dip_user",
+    "score": 13,
+    "total": 14,
+    "percent": 93,
+    "wrong": 1,
+    "unanswered": 0,
+    "answers": [
+      {
+        "question": "به دریافت فایل از اینترنت چه می گویند؟",
+        "selected": "Download",
+        "correct": "Download"
+      },
+      {
+        "question": "محل نگهداری نامه های ارسال نشده یا نیمه کاره کدام گزینه است؟",
+        "selected": "Drafts",
+        "correct": "Drafts"
+      },
+      {
+        "question": "کدام برنامه مخرب نیاز به برنامه ی میزبان ندارد و بدون استفاده از یک برنامه ی حامل به تمامی سطوح سیستم رایانه ای خزیده و نفوذ میکنند؟",
+        "selected": "Trojan",
+        "correct": "Worm"
+      },
+      {
+        "question": "جایگاه ذخیره سازی اطلاعات حذف شده به طور موقت، در کدام قسمت است؟",
+        "selected": "Recycle Bin",
+        "correct": "Recycle Bin"
+      },
+      {
+        "question": "کدام گزینه یک کلید تابعی است؟",
+        "selected": "F10",
+        "correct": "F10"
+      },
+      {
+        "question": "کدام گزینه تصویر را به اندازه ی صفحه نمایش نشان می دهد و نسبت ابعاد تصویر را حفظ می کند؟",
+        "selected": "Fill",
+        "correct": "Fill"
+      },
+      {
+        "question": "وجود علامت پیکان کوچک کنار یک آیکن، نشانه چیست؟",
+        "selected": "آیکن میانبر",
+        "correct": "آیکن میانبر"
+      },
+      {
+        "question": "کدام سوئیچ در فرمان Dir ،باعث نمایش اطلاعات به صورت صفحه به صفحه میشود؟",
+        "selected": "/p",
+        "correct": "/p"
+      },
+      {
+        "question": "جهت حذف کاراکترهای قبل از مکان نما از کدام کلید استفاده میشود؟",
+        "selected": "Backspace",
+        "correct": "Backspace"
+      },
+      {
+        "question": "کدام گزینه جز دستگاه های خروجی میباشد؟",
+        "selected": "PLOTTER",
+        "correct": "PLOTTER"
+      },
+      {
+        "question": "جهت حذف کاراکترهای قبل از مکان نما از کدام کلید استفاده میشود؟",
+        "selected": "Backspace",
+        "correct": "Backspace"
+      },
+      {
+        "question": "کدام گزینه کادر محاورهی وضعیت اتصال سرعت نقل و انتقال داده ها را نمایش میدهد؟",
+        "selected": "Speed",
+        "correct": "Speed"
+      },
+      {
+        "question": "کلید میان بر گزینه Cut کدام گزینه است؟",
+        "selected": "Ctrl+X",
+        "correct": "Ctrl+X"
+      },
+      {
+        "question": "به بارگزاری فایل برروی اینترنت چه گویند؟",
+        "selected": "Upload",
+        "correct": "Upload"
+      }
+    ],
+    "date": "2026-12-18T09:37:44.373Z"
   }
 ]
