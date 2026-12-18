@@ -10041,5 +10041,88 @@
       }
     ],
     "date": "2026-12-18T09:45:39.981Z"
+  },
+  {
+    "name": "رضا عسگری",
+    "nationalId": "5909985647",
+    "exam": "dip_user",
+    "score": 12,
+    "total": 14,
+    "percent": 86,
+    "wrong": 2,
+    "unanswered": 0,
+    "answers": [
+      {
+        "question": "جهت حذف کاراکترهای قبل از مکان نما از کدام کلید استفاده میشود؟",
+        "selected": "Backspace",
+        "correct": "Backspace"
+      },
+      {
+        "question": "کدام گزینه یکی از راه های تشخیص آلودگی سیستم است؟",
+        "selected": "همه موارد",
+        "correct": "همه موارد"
+      },
+      {
+        "question": "کار گزینه ی Auto_hide the taskbar ،در کادر خصوصیات نوار وظیفه چیست؟",
+        "selected": "باعث پنهان شدن نوار وظیفه میشود",
+        "correct": "باعث پنهان شدن نوار وظیفه میشود"
+      },
+      {
+        "question": "کدام نوار ابزار، امکان تغییر زبان را به کار میدهد؟",
+        "selected": "Status Bar",
+        "correct": "Language Bar"
+      },
+      {
+        "question": "در ارسال یک نامه اینترنتی،کدام ستون دربرگیرنده موضوع نامه است؟",
+        "selected": "Subject",
+        "correct": "Subject"
+      },
+      {
+        "question": "کدام پسوند به موسسات دولتی مربوط است؟",
+        "selected": ".gov",
+        "correct": ".gov"
+      },
+      {
+        "question": "کدام دسته از نرم افزارها برای بهینه شدن نرم افزارهای دیگر مورد استفاده قرار می گیرند؟",
+        "selected": "نرم افزارهای کمکی",
+        "correct": "نرم افزارهای کمکی"
+      },
+      {
+        "question": "کدام گزینه در کادر Font ،در نرم افزار Notepad ،باعث ضخیم نوشتن متن ها میشود؟",
+        "selected": "Underline",
+        "correct": "Bold"
+      },
+      {
+        "question": "دستور پاک سازی صفحه ورودی Dos چیست؟",
+        "selected": "CLS",
+        "correct": "CLS"
+      },
+      {
+        "question": "کدام گزینه عبارتهای مورد جستجو را با \"یا\" پیوند میدهد؟",
+        "selected": "OR",
+        "correct": "OR"
+      },
+      {
+        "question": "کدام یک از کلیدهای زیر یک کلید ترکیبی می باشد؟",
+        "selected": "Shift",
+        "correct": "Shift"
+      },
+      {
+        "question": "کلید میان بر گزینه copy کدام گزینه است؟",
+        "selected": "Ctrl+C",
+        "correct": "Ctrl+C"
+      },
+      {
+        "question": "کدام یک از انواع ویروس های زیر از طریق صندوق پستی وارد سیستم میشوند؟",
+        "selected": "Email_virus",
+        "correct": "Email_virus"
+      },
+      {
+        "question": "کدام یک از ویروس های زیر با کپی زدن از خود تولیدمثل کرده و در سیستم پخش میشوند؟",
+        "selected": "Worm",
+        "correct": "Worm"
+      }
+    ],
+    "date": "2026-12-18T09:49:18.160Z"
   }
 ]
