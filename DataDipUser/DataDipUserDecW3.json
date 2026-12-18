@@ -11286,5 +11286,88 @@
       }
     ],
     "date": "2026-12-18T19:31:42.614Z"
+  },
+  {
+    "name": "مهدی کشته کار",
+    "nationalId": "4311849011",
+    "exam": "dip_user",
+    "score": 0,
+    "total": 14,
+    "percent": 0,
+    "wrong": 0,
+    "unanswered": 14,
+    "answers": [
+      {
+        "question": "کدام یک از کلیدهای زیر یک کلید ترکیبی می باشد؟",
+        "selected": null,
+        "correct": "Shift"
+      },
+      {
+        "question": "در پنجره ی Format کدام گزینه برای ایجاد برچسب درایو انتخاب می شود؟",
+        "selected": null,
+        "correct": "Volume label"
+      },
+      {
+        "question": "کدام گزینه درباره Taskbar نادرست است؟",
+        "selected": null,
+        "correct": "لیست برنامه های نصب شده روی ویندوز را نمایش میدهد"
+      },
+      {
+        "question": "کار گزینه ی Sounds ،در پنجره تنظیمات صفحه نمایش چیست؟",
+        "selected": null,
+        "correct": "صدایی را به رویدادهای ویندوز اختصاص میدهد"
+      },
+      {
+        "question": "کلید میان بر گزینه Cut کدام گزینه است؟",
+        "selected": null,
+        "correct": "Ctrl+X"
+      },
+      {
+        "question": "کدام گزینه تصویر را به اندازه ی صفحه نمایش نشان می دهد و نسبت ابعاد تصویر را حفظ می کند؟",
+        "selected": null,
+        "correct": "Fill"
+      },
+      {
+        "question": "کدام نوار ابزار، امکان تغییر زبان را به کار میدهد؟",
+        "selected": null,
+        "correct": "Language Bar"
+      },
+      {
+        "question": "در برنامه ی Notepad تیک داشتن کدام گزینه سبب می شود با رسیدن متن به انتهای پنجره متن از ناحیه مورد نظر شکسته شود و به خط بعد منتقل شود؟",
+        "selected": null,
+        "correct": "Word Wrap"
+      },
+      {
+        "question": "کدام گزینه برای جابه جایی سریع بین حسابهای کاربری استفاده میشود؟",
+        "selected": null,
+        "correct": "Switch User"
+      },
+      {
+        "question": "کدام دستگاه برای برقراری ارتباط بین دو کامپیوتر کاربرد دارد؟",
+        "selected": null,
+        "correct": "گزینه 1 و 2"
+      },
+      {
+        "question": "کدام یک از موارد زیر برای نام یک پوشه مجاز است؟",
+        "selected": null,
+        "correct": "pbn.exe"
+      },
+      {
+        "question": "جهت مرتب سازی پنجره ها به صورت عمودی یا کاشی عمودی از کدام گزینه استفاده میگردد؟",
+        "selected": null,
+        "correct": "Show Windows Side by Side"
+      },
+      {
+        "question": "عمل کشیدن و رها کردن یک آیکن با ماوس چه نام دارد؟",
+        "selected": null,
+        "correct": "Drag& Drop"
+      },
+      {
+        "question": "به بارگزاری فایل برروی اینترنت چه گویند؟",
+        "selected": null,
+        "correct": "Upload"
+      }
+    ],
+    "date": "2026-12-18T19:42:32.299Z"
   }
 ]
