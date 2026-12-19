@@ -13942,5 +13942,88 @@
       }
     ],
     "date": "2026-12-19T08:10:45.838Z"
+  },
+  {
+    "name": "هانیه موسوی",
+    "nationalId": "4311497539",
+    "exam": "dip_user",
+    "score": 7,
+    "total": 14,
+    "percent": 50,
+    "wrong": 7,
+    "unanswered": 0,
+    "answers": [
+      {
+        "question": "مسیر پیش فرض ذخیره سازی فایل ها در اکثر نرم افزارها کدام گزینه می باشد؟",
+        "selected": "Downloads",
+        "correct": "Documents"
+      },
+      {
+        "question": "کدام ابزار در برنامه نقاشی برای بزرگ نمایی تصویر استفاده می شود؟",
+        "selected": "Magnifier",
+        "correct": "Magnifier"
+      },
+      {
+        "question": "وجود کدام کاراکتر در جلوی عبارت مورد جستجو باعث میشود که همه ی عبارتها به جز عبارت مورد جستجو بررسی شوند؟",
+        "selected": "-",
+        "correct": "-"
+      },
+      {
+        "question": "کدام ابزار در برنامه نقاشی برای رنگ آمیزی ناحیه های بسته شکل استفاده می شود؟",
+        "selected": "Fill with color",
+        "correct": "Fill with color"
+      },
+      {
+        "question": "صفحات وب با چه پسوند هایی ذخیره می شوند؟",
+        "selected": ".php",
+        "correct": ".htm"
+      },
+      {
+        "question": "کلید میان بر برای چاپ یک فایل چیست؟",
+        "selected": "Ctrl+ N",
+        "correct": "Ctrl+ P"
+      },
+      {
+        "question": "در کدام حالت تصویر روی میزکار را میپوشاند و به دلیل عدم تغییر تناسب تصویر، ممکن است بخش هایی از تصویر دیده نشود؟",
+        "selected": "Stretch",
+        "correct": "Fill"
+      },
+      {
+        "question": "کلید میانبر برای نمایش پنجره Help and support چیست؟",
+        "selected": "F1",
+        "correct": "F1"
+      },
+      {
+        "question": "کلید میان بر برای ذخیره سازی یک سند کدام گزینه می باشد؟",
+        "selected": "Ctrl+S",
+        "correct": "Ctrl+S"
+      },
+      {
+        "question": "جهت لغو فرمان و بستن کادرهای محاورهای از کدام کلید میتوان استفاده کرد؟",
+        "selected": "Enter",
+        "correct": "Esc"
+      },
+      {
+        "question": "کاربر مدیر یا اصلی برنامه چه نام دارد؟",
+        "selected": "Administrator",
+        "correct": "Administrator"
+      },
+      {
+        "question": "پسوند فایل های Word pad کدام گزینه می باشد؟",
+        "selected": ".rtf",
+        "correct": ".rtf"
+      },
+      {
+        "question": "کدام گزینه عبارتهای مورد جستجو را با \"یا\" پیوند میدهد؟",
+        "selected": "AND",
+        "correct": "OR"
+      },
+      {
+        "question": "وجود علامت پیکان کوچک کنار یک آیکن، نشانه چیست؟",
+        "selected": "آیکن اصلی",
+        "correct": "آیکن میانبر"
+      }
+    ],
+    "date": "2026-12-19T08:11:01.628Z"
   }
 ]
