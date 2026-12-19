@@ -12863,5 +12863,88 @@
       }
     ],
     "date": "2026-12-19T06:22:49.613Z"
+  },
+  {
+    "name": "رضا عسگری",
+    "nationalId": "5909985647",
+    "exam": "dip_user",
+    "score": 11,
+    "total": 14,
+    "percent": 79,
+    "wrong": 3,
+    "unanswered": 0,
+    "answers": [
+      {
+        "question": "جهت پاکسازی دیسک و حذف فایل های اضافی و موقت از کدام گزینه استفاده می شود؟",
+        "selected": "Disk cleanup",
+        "correct": "Disk cleanup"
+      },
+      {
+        "question": "کدام یک از ویروس های زیر با کپی زدن از خود تولیدمثل کرده و در سیستم پخش میشوند؟",
+        "selected": "Worm",
+        "correct": "Worm"
+      },
+      {
+        "question": "کدام گزینه جزدستگاه های خروجی می یاشد؟",
+        "selected": "PLOTTER",
+        "correct": "PLOTTER"
+      },
+      {
+        "question": "جهت پاکسازی دیسک و حذف فایل های اضافی و موقت از کدام گزینه استفاده می شود؟",
+        "selected": "Disk cleanup",
+        "correct": "Disk cleanup"
+      },
+      {
+        "question": "کدام گزینه کادر محاورهی وضعیت اتصال سرعت نقل و انتقال داده ها را نمایش میدهد؟",
+        "selected": "Protocol",
+        "correct": "Speed"
+      },
+      {
+        "question": "کدام یک از گزینه های زیر در قوانین نام گذاری صحیح نمی باشد؟",
+        "selected": "حداقل طول نام باید 255 کاراکتر باشد",
+        "correct": "حداقل طول نام باید 255 کاراکتر باشد"
+      },
+      {
+        "question": "کدام کلید میان بر برای دوباره باز شدن سایت مورد استفاده قرار می گیرد؟",
+        "selected": "F5",
+        "correct": "F5"
+      },
+      {
+        "question": "کلید میان بر برای ذخیره سازی یک سند کدام گزینه می باشد؟",
+        "selected": "Ctrl+S",
+        "correct": "Ctrl+S"
+      },
+      {
+        "question": "کلید میان بر paste کدام گزینه می باشد؟",
+        "selected": "Ctrl+ X",
+        "correct": "Ctrl+ V"
+      },
+      {
+        "question": "کاربرد برنامه Sound Recorder چیست؟",
+        "selected": "ضبط صدا",
+        "correct": "ضبط صدا"
+      },
+      {
+        "question": "دستور Ali Rd چه عملی را در پنجره CMD انجام می دهد؟",
+        "selected": "پوشه خالی Ali را حذف می کند",
+        "correct": "پوشه خالی Ali را حذف می کند"
+      },
+      {
+        "question": "معمولا اولین حرفی که به درایوهای دیسک سخت اختصاص داده میشود چیست؟",
+        "selected": "C",
+        "correct": "C"
+      },
+      {
+        "question": "کدام ابزار در برنامه نقاشی برای رنگ آمیزی ناحیه های بسته شکل استفاده می شود؟",
+        "selected": "Airbrush",
+        "correct": "Fill with color"
+      },
+      {
+        "question": "کدام یک از پسوندهای زیر جهت فایل های اجرایی می باشد؟",
+        "selected": ".exe",
+        "correct": ".exe"
+      }
+    ],
+    "date": "2026-12-19T06:27:52.714Z"
   }
 ]
