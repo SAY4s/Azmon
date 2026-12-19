@@ -15602,5 +15602,88 @@
       }
     ],
     "date": "2026-12-19T17:31:54.810Z"
+  },
+  {
+    "name": "علی فرهنگ",
+    "nationalId": "1372056505",
+    "exam": "dip_user",
+    "score": 10,
+    "total": 14,
+    "percent": 71,
+    "wrong": 4,
+    "unanswered": 0,
+    "answers": [
+      {
+        "question": "در ارسال یک نامه اینترنتی،کدام ستون دربرگیرنده موضوع نامه است؟",
+        "selected": "Subject",
+        "correct": "Subject"
+      },
+      {
+        "question": "در کدام پوشه، تمام برنامه های موجود در آن، در زمان شروع به کار ویندوز به طور خودکار اجرا می شود؟",
+        "selected": "Startup",
+        "correct": "Startup"
+      },
+      {
+        "question": "به بارگزاری فایل برروی اینترنت چه گویند؟",
+        "selected": "Upload",
+        "correct": "Upload"
+      },
+      {
+        "question": "کدام گزینه تصویر را به اندازه ی صفحه نمایش نشان می دهد و نسبت ابعاد تصویر را حفظ می کند؟",
+        "selected": "Stretch",
+        "correct": "Fill"
+      },
+      {
+        "question": "کدام گزینه محلی برای نگهداری فایل های موسیقی می باشد؟",
+        "selected": "Music",
+        "correct": "Music"
+      },
+      {
+        "question": "جهت سنجاق کردن آیکن یک برنامه به نوار وظیفه با کلیک راست بر روی آن از کدام گزینه میتوان استفاده کرد؟",
+        "selected": "Pin to Taskbar",
+        "correct": "Pin to Taskbar"
+      },
+      {
+        "question": "کدام گزینه پنجره های باز روی میزکار را به صورت آبشاری مرتب میکند؟",
+        "selected": "Show Windows Side by Side",
+        "correct": "Cascade Windows"
+      },
+      {
+        "question": "در زمان جستجو از کدام گزینه برای جستجوی فایلهایی که در یک بازهی زمانی معین تغییرداده شدهاند، استفاده میشود؟",
+        "selected": "Date Modified",
+        "correct": "Date Modified"
+      },
+      {
+        "question": "جهت سنجاق کردن آیکن یک برنامه به نوار وظیفه با کلیک راست بر روی آن از کدام گزینه میتوان استفاده کرد؟",
+        "selected": "Pin to Taskbar",
+        "correct": "Pin to Taskbar"
+      },
+      {
+        "question": "کدام گزینه برای جابه جایی سریع بین حسابهای کاربری استفاده میشود؟",
+        "selected": "Switch User",
+        "correct": "Switch User"
+      },
+      {
+        "question": "کدام یک از ویروس های زیر با کپی زدن از خود تولیدمثل کرده و در سیستم پخش میشوند؟",
+        "selected": "Trojan",
+        "correct": "Worm"
+      },
+      {
+        "question": "در دستور format کدام گزینه عملیات قالب بندی سریع را انجام می دهد؟",
+        "selected": "Enable File and Folder Compression",
+        "correct": "Quick Format"
+      },
+      {
+        "question": "کدام یک از گزینه های زیر در قوانین نام گذاری صحیح نمی باشد؟",
+        "selected": "حداقل طول نام باید 255 کاراکتر باشد",
+        "correct": "حداقل طول نام باید 255 کاراکتر باشد"
+      },
+      {
+        "question": "محل نگهداری نامه های ارسال نشده یا نیمه کاره کدام گزینه است؟",
+        "selected": "Drafts",
+        "correct": "Drafts"
+      }
+    ],
+    "date": "2026-12-19T17:42:53.971Z"
   }
 ]
