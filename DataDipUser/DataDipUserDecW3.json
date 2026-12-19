@@ -14025,5 +14025,88 @@
       }
     ],
     "date": "2026-12-19T08:11:01.628Z"
+  },
+  {
+    "name": "رضا عسگری",
+    "nationalId": "5909985647",
+    "exam": "dip_user",
+    "score": 6,
+    "total": 14,
+    "percent": 43,
+    "wrong": 8,
+    "unanswered": 0,
+    "answers": [
+      {
+        "question": "کلید میان بر گزینه Cut کدام گزینه است؟",
+        "selected": "Ctrl+C",
+        "correct": "Ctrl+X"
+      },
+      {
+        "question": "مسیر پیش فرض ذخیره سازی فایل ها در اکثر نرم افزارها کدام گزینه می باشد؟",
+        "selected": "Downloads",
+        "correct": "Documents"
+      },
+      {
+        "question": "کدام گزینه جز دستگاه های قابل حمل محسوب نمیشود؟",
+        "selected": "دیسک منطقی",
+        "correct": "دیسک منطقی"
+      },
+      {
+        "question": "کدام گزینه جهت تنظیم محافظ صفحه نمایش کاربرد دارد؟",
+        "selected": "Window Color",
+        "correct": "Screen Saver"
+      },
+      {
+        "question": "کدام گزینه تصویر پسزمینه را میکشد تا کل میزکار را بپوشاند و کل تصویر دیده میشود؟",
+        "selected": "Stretch",
+        "correct": "Stretch"
+      },
+      {
+        "question": "کدام یک از کلیدهای زیر یک کلید ترکیبی می باشد؟",
+        "selected": "F1",
+        "correct": "Shift"
+      },
+      {
+        "question": "کدام دستور در Run برای اجرای برنامه ی Paint استفاده می شود؟",
+        "selected": "Draw",
+        "correct": "Mspaint"
+      },
+      {
+        "question": "محل نگهداری نامه های ارسال نشده یا نیمه کاره کدام گزینه است؟",
+        "selected": "Drafts",
+        "correct": "Drafts"
+      },
+      {
+        "question": "کدام گزینه یکی از انواع حافظه های اصلی است؟",
+        "selected": "RAM",
+        "correct": "RAM"
+      },
+      {
+        "question": "میانبر برنامه ها در کدام پوشه قرار گیرد که هنگام بالا آمدن سیستم به طور خودکار اجرا شود؟",
+        "selected": "Users",
+        "correct": "Startup"
+      },
+      {
+        "question": "در نرم افزار Outlook، با استفاده از کدام کلیدها می توان یک نامه ی جدید جهت ارسال ایجاد کرد؟",
+        "selected": "Ctrl+ F",
+        "correct": "Ctrl+ N"
+      },
+      {
+        "question": "در ارسال یک نامه اینترنتی،کدام ستون دربرگیرنده موضوع نامه است؟",
+        "selected": "To",
+        "correct": "Subject"
+      },
+      {
+        "question": "کلید میان بر گزینه copy کدام گزینه است؟",
+        "selected": "Ctrl+C",
+        "correct": "Ctrl+C"
+      },
+      {
+        "question": "کدام نوار ابزار، امکان تغییر زبان را به کار میدهد؟",
+        "selected": "Language Bar",
+        "correct": "Language Bar"
+      }
+    ],
+    "date": "2026-12-19T08:18:16.461Z"
   }
 ]
