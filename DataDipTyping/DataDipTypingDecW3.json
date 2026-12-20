@@ -247,5 +247,88 @@
       }
     ],
     "date": "2026-12-20T08:30:57.475Z"
+  },
+  {
+    "name": "محمدرضا حسینی",
+    "nationalId": "7280085547",
+    "exam": "dip_typing",
+    "score": 3,
+    "total": 14,
+    "percent": 21,
+    "wrong": 11,
+    "unanswered": 0,
+    "answers": [
+      {
+        "question": "کدام دسته از Shape شامل اشکال شبیه به ابر یا اشکال راهنما است؟",
+        "selected": "Block Arrows",
+        "correct": "Callouts"
+      },
+      {
+        "question": "از کدام گزینه برای باز کردن یک فایل از قبل ذخیره شده استفاده میشود؟",
+        "selected": "Close",
+        "correct": "Open"
+      },
+      {
+        "question": "کدام سبک زیر جز تقسیم بندی Style در Word به حساب می آید؟",
+        "selected": "Subtitle",
+        "correct": "گزینه 1 و 2 (Heading و Title)"
+      },
+      {
+        "question": "سبک پیش فرض word برای متن چیست؟",
+        "selected": "Heading 1",
+        "correct": "Normal"
+      },
+      {
+        "question": "برای توپر یا ضخیم کردن ،قلم کدام کلید میانبر مناسب است؟",
+        "selected": "Ctrl + E",
+        "correct": "Ctrl + B"
+      },
+      {
+        "question": "کدام گزینه سبب میشود متن به صورت کج و مورب نمایش داده شود؟",
+        "selected": "Strikethrough",
+        "correct": "Italic"
+      },
+      {
+        "question": "کدام گزینه برای تعیین و تغییر رنگ خطوط جدول مناسب است؟",
+        "selected": "Pen Color",
+        "correct": "Pen Color"
+      },
+      {
+        "question": "برای تغییر رنگ و ضخامت خطوط اطراف شکل در منوی Format از کدام گزینه استفاده می شود؟",
+        "selected": "Line Style",
+        "correct": "Shape Outline"
+      },
+      {
+        "question": "کدام یک از Ribbonهای زیر برای درج گزینه ها در Word استفاده می شود؟",
+        "selected": "Home",
+        "correct": "Insert"
+      },
+      {
+        "question": "کدام نوع تب ، تب میله ای نام دارد؟",
+        "selected": "Bar",
+        "correct": "Bar"
+      },
+      {
+        "question": "کلید میان بر Hyperlink کدام گزینه است؟",
+        "selected": "Ctrl +H",
+        "correct": "Ctrl +K"
+      },
+      {
+        "question": "برای شمارش ،حروف ،کلمات خطوط و..... از کدام دستور استفاده میشود؟",
+        "selected": "Line count",
+        "correct": "Word count"
+      },
+      {
+        "question": "برای ایجاد یک سند جدید در Word از کدام گزینه استفاده میکنید؟",
+        "selected": "New",
+        "correct": "New"
+      },
+      {
+        "question": "برای قرار دادن شماره صفحه در حاشیه های کاغذ یا اطراف آن کدام گزینه کاربرد دارد؟",
+        "selected": "Current Position",
+        "correct": "Page Margins"
+      }
+    ],
+    "date": "2026-12-20T08:31:27.246Z"
   }
 ]
