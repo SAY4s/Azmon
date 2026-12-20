@@ -164,5 +164,88 @@
       }
     ],
     "date": "2026-12-20T08:30:41.127Z"
+  },
+  {
+    "name": "محمدرضا حسینی",
+    "nationalId": "7280085547",
+    "exam": "dip_typing",
+    "score": 2,
+    "total": 14,
+    "percent": 14,
+    "wrong": 12,
+    "unanswered": 0,
+    "answers": [
+      {
+        "question": "کدام کلید مکان نما را به صفحه قبل یا صفحات بالایی منتقل میکند؟",
+        "selected": "Page Down",
+        "correct": "Page Up"
+      },
+      {
+        "question": "با کدام گزینه میتوان متن های روزنامه ای ایجاد کرد؟",
+        "selected": "Table",
+        "correct": "Column"
+      },
+      {
+        "question": "با استفاده از کدام گزینه می توان سطری را که مکان نما در آن قرار دارد انتخاب نمود؟",
+        "selected": "Select Table",
+        "correct": "Select Row"
+      },
+      {
+        "question": "کلید میان بر گزینه ی Select All برای انتخاب، کدام گزینه است؟",
+        "selected": "Ctrl + C",
+        "correct": "Ctrl + A"
+      },
+      {
+        "question": "کلید میانبر عمل Paste کدام است؟",
+        "selected": "Ctrl + P",
+        "correct": "Ctrl + V"
+      },
+      {
+        "question": "کدام فرمان برای رفتن به سطر یا صفحه ای دیگر از یک سند استفاده می شود",
+        "selected": "Replace",
+        "correct": "Go To"
+      },
+      {
+        "question": "آیکن در گوشه پایین جدول چه عملی انجام میدهد؟",
+        "selected": "حذف جدول",
+        "correct": "گزینه ۱ و ۲"
+      },
+      {
+        "question": "برای تبدیل حروف بزرگ به کوچک و بالعکس از کدام گزینه ی Change Case استفاده میکنیم؟",
+        "selected": "Sentence case",
+        "correct": "Toggle Case"
+      },
+      {
+        "question": "پسوند فایلهای الگو در نرم افزار Word2019 چیست؟",
+        "selected": "Docx",
+        "correct": "Dotx"
+      },
+      {
+        "question": "کدام یک از قابلیت های زیر در Word وجود دارد؟",
+        "selected": "فقط فرمول نویسی",
+        "correct": "همه موارد (تایپ، جدول، رسم شکل، فرمول نویسی)"
+      },
+      {
+        "question": "کدام سبک زیر جز تقسیم بندی Style در Word به حساب می آید؟",
+        "selected": "گزینه 1 و 2 (Heading و Title)",
+        "correct": "گزینه 1 و 2 (Heading و Title)"
+      },
+      {
+        "question": "برای نمایش اطلاعات سند به صورت پیش نویس از کدام گزینه استفاده میشود؟",
+        "selected": "Draft",
+        "correct": "Draft"
+      },
+      {
+        "question": "برای رنگ کردن داخل یک شکل از کدام گزینه ی زبانه Drawing Tools استفاده میشود؟",
+        "selected": "Shape Effects",
+        "correct": "Shape Fill"
+      },
+      {
+        "question": "با استفاده از کدام گزینه میتوان اشکال را گروه بندی کرد؟",
+        "selected": "Bring to Front",
+        "correct": "Group"
+      }
+    ],
+    "date": "2026-12-20T08:30:57.475Z"
   }
 ]
