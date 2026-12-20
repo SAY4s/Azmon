@@ -17013,5 +17013,88 @@
       }
     ],
     "date": "2026-12-20T15:50:42.493Z"
+  },
+  {
+    "name": "هادی داودی",
+    "nationalId": "0053414209",
+    "exam": "dip_user",
+    "score": 5,
+    "total": 14,
+    "percent": 36,
+    "wrong": 9,
+    "unanswered": 0,
+    "answers": [
+      {
+        "question": "کلید میان بر گزینه Reply چیست؟",
+        "selected": "Ctrl+F",
+        "correct": "Ctrl+R"
+      },
+      {
+        "question": "کدام گزینه به پوشه نامه های فرستاده شده اشاره دارد؟",
+        "selected": "Outbox",
+        "correct": "Sent"
+      },
+      {
+        "question": "کلید میان بر جهت تغییر نام آیکن ها کدام گزینه می باشد؟",
+        "selected": "F1",
+        "correct": "F2"
+      },
+      {
+        "question": "کدام نوار ابزار، امکان تغییر زبان را به کار میدهد؟",
+        "selected": "Language Bar",
+        "correct": "Language Bar"
+      },
+      {
+        "question": "جهت لغو فرمان و بستن کادرهای محاورهای از کدام کلید میتوان استفاده کرد؟",
+        "selected": "Space",
+        "correct": "Esc"
+      },
+      {
+        "question": "علامت تیک کنار نام چاپگر به چه معنی است؟",
+        "selected": "چاپگر پیشفرض است",
+        "correct": "چاپگر پیشفرض است"
+      },
+      {
+        "question": "نشانه و سمبلهای روی میزکار چه نام دارند؟",
+        "selected": "Icon",
+        "correct": "Icon"
+      },
+      {
+        "question": "در صورتی که بر روی میزکار پنجرهای باز نباشد فشردن کدام کلیدها منجر به باز شدن پنجره ی Down Shut میشود؟",
+        "selected": "Win+ D",
+        "correct": "Alt+ F4"
+      },
+      {
+        "question": "کلید میان بر گزینه Reply چیست؟",
+        "selected": "Ctrl+F",
+        "correct": "Ctrl+R"
+      },
+      {
+        "question": "در ویروس یاب ها، کدام گزینه سبب میشود که عمل بروزرسانی انجام شود؟",
+        "selected": "Quarantine",
+        "correct": "Update"
+      },
+      {
+        "question": "کلید میان بر paste کدام گزینه می باشد؟",
+        "selected": "Ctrl+ P",
+        "correct": "Ctrl+ V"
+      },
+      {
+        "question": "کدام گزینه یکی از راه های تشخیص آلودگی سیستم است؟",
+        "selected": "همه موارد",
+        "correct": "همه موارد"
+      },
+      {
+        "question": "در منوی سیستم یک پنجره، کدام گزینه پنجره را جا به جا میکند؟",
+        "selected": "Move",
+        "correct": "Move"
+      },
+      {
+        "question": "کدام دستور در Run برنامه ی مرکز کنترل را باز می کند؟",
+        "selected": "Control Panel",
+        "correct": "Control"
+      }
+    ],
+    "date": "2026-12-20T17:55:51.882Z"
   }
 ]
