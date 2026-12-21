@@ -2488,5 +2488,88 @@
       }
     ],
     "date": "2026-12-21T17:26:11.228Z"
+  },
+  {
+    "name": "مهدی خشکبارفروشها",
+    "nationalId": "4320794567",
+    "exam": "dip_typing",
+    "score": 9,
+    "total": 14,
+    "percent": 64,
+    "wrong": 5,
+    "unanswered": 0,
+    "answers": [
+      {
+        "question": "کدام گزینه جهت انتخاب یک ستون از جدول است؟",
+        "selected": "Select Row",
+        "correct": "Select Column"
+      },
+      {
+        "question": "کلید میان بر گزینه ی Select All برای انتخاب، کدام گزینه است؟",
+        "selected": "Ctrl + A",
+        "correct": "Ctrl + A"
+      },
+      {
+        "question": "برای چاپ پاکت نامه از کدام گزینه استفاده میشود؟",
+        "selected": "Envelopes",
+        "correct": "Envelopes"
+      },
+      {
+        "question": "نام فایل جاری در کدام بخش از پنجره ی Word دیده میشود؟",
+        "selected": "نوار عنوان",
+        "correct": "نوار عنوان"
+      },
+      {
+        "question": "برای رنگ کردن داخل یک شکل از کدام گزینه ی زبانه Drawing Tools استفاده میشود؟",
+        "selected": "Shape Outline",
+        "correct": "Shape Fill"
+      },
+      {
+        "question": "برای ایجاد شیرازه جهت سیمی یا صحافی کردن صفحات باید ......... را تنظیم کنیم",
+        "selected": "Gutter",
+        "correct": "Gutter"
+      },
+      {
+        "question": "نوع خط چین تب در کدام قسمت مشخص میشود؟",
+        "selected": "Alignment",
+        "correct": "Leader"
+      },
+      {
+        "question": "برای ایجاد سبکهای عادی از کدام گزینه باید استفاده کرد؟",
+        "selected": "Normal",
+        "correct": "Normal"
+      },
+      {
+        "question": "کدام دستور برای تقسیم کردن یک سلول به چند سلول مناسب است؟",
+        "selected": "دستور Merge Cells",
+        "correct": "دستور Split Cells"
+      },
+      {
+        "question": "کدام کادر محل قرار گرفتن آدرس گیرنده اصلي است؟",
+        "selected": "To",
+        "correct": "To"
+      },
+      {
+        "question": "کلید میان بر جهت وسط چین کردن پاراگراف کدام گزینه است؟",
+        "selected": "Ctrl+E",
+        "correct": "Ctrl+E"
+      },
+      {
+        "question": "کدام کلید مکان نما را به صفحه قبل یا صفحات بالایی منتقل میکند؟",
+        "selected": "Page Up",
+        "correct": "Page Up"
+      },
+      {
+        "question": "برای ایجاد یک سند جدید در Word از کدام گزینه استفاده میکنید؟",
+        "selected": "New",
+        "correct": "New"
+      },
+      {
+        "question": "کدام گزینه جهت کاغذ را عمودی و ایستاده تنظیم می کند؟",
+        "selected": "Landscape",
+        "correct": "Portrait"
+      }
+    ],
+    "date": "2026-12-21T17:36:47.890Z"
   }
 ]
