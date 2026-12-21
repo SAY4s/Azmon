@@ -496,5 +496,88 @@
       }
     ],
     "date": "2026-12-20T08:32:33.596Z"
+  },
+  {
+    "name": "شیدا سبحانی",
+    "nationalId": "4311885431",
+    "exam": "dip_typing",
+    "score": 10,
+    "total": 14,
+    "percent": 71,
+    "wrong": 4,
+    "unanswered": 0,
+    "answers": [
+      {
+        "question": "با انتخاب کدام گزینه میتوان متن را به صورت اندیس پایین نمایش داد؟",
+        "selected": "Subscript",
+        "correct": "Subscript"
+      },
+      {
+        "question": "با انتخاب کدام گزینه فقط صفحه ای که در آن هستید چاپ می شود؟",
+        "selected": "Print All Pages",
+        "correct": "Print Current Page"
+      },
+      {
+        "question": "تفاوت حاشیه و تورفتگی چیست؟",
+        "selected": "تورفتگی برای پاراگراف خاصی است ولی حاشیه برای کل صفحه است.",
+        "correct": "تورفتگی برای پاراگراف خاصی است ولی حاشیه برای کل صفحه است."
+      },
+      {
+        "question": "از کدام دکمه جهت اعمال Tab استفاده میشود؟",
+        "selected": "Set",
+        "correct": "Set"
+      },
+      {
+        "question": "برای تعیین فاصله ی معمولی بین خطوط از کدام گزینه استفاده میشود؟",
+        "selected": "Single",
+        "correct": "Single"
+      },
+      {
+        "question": "کدام گزینه سبب میشود متن به صورت کج و مورب نمایش داده شود؟",
+        "selected": "Italic",
+        "correct": "Italic"
+      },
+      {
+        "question": "در کدام زبانه گزینه های مربوط به درج منابع و فهرست قرار دارد؟",
+        "selected": "References",
+        "correct": "References"
+      },
+      {
+        "question": "کدام گزینه جهت جستجو یک کلمه یا عبارت است؟",
+        "selected": "Find",
+        "correct": "Find"
+      },
+      {
+        "question": "جهت تعیین فاصله ی بین خطوط به صورت دقیق با یک عدد از کدام گزینه استفاده می شود؟",
+        "selected": "Multiple",
+        "correct": "Exactly"
+      },
+      {
+        "question": "کدام گزینه جهت چرخش اشکال کاربرد دارد؟",
+        "selected": "Align",
+        "correct": "Rotate"
+      },
+      {
+        "question": "کدام گزینه در حاشیه قرار می گیرد؟",
+        "selected": "هر سه مورد (سرصفحه، پاصفحه، شماره صفحه)",
+        "correct": "هر سه مورد (سرصفحه، پاصفحه، شماره صفحه)"
+      },
+      {
+        "question": "برای تغییر رنگ و ضخامت خطوط اطراف شکل در منوی Format از کدام گزینه استفاده می شود؟",
+        "selected": "Line Style",
+        "correct": "Shape Outline"
+      },
+      {
+        "question": "کلید میان بر Hyperlink کدام گزینه است؟",
+        "selected": "Ctrl +K",
+        "correct": "Ctrl +K"
+      },
+      {
+        "question": "برای ایجاد پیوند بین فایلها و آدرسهای اینترنتی از کدام گزینه می توان استفاده نمود؟",
+        "selected": "Hyperlink",
+        "correct": "Hyperlink"
+      }
+    ],
+    "date": "2026-12-21T07:32:54.746Z"
   }
 ]
