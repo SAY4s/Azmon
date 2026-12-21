@@ -1160,5 +1160,88 @@
       }
     ],
     "date": "2026-12-21T11:22:02.996Z"
+  },
+  {
+    "name": "ستایش رافعی",
+    "nationalId": "7280077064",
+    "exam": "dip_typing",
+    "score": 5,
+    "total": 14,
+    "percent": 36,
+    "wrong": 8,
+    "unanswered": 1,
+    "answers": [
+      {
+        "question": "کدام نوع تب TAB ، داده ها را از سمت راست تراز می کند؟",
+        "selected": "Center",
+        "correct": "Right"
+      },
+      {
+        "question": "برای تنظیم تورفتگی در word میتوان ..............",
+        "selected": "همه موارد",
+        "correct": "همه موارد"
+      },
+      {
+        "question": "با فشردن کدام کلید محتویات جدول پاک میشود؟",
+        "selected": "Delete",
+        "correct": "Delete"
+      },
+      {
+        "question": "سبک پیش فرض word برای متن چیست؟",
+        "selected": null,
+        "correct": "Normal"
+      },
+      {
+        "question": "کدام کلید برای درج یک سطر جدید در انتهای جدول مناسب است؟",
+        "selected": "Insert",
+        "correct": "Tab"
+      },
+      {
+        "question": "با استفاده از کدام گزینه میتوان اشکال را گروه بندی کرد؟",
+        "selected": "Send to Back",
+        "correct": "Group"
+      },
+      {
+        "question": "برای تبدیل حروف بزرگ به کوچک و بالعکس از کدام گزینه ی Change Case استفاده میکنیم؟",
+        "selected": "Sentence case",
+        "correct": "Toggle Case"
+      },
+      {
+        "question": "برای ایجاد یک سند جدید در Word از کدام گزینه استفاده میکنید؟",
+        "selected": "New",
+        "correct": "New"
+      },
+      {
+        "question": "برای شماره گذاری صفحه ها در زبانه Insert از کدام ابزار استفاده می شود؟",
+        "selected": "Header",
+        "correct": "Page Number"
+      },
+      {
+        "question": "برای ایجاد یک پس زمینه محو شده بر روی صفحات از کدام دستور استفاده میشود؟",
+        "selected": "Texture",
+        "correct": "Watermark"
+      },
+      {
+        "question": "کدام گزینه سبب قرینه عمودی شکل می شود؟",
+        "selected": "Rotate Right 90°",
+        "correct": "Flip Vertical"
+      },
+      {
+        "question": "از کدام گزینه برای تعیین نحوه ی نمایش و قالب بندی شماره ها استفاده میشود؟",
+        "selected": "Number Format",
+        "correct": "Number Format"
+      },
+      {
+        "question": "با انتخاب کدام گزینه متن در وسط و چپ خانه جدول قرار می گیرد؟",
+        "selected": "Align Center Left",
+        "correct": "Align Center Left"
+      },
+      {
+        "question": "نام فایل جاری در کدام بخش از پنجره ی Word دیده میشود؟",
+        "selected": "نوار ریبون",
+        "correct": "نوار عنوان"
+      }
+    ],
+    "date": "2026-12-21T12:10:52.025Z"
   }
 ]
