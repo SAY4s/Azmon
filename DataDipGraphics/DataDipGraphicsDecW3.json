@@ -81,5 +81,88 @@
       }
     ],
     "date": "2026-12-15T08:59:08.046Z"
+  },
+  {
+    "name": "جواد شریفی",
+    "nationalId": "4310264034",
+    "exam": "dip_graphics",
+    "score": 0,
+    "total": 14,
+    "percent": 0,
+    "wrong": 0,
+    "unanswered": 14,
+    "answers": [
+      {
+        "question": "برای بازگرداندن آخرین انتخاب‌های خارج‌شده از حالت انتخاب، کدام دستور کاربرد دارد؟",
+        "selected": null,
+        "correct": "Reselect"
+      },
+      {
+        "question": "کدام ابزار به ابزار چشم قرمز معروف است؟",
+        "selected": null,
+        "correct": "Red Eye Tool"
+      },
+      {
+        "question": "برای ایجاد درخشندگی داخلی کدام گزینه کاربرد دارد؟",
+        "selected": null,
+        "correct": "Inner Glow"
+      },
+      {
+        "question": "در ابزار Distort در نرم‌افزار کورل، به فشرده شدن شی و به بیرون‌زدگی شی چه گفته می‌شود؟",
+        "selected": null,
+        "correct": "Push , Pull"
+      },
+      {
+        "question": "به فضای خارجی که امکان نصب آگهی در آن باشد چه می‌گویند؟",
+        "selected": null,
+        "correct": "همه موارد"
+      },
+      {
+        "question": "پنجره‌ی جلوه‌های ویژه لایه چه نام دارد؟",
+        "selected": null,
+        "correct": "Layer Style"
+      },
+      {
+        "question": "پوسترهای مربوط به قوانین رانندگی جز کدام نوع پوسترهاست؟",
+        "selected": null,
+        "correct": "پوستر آموزشی"
+      },
+      {
+        "question": "برای تبدیل اشکال توپر به گرافیک از کدام گزینه می‌توان استفاده کرد؟",
+        "selected": null,
+        "correct": "Fill Content"
+      },
+      {
+        "question": "برای ایجاد سایه‌ی بیرونی بر روی لایه از کدام گزینه استفاده می‌شود؟",
+        "selected": null,
+        "correct": "Drop Shadow"
+      },
+      {
+        "question": "در کدام نوع اسکنر برگه‌ای که اسکن می‌شود روی نوار حرکت کرده و نوار حسگر نوری بی‌حرکت است؟",
+        "selected": null,
+        "correct": "اسکنرهای برگه‌خور"
+      },
+      {
+        "question": "کار ابزار Smudge Brush چیست؟",
+        "selected": null,
+        "correct": "باز کردن قسمتی از شی"
+      },
+      {
+        "question": "در پنجره‌ی Layer Style کدام زبانه جهت ایجاد برجستگی بیرونی است؟",
+        "selected": null,
+        "correct": "Outer Glow"
+      },
+      {
+        "question": "برای درج صفحه بعد از صفحه‌ی جاری در نرم‌افزار کورل کدام گزینه کاربرد دارد؟",
+        "selected": null,
+        "correct": "Insert Page After"
+      },
+      {
+        "question": "برای انتخاب همه‌ی تصویر از کدام کلید میان‌بر استفاده می‌شود؟",
+        "selected": null,
+        "correct": "Ctrl + A"
+      }
+    ],
+    "date": "2026-12-21T11:01:57.439Z"
   }
 ]
