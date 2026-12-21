@@ -579,5 +579,88 @@
       }
     ],
     "date": "2026-12-21T07:32:54.746Z"
+  },
+  {
+    "name": "فاطمه موسوی",
+    "nationalId": "2742668748",
+    "exam": "dip_typing",
+    "score": 14,
+    "total": 14,
+    "percent": 100,
+    "wrong": 0,
+    "unanswered": 0,
+    "answers": [
+      {
+        "question": "برای ایجاد شماره صفحه در محل مکان نما ، از کدام گزینه استفاده می شود؟",
+        "selected": "Current Position",
+        "correct": "Current Position"
+      },
+      {
+        "question": "کلید میان بر گزینه ی Redo چیست؟",
+        "selected": "Ctrl + Y",
+        "correct": "Ctrl + Y"
+      },
+      {
+        "question": "اگر بخواهیم صفحات ۲ و ۳ و ۴ از یک سند چاپ ،شوند از کدام عملگر استفاده میکنیم؟",
+        "selected": ",",
+        "correct": ","
+      },
+      {
+        "question": "کلید میان برای چاپ سند کدام گزینه است؟",
+        "selected": "Ctrl + P",
+        "correct": "Ctrl + P"
+      },
+      {
+        "question": "برای اصلاح گرامر و املاء از کدام گزینه استفاده میشود؟",
+        "selected": "Spelling & Grammar",
+        "correct": "Spelling & Grammar"
+      },
+      {
+        "question": "با کدام گزینه میتوان مشخصات و ویژگیهای یک جدول را مشاهده کرد؟",
+        "selected": "Properties",
+        "correct": "Properties"
+      },
+      {
+        "question": "کلید میان بر گزینه ی Spelling & Grammar کدام گزینه است؟",
+        "selected": "F7",
+        "correct": "F7"
+      },
+      {
+        "question": "اندازه ی پیش فرض Tab چند سانتی متر میباشد؟",
+        "selected": "1.27",
+        "correct": "1.27"
+      },
+      {
+        "question": "از کدام گزینه برای تعیین نحوه ی نمایش و قالب بندی شماره ها استفاده میشود؟",
+        "selected": "Number Format",
+        "correct": "Number Format"
+      },
+      {
+        "question": "بهترین تعریف برای ادغام پستی چیست؟",
+        "selected": "ادغام کردن دو سند و تبدیل به یک سند",
+        "correct": "ادغام کردن دو سند و تبدیل به یک سند"
+      },
+      {
+        "question": "برای تصادفی پخش شدن آهنگها از کدام گزینه استفاده میشود؟",
+        "selected": "Shuffle",
+        "correct": "Shuffle"
+      },
+      {
+        "question": "جهت ایجاد سند جدید در گزینه New کدام زیرگزینه را باید انتخاب کرد؟",
+        "selected": "Blank Document",
+        "correct": "Blank Document"
+      },
+      {
+        "question": "در ترسیم ،اشکال کدام قسمت مربوط به اشاره گرهای بلوکی است؟",
+        "selected": "Block Arrows",
+        "correct": "Block Arrows"
+      },
+      {
+        "question": "برای چاپ صفحات زوج از کدام گزینه در کادر Print استفاده میشود؟",
+        "selected": "Even Page",
+        "correct": "Even Page"
+      }
+    ],
+    "date": "2026-12-21T08:14:31.180Z"
   }
 ]
