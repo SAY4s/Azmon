@@ -2239,5 +2239,88 @@
       }
     ],
     "date": "2026-12-21T15:59:56.951Z"
+  },
+  {
+    "name": "مهدی خشکبارفروشها",
+    "nationalId": "4320794567",
+    "exam": "dip_typing",
+    "score": 0,
+    "total": 14,
+    "percent": 0,
+    "wrong": 0,
+    "unanswered": 14,
+    "answers": [
+      {
+        "question": "سبک1 Heading برای ................مورد استفاده قرار می گیرد.",
+        "selected": null,
+        "correct": "عنوان ابتدای متن"
+      },
+      {
+        "question": "کدام یک از روشهای زیر برای انتخاب کل جدول صحیح است؟",
+        "selected": null,
+        "correct": "گزینه 2 و 3)"
+      },
+      {
+        "question": "برای حذف تمام Tabها از کدام دکمه استفاده می شود؟",
+        "selected": null,
+        "correct": "Clear All"
+      },
+      {
+        "question": "با فشردن کدام دکمه مکان نما به انتهای سطر منتقل میشود؟",
+        "selected": null,
+        "correct": "End"
+      },
+      {
+        "question": "کدام گزینه برای تعیین و تغییر رنگ خطوط جدول مناسب است؟",
+        "selected": null,
+        "correct": "Pen Color"
+      },
+      {
+        "question": "کدام دسته از Shape شامل اشکال شبیه به ابر یا اشکال راهنما است؟",
+        "selected": null,
+        "correct": "Callouts"
+      },
+      {
+        "question": "کدام گزینه از کاربردهای Tab نمیباشد؟",
+        "selected": null,
+        "correct": "شماره بندی"
+      },
+      {
+        "question": "برای ایجاد شیرازه جهت سیمی یا صحافی کردن صفحات باید ......... را تنظیم کنیم",
+        "selected": null,
+        "correct": "Gutter"
+      },
+      {
+        "question": "کدام گزینه جهت چرخش اشکال کاربرد دارد؟",
+        "selected": null,
+        "correct": "Rotate"
+      },
+      {
+        "question": "دستورات کاربردی و مهم Word در کدام منو قرار دارد؟",
+        "selected": null,
+        "correct": "File"
+      },
+      {
+        "question": "با کدام گزینه یا ابزار می توان فاصله ی بین خطوط را تنظیم کرد؟",
+        "selected": null,
+        "correct": "Line Spacing"
+      },
+      {
+        "question": "برای چپ چین کردن پاراگراف از کدام ابزار می توان استفاده کرد؟",
+        "selected": null,
+        "correct": "Align Left"
+      },
+      {
+        "question": "برای تغییر وضعیت تایپ به حالت فارسی راست به چپ از کدام کلید استفاده میشود؟",
+        "selected": null,
+        "correct": "Ctrl + Shift راست"
+      },
+      {
+        "question": "کدام گزینه باعث به وجود آمدن خطوط جدا کننده در بین متن های چند ستونی میشود؟",
+        "selected": null,
+        "correct": "Line Between"
+      }
+    ],
+    "date": "2026-12-21T16:05:42.787Z"
   }
 ]
