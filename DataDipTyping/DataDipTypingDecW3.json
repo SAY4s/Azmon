@@ -1409,5 +1409,88 @@
       }
     ],
     "date": "2026-12-21T13:10:16.225Z"
+  },
+  {
+    "name": "علی باقری",
+    "nationalId": "1534088830",
+    "exam": "dip_typing",
+    "score": 13,
+    "total": 14,
+    "percent": 93,
+    "wrong": 1,
+    "unanswered": 0,
+    "answers": [
+      {
+        "question": "منظور از خط راهنما چیست؟",
+        "selected": "Leader",
+        "correct": "Leader"
+      },
+      {
+        "question": "در پنجره Zoom برای انتخاب صفحات چندگانه در یک نما به صورت مربعی، از کدام گزینه استفاده میشود؟",
+        "selected": "Many Pages",
+        "correct": "Many Pages"
+      },
+      {
+        "question": "با استفاده از کدام گزینه میتوان عمل جایگزینی را به صورت یکجا بر روی کلیه ی كلمات متن انجام داد؟",
+        "selected": "Replace All",
+        "correct": "Replace All"
+      },
+      {
+        "question": "کدام گزینه سبب حذف خانه جاری شده و باقی خانه ها را به سمت راست حرکت می دهد",
+        "selected": "Shift Cells Right",
+        "correct": "Shift Cells Right"
+      },
+      {
+        "question": "کدام ابزار برای علامت گذاری پاراگرافها به صورت خودکار استفاده میشود؟",
+        "selected": "Sort",
+        "correct": "Bullets"
+      },
+      {
+        "question": "کلید میانبر ۱.۵ برابر کردن فاصله ی بین خطوط پاراگراف چیست؟",
+        "selected": "Ctrl + 5",
+        "correct": "Ctrl + 5"
+      },
+      {
+        "question": "برای تغییر یک تصویر در ابزار Picture از کدام گزینه ی منوی کلیک راست باید استفاده کرد؟",
+        "selected": "Change Picture",
+        "correct": "Change Picture"
+      },
+      {
+        "question": "با کلیک بر روی کدام ابزار متن به صورت اندیس بالا نوشته میشود؟",
+        "selected": "Superscript",
+        "correct": "Superscript"
+      },
+      {
+        "question": "برای داشتن انتخاب ،آزاد کدام کلید را هنگام انتخاب باید پایین نگه داشت؟",
+        "selected": "Alt",
+        "correct": "Alt"
+      },
+      {
+        "question": "کدام گزینه برای ایجاد سبکهای عنوان استفاده می شود ؟",
+        "selected": "Title",
+        "correct": "Title"
+      },
+      {
+        "question": "برای چاپ رکورد جاری در یک ترکیب پستی کدام گزینه انتخاب می شود؟",
+        "selected": "Current Record",
+        "correct": "Current Record"
+      },
+      {
+        "question": "برای درج سطر یا سطرها در پایین سطر جاری کدام گزینه کاربرد دارد؟",
+        "selected": "Insert Rows Below",
+        "correct": "Insert Rows Below"
+      },
+      {
+        "question": "کدام یک از قابلیت های زیر در Word وجود دارد؟",
+        "selected": "همه موارد (تایپ، جدول، رسم شکل، فرمول نویسی)",
+        "correct": "همه موارد (تایپ، جدول، رسم شکل، فرمول نویسی)"
+      },
+      {
+        "question": "در پنجره ی Font با انتخاب کدام گزینه حروف انگلیسی بزرگ نمایش داده میشوند و حرف اول از لحاظ گرافیکی بزرگتر میشود؟",
+        "selected": "Small Caps",
+        "correct": "Small Caps"
+      }
+    ],
+    "date": "2026-12-21T13:34:42.845Z"
   }
 ]
