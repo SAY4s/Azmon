@@ -1492,5 +1492,88 @@
       }
     ],
     "date": "2026-12-21T13:34:42.845Z"
+  },
+  {
+    "name": "علی باقری",
+    "nationalId": "1534088830",
+    "exam": "dip_typing",
+    "score": 8,
+    "total": 14,
+    "percent": 57,
+    "wrong": 6,
+    "unanswered": 0,
+    "answers": [
+      {
+        "question": "برای تنظیم تورفتگی در word میتوان ..............",
+        "selected": "همه موارد",
+        "correct": "همه موارد"
+      },
+      {
+        "question": "اگر بخواهیم هنگام طراحی ،شکل دایره رسم ،کنیم کدام کلید را باید نگه داریم؟",
+        "selected": "Alt",
+        "correct": "Shift"
+      },
+      {
+        "question": "تب TAB مربوط به اعداد کدام گزینه است؟",
+        "selected": "Left",
+        "correct": "Decimal"
+      },
+      {
+        "question": "از کدام حالت نمایش برای طراحی صفحه وب در محیط Word استفاده میشود؟",
+        "selected": "Web Layout",
+        "correct": "Web Layout"
+      },
+      {
+        "question": "با کلیک بر روی کدام گزینه متن در بالا و سمت راست خانه در جدول قرار میگیرد؟",
+        "selected": "Align Top Right",
+        "correct": "Align Top Right"
+      },
+      {
+        "question": "با کلیک بر روی کدام ابزار متن به صورت اندیس بالا نوشته میشود؟",
+        "selected": "Superscript",
+        "correct": "Superscript"
+      },
+      {
+        "question": "با انتخاب کدام گزینه متن در وسط و چپ خانه جدول قرار می گیرد؟",
+        "selected": "Align Left",
+        "correct": "Align Center Left"
+      },
+      {
+        "question": "در نمای Print Layout. ........سند به همان صورتی که چاپ می شود به نمایش در می آید.",
+        "selected": "صحیح",
+        "correct": "صحیح"
+      },
+      {
+        "question": "انتخاب کدام گزینه سبب میشود کلمه ی خطادار به فرهنگ لغات اضافه شود؟",
+        "selected": "Add to Dictionary",
+        "correct": "Add to Dictionary"
+      },
+      {
+        "question": "کلید میانبر ۱.۵ برابر کردن فاصله ی بین خطوط پاراگراف چیست؟",
+        "selected": "Ctrl + 5",
+        "correct": "Ctrl + 5"
+      },
+      {
+        "question": "اگر بخواهیم صفحات ۲ و ۳ و ۴ از یک سند چاپ ،شوند از کدام عملگر استفاده میکنیم؟",
+        "selected": ",",
+        "correct": ","
+      },
+      {
+        "question": "کدام کادر محل قرار گرفتن آدرس گیرنده اصلي است؟",
+        "selected": "Subject",
+        "correct": "To"
+      },
+      {
+        "question": "برای رمزگذاری فایل در هنگام ذخیره سازی کدام گزینه باید انتخاب شود؟",
+        "selected": "Compatibility Options",
+        "correct": "General Option"
+      },
+      {
+        "question": "برای ایجاد سبکهای عادی از کدام گزینه باید استفاده کرد؟",
+        "selected": "Title",
+        "correct": "Normal"
+      }
+    ],
+    "date": "2026-12-21T13:41:36.572Z"
   }
 ]
