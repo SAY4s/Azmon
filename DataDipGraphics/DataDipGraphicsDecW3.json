@@ -247,5 +247,88 @@
       }
     ],
     "date": "2026-12-21T11:31:36.342Z"
+  },
+  {
+    "name": "محمدسجاد اسدی",
+    "nationalId": "7280080332",
+    "exam": "dip_graphics",
+    "score": 4,
+    "total": 14,
+    "percent": 29,
+    "wrong": 8,
+    "unanswered": 2,
+    "answers": [
+      {
+        "question": "از کدام مد رنگ برای ایجاد تصاویر تلویزیون و صفحه نمایش استفاده می‌شود؟",
+        "selected": "Grayscale",
+        "correct": "RGB"
+      },
+      {
+        "question": "در هنگام کار با ابزارهای انتخاب، فعال کردن کدام گزینه سبب می‌شود انتخاب‌های جدید از محدوده انتخاب‌های قبلی کم شود؟",
+        "selected": null,
+        "correct": "Subtract from Selection"
+      },
+      {
+        "question": "برای بستن تمامی فایل‌های باز شده در نرم‌افزار فتوشاپ از کدام کلید میان‌بر می‌توان استفاده کرد؟",
+        "selected": "Ctrl + W",
+        "correct": "Alt + Ctrl + W"
+      },
+      {
+        "question": "کدام ابزار به ابزارهای تیغه برش‌زنی معروف هستند؟",
+        "selected": "Crop Tool",
+        "correct": "Slice Tool"
+      },
+      {
+        "question": "با انتخاب کدام گزینه می‌توان شکل مستطیل را فقط به‌صورت مربع ترسیم کرد؟",
+        "selected": "Polygon",
+        "correct": "Square"
+      },
+      {
+        "question": "کار ابزار Smudge Brush چیست؟",
+        "selected": "حذف قسمتی از شی",
+        "correct": "باز کردن قسمتی از شی"
+      },
+      {
+        "question": "برای برجسته کردن لایه و تصویر موجود در آن از کدام جلوه می‌توان استفاده کرد؟",
+        "selected": "Emboss",
+        "correct": "Emboss"
+      },
+      {
+        "question": "در ابزار Distort در نرم‌افزار کورل، به فشرده شدن شی و به بیرون‌زدگی شی چه گفته می‌شود؟",
+        "selected": "Push , Pull",
+        "correct": "Push , Pull"
+      },
+      {
+        "question": "برای معکوس کردن فضای انتخاب از کدام گزینه استفاده می‌کنند؟",
+        "selected": "Similar",
+        "correct": "Inverse"
+      },
+      {
+        "question": "در کدام یک از مدل‌های رنگ، نمایش رنگ‌ها به دستگاه نمایش وابسته نیست؟",
+        "selected": "LAB",
+        "correct": "LAB"
+      },
+      {
+        "question": "برای کپی کردن قسمت انتخاب‌شده در هنگام استفاده از ابزار Move کدام کلید را باید نگه داشت؟",
+        "selected": "Tab",
+        "correct": "Alt"
+      },
+      {
+        "question": "برای تغییر نام آیکن از کدام کلید تابعی استفاده می‌شود؟",
+        "selected": null,
+        "correct": "F2"
+      },
+      {
+        "question": "در قسمت Orientation مربوط به پنجره‌ی چاپ کدام گزینه برای چاپ کاغذ به‌صورت ایستاده استفاده می‌شود؟",
+        "selected": "Portrait",
+        "correct": "Portrait"
+      },
+      {
+        "question": "کدام ابزار باعث تیره‌تر شدن تصویر می‌شود؟",
+        "selected": "Dodge",
+        "correct": "Burn"
+      }
+    ],
+    "date": "2026-12-21T13:12:04.071Z"
   }
 ]
