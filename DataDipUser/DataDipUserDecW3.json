@@ -17511,5 +17511,88 @@
       }
     ],
     "date": "2026-12-21T13:08:28.710Z"
+  },
+  {
+    "name": "علی باقری",
+    "nationalId": "1534088830",
+    "exam": "dip_user",
+    "score": 1,
+    "total": 14,
+    "percent": 7,
+    "wrong": 13,
+    "unanswered": 0,
+    "answers": [
+      {
+        "question": "کدام گزینه از عوامل تأثیرگذار برسرعت کامپیوتر است؟",
+        "selected": "سرعت cpu",
+        "correct": "گزینه 1 و 2"
+      },
+      {
+        "question": "در کدام پوشه، تمام برنامه های موجود در آن، در زمان شروع به کار ویندوز به طور خودکار اجرا می شود؟",
+        "selected": "Program Files",
+        "correct": "Startup"
+      },
+      {
+        "question": "در پنجره ی Format کدام گزینه برای ایجاد برچسب درایو انتخاب می شود؟",
+        "selected": "Quick Format",
+        "correct": "Volume label"
+      },
+      {
+        "question": "کدام گزینه صحیح نیست؟",
+        "selected": "تصویر کاربر در صفحه خوش آمدگویی و منوی Start نمایش داده میشود",
+        "correct": "پس از تغییر تصویر کاربر،برای مشاهده آن باید رایانه را راه اندازی مجدد کنید"
+      },
+      {
+        "question": "جایگاه ذخیره سازی اطلاعات حذف شده به طور موقت، در کدام قسمت است؟",
+        "selected": "Temp Folder",
+        "correct": "Recycle Bin"
+      },
+      {
+        "question": "در یک ریزپردازنده کدام واحد کنترل کلیه ی عملیات سیستم رایانه ای را بر عهده دارد؟",
+        "selected": "ROM",
+        "correct": "CU"
+      },
+      {
+        "question": "کدام قسمت منوی شروع جهت کمک گرفتن از ویندوز و شناختن قسمت های مختلف آن کاربرد دارد؟",
+        "selected": "Control Panel",
+        "correct": "Help& support"
+      },
+      {
+        "question": "کلید میان بر برای ذخیره سازی یک سند کدام گزینه می باشد؟",
+        "selected": "Ctrl+N",
+        "correct": "Ctrl+S"
+      },
+      {
+        "question": "جهت لغو فرمان و بستن کادرهای محاورهای از کدام کلید میتوان استفاده کرد؟",
+        "selected": "Enter",
+        "correct": "Esc"
+      },
+      {
+        "question": "کدام دستور برای کپی فایل ها در Dos استفاده میشود؟",
+        "selected": "copy",
+        "correct": "copy"
+      },
+      {
+        "question": "کدام دستور در Run برای اجرای ماشین حساب استفاده می شود؟",
+        "selected": "Calculator",
+        "correct": "Calc"
+      },
+      {
+        "question": "کدام گزینه جهت فشرده سازی اطلاعات کاربرد دارد؟",
+        "selected": "New Folder",
+        "correct": "Compressed Folder"
+      },
+      {
+        "question": "به بارگزاری فایل برروی اینترنت چه گویند؟",
+        "selected": "Stream",
+        "correct": "Upload"
+      },
+      {
+        "question": "کدام گزینه باعث ادامه عملیات چاپ از نقطه توقف میشود؟",
+        "selected": "Cancel",
+        "correct": "Resume"
+      }
+    ],
+    "date": "2026-12-21T13:14:11.227Z"
   }
 ]
