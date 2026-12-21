@@ -1077,5 +1077,88 @@
       }
     ],
     "date": "2026-12-21T11:09:03.086Z"
+  },
+  {
+    "name": "جواد شریفی",
+    "nationalId": "4310264034",
+    "exam": "dip_typing",
+    "score": 13,
+    "total": 14,
+    "percent": 93,
+    "wrong": 1,
+    "unanswered": 0,
+    "answers": [
+      {
+        "question": "تفاوت حاشیه و تورفتگی چیست؟",
+        "selected": "تورفتگی برای پاراگراف خاصی است ولی حاشیه برای کل صفحه است.",
+        "correct": "تورفتگی برای پاراگراف خاصی است ولی حاشیه برای کل صفحه است."
+      },
+      {
+        "question": "با استفاده از کدام گزینه می توان یک صفحه ی جدید با طرح خاص ایجاد کرد ؟",
+        "selected": "Cover Page",
+        "correct": "Cover Page"
+      },
+      {
+        "question": "با استفاده از کدام قابلیت میتوان عبارتها را به صورت خلاصه تایپ کرد و تکمیل آن را به برنامه ی Word سپرد؟",
+        "selected": "Auto Correct",
+        "correct": "Auto Correct"
+      },
+      {
+        "question": "برای ایجاد شماره صفحه در محل مکان نما ، از کدام گزینه استفاده می شود؟",
+        "selected": "Current Position",
+        "correct": "Current Position"
+      },
+      {
+        "question": "برای قرار دادن شماره صفحه در حاشیه های کاغذ یا اطراف آن کدام گزینه کاربرد دارد؟",
+        "selected": "Page Margins",
+        "correct": "Page Margins"
+      },
+      {
+        "question": "کدام گزینه جهت کاغذ را عمودی و ایستاده تنظیم می کند؟",
+        "selected": "Portrait",
+        "correct": "Portrait"
+      },
+      {
+        "question": "با استفاده از کدام ابزار می توان قالب بندی یک متن را روی متن دیگر کپی کرد؟",
+        "selected": "Format Painter",
+        "correct": "Format Painter"
+      },
+      {
+        "question": "پسوند فایلهای ۲۰۱۹ Word چه میباشد؟",
+        "selected": "Dotx",
+        "correct": "Docx"
+      },
+      {
+        "question": "کلید میان برای چاپ سند کدام گزینه است؟",
+        "selected": "Ctrl + P",
+        "correct": "Ctrl + P"
+      },
+      {
+        "question": "برای از بین بردن رنگ زمینه کدام گزینه مناسب است؟",
+        "selected": "No Color",
+        "correct": "No Color"
+      },
+      {
+        "question": "با نگه داشتن کدام کلید و دابل کلیک کردن در خانه خالی کل جدول انتخاب می شود؟",
+        "selected": "Alt",
+        "correct": "Alt"
+      },
+      {
+        "question": "کلید میانبر پنجره ی Font جهت تنظیمات قالب بندی کدام گزینه است؟",
+        "selected": "Ctrl + D",
+        "correct": "Ctrl + D"
+      },
+      {
+        "question": "انتخاب کدام گزینه سبب میشود تا متن از هر دو جهت عمودی و افقی در وسط سلول قرار گیرد؟",
+        "selected": "Align Center",
+        "correct": "Align Center"
+      },
+      {
+        "question": "کلید میان بر گزینه ی Spelling & Grammar کدام گزینه است؟",
+        "selected": "F7",
+        "correct": "F7"
+      }
+    ],
+    "date": "2026-12-21T11:22:02.996Z"
   }
 ]
