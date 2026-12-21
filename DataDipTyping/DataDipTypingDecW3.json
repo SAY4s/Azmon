@@ -994,5 +994,88 @@
       }
     ],
     "date": "2026-12-21T11:01:09.204Z"
+  },
+  {
+    "name": "شهناز میرزائی",
+    "nationalId": "5909960202",
+    "exam": "dip_typing",
+    "score": 11,
+    "total": 14,
+    "percent": 79,
+    "wrong": 2,
+    "unanswered": 1,
+    "answers": [
+      {
+        "question": "تب TAB مربوط به اعداد کدام گزینه است؟",
+        "selected": "Left",
+        "correct": "Decimal"
+      },
+      {
+        "question": "برای درج سطر یا سطرها در پایین سطر جاری کدام گزینه کاربرد دارد؟",
+        "selected": "Insert Rows Below",
+        "correct": "Insert Rows Below"
+      },
+      {
+        "question": "برای تراز کردن متن از دو طرف کدام گزینه کاربرد دارد؟",
+        "selected": "Justify",
+        "correct": "Justify"
+      },
+      {
+        "question": "منظور از خط راهنما چیست؟",
+        "selected": "Leader",
+        "correct": "Leader"
+      },
+      {
+        "question": "نوع خط چین تب در کدام قسمت مشخص میشود؟",
+        "selected": "Leader",
+        "correct": "Leader"
+      },
+      {
+        "question": "اگر بخواهیم صفحات ۲ و ۳ و ۴ از یک سند چاپ ،شوند از کدام عملگر استفاده میکنیم؟",
+        "selected": ",",
+        "correct": ","
+      },
+      {
+        "question": "کدام گزینه جهت جستجو یک کلمه یا عبارت است؟",
+        "selected": "Find",
+        "correct": "Find"
+      },
+      {
+        "question": "جهت پاکسازی دیسک و حذف فایلهای اضافی و موقت از کدام گزینه استفاده میشود؟",
+        "selected": "Disk Cleanup",
+        "correct": "Disk Cleanup"
+      },
+      {
+        "question": "برای رنگ کردن داخل یک شکل از کدام گزینه ی زبانه Drawing Tools استفاده میشود؟",
+        "selected": "Shape Fill",
+        "correct": "Shape Fill"
+      },
+      {
+        "question": "کدام گزینه از کاربردهای Tab نمیباشد؟",
+        "selected": "شماره بندی",
+        "correct": "شماره بندی"
+      },
+      {
+        "question": "کدام گزینه برای ایجاد سبکهای عنوان استفاده می شود ؟",
+        "selected": null,
+        "correct": "Title"
+      },
+      {
+        "question": "کلید Ctrl به همراه کدام کلید سبب انجام عمل کپی میشود؟",
+        "selected": "Ctrl+C",
+        "correct": "Ctrl+C"
+      },
+      {
+        "question": "با استفاده از کدام کلیدها میتوان در خانه های جدول به سمت عقب برگشت؟",
+        "selected": "Shift + Tab",
+        "correct": "Shift + Tab"
+      },
+      {
+        "question": "برای تایپ سریع برآمدگیهای کوچک روی صفحه کلید بر روی کدام کلیدها قرار دارند؟",
+        "selected": "ک ، گ",
+        "correct": "ت ، ب"
+      }
+    ],
+    "date": "2026-12-21T11:09:03.086Z"
   }
 ]
