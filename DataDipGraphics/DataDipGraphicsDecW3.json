@@ -164,5 +164,88 @@
       }
     ],
     "date": "2026-12-21T11:01:57.439Z"
+  },
+  {
+    "name": "جواد شریفی",
+    "nationalId": "4310264034",
+    "exam": "dip_graphics",
+    "score": 3,
+    "total": 14,
+    "percent": 21,
+    "wrong": 11,
+    "unanswered": 0,
+    "answers": [
+      {
+        "question": "برای تعیین اندازه‌ی بین دو نقطه و نمایش آن روی صفحه در کورل از کدام گزینه استفاده می‌شود؟",
+        "selected": "Dimension Tool",
+        "correct": "Dimension Tool"
+      },
+      {
+        "question": "تعریف تیتر چیست؟",
+        "selected": "فهرست مطالب مجله",
+        "correct": "هدایت‌کننده یا نشان‌دهنده‌ی ادامه‌ی مطلب ارائه‌شده در مجله یا کتاب"
+      },
+      {
+        "question": "برای برجسته کردن لایه و تصویر موجود در آن از کدام جلوه می‌توان استفاده کرد؟",
+        "selected": "Bevel",
+        "correct": "Emboss"
+      },
+      {
+        "question": "جهت انتخاب یک محدوده به‌صورت بیضی از کدام ابزار می‌توان استفاده کرد؟",
+        "selected": "Lasso Tool",
+        "correct": "Elliptical Marquee Tool"
+      },
+      {
+        "question": "برای اجرای آخرین فیلتر اعمال‌شده از کدام کلید میان‌بر استفاده می‌شود؟",
+        "selected": "Ctrl + Shift + F",
+        "correct": "Ctrl + F"
+      },
+      {
+        "question": "با استفاده از کدام گزینه می‌توان محتوای لایه را کج کرد؟",
+        "selected": "Rotate",
+        "correct": "Skew"
+      },
+      {
+        "question": "با استفاده از کدام ابزار می‌توان نویز و خراشیدگی تصویر را بیشتر کرد؟",
+        "selected": "Blur Tool",
+        "correct": "Sharpen Tool"
+      },
+      {
+        "question": "با استفاده از کدام ابزار می‌توان رنگ موجود در هر قسمت از تصویر را با رنگ انتخابی جایگزین کرد؟",
+        "selected": "Color Replacement Tool",
+        "correct": "Color Replacement Tool"
+      },
+      {
+        "question": "انتخاب کدام گزینه باعث می‌شود محتویات لایه قفل شده و نتوان لایه را جابه‌جا کرد؟",
+        "selected": "Lock All",
+        "correct": "Lock Position"
+      },
+      {
+        "question": "ابعاد مجله و نشریه معمولاً در چه اندازه‌ای هستند؟",
+        "selected": "بغلی",
+        "correct": "رحلی"
+      },
+      {
+        "question": "برای برش قسمتی از شئ و حذف کردن بقیه‌ی قسمت‌ها از کدام ابزار در کورل استفاده می‌شود؟",
+        "selected": "Crop Tool",
+        "correct": "Crop Tool"
+      },
+      {
+        "question": "ابزار Pick Tool برای چه کاری استفاده می‌شود؟",
+        "selected": "ابزار تایپ متن",
+        "correct": "ابزار گزینش ماوس عادی"
+      },
+      {
+        "question": "جامع‌ترین مدل رنگی کدام گزینه می‌باشد؟",
+        "selected": "HSB",
+        "correct": "LAB"
+      },
+      {
+        "question": "برای تعیین رنگ خطوط اطراف شکل از کدام گزینه می‌توان استفاده کرد؟",
+        "selected": "Contour",
+        "correct": "Stroke"
+      }
+    ],
+    "date": "2026-12-21T11:31:36.342Z"
   }
 ]
