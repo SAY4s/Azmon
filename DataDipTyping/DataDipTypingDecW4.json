@@ -2654,5 +2654,88 @@
       }
     ],
     "date": "2026-12-22T19:09:11.160Z"
+  },
+  {
+    "name": "نرگس پروایی",
+    "nationalId": "7280006108",
+    "exam": "dip_typing",
+    "score": 8,
+    "total": 14,
+    "percent": 57,
+    "wrong": 6,
+    "unanswered": 0,
+    "answers": [
+      {
+        "question": "کدام گزینه سبب پیش فرض word است؟",
+        "selected": "Normal",
+        "correct": "Normal"
+      },
+      {
+        "question": "کلید میانبر جهت وسط چین کردن پاراگراف کدام گزینه است؟",
+        "selected": "Ctrl + R",
+        "correct": "Ctrl + E"
+      },
+      {
+        "question": "تفاوت حاشیه و تورفتگی چیست؟",
+        "selected": "تورفتگی فقط برای سطر اول است.",
+        "correct": "تورفتگی برای پاراگراف خاصی است ولی حاشیه برای کل صفحه است."
+      },
+      {
+        "question": "کلید میانبر ۱.۵ برابر کردن فاصله ی بین خطوط پاراگراف چیست؟",
+        "selected": "Ctrl + 5",
+        "correct": "Ctrl + 5"
+      },
+      {
+        "question": "با استفاده از کدام کلید میتوان حروف بعد از مکان نما را حذف نمود؟",
+        "selected": "Delete",
+        "correct": "Delete"
+      },
+      {
+        "question": "پسوند فایلهای الگو در نرم افزار Word2019 چیست؟",
+        "selected": "Dotx",
+        "correct": "Dotx"
+      },
+      {
+        "question": "کدام نوع تب TAB ، داده ها را از سمت راست تراز می کند؟",
+        "selected": "Right",
+        "correct": "Right"
+      },
+      {
+        "question": "کدام گزینه سبب قرینه عمودی شکل می شود؟",
+        "selected": "Flip Vertical",
+        "correct": "Flip Vertical"
+      },
+      {
+        "question": "کلید میانبر عمل Paste کدام است؟",
+        "selected": "Ctrl + C",
+        "correct": "Ctrl + V"
+      },
+      {
+        "question": "برای چسباندن همه اطلاعات موجود در حافظه موقت به نقطه ی جاری از کدام گزینه میتوان استفاده کرد؟",
+        "selected": "Paste All",
+        "correct": "Paste All"
+      },
+      {
+        "question": "کدام فرمان باعث بسته شدن یک پنجره باز میشود؟",
+        "selected": "Close",
+        "correct": "Close"
+      },
+      {
+        "question": "تب TAB مربوط به اعداد کدام گزینه است؟",
+        "selected": "Center",
+        "correct": "Decimal"
+      },
+      {
+        "question": "برای رمزگذاری فایل در هنگام ذخیره سازی کدام گزینه باید انتخاب شود؟",
+        "selected": "Compatibility Options",
+        "correct": "General Option"
+      },
+      {
+        "question": "برای تبدیل حروف بزرگ به کوچک و بالعکس از کدام گزینه ی Change Case استفاده میکنیم؟",
+        "selected": "Lowercase",
+        "correct": "Toggle Case"
+      }
+    ],
+    "date": "2026-12-22T21:01:13.693Z"
   }
 ]
