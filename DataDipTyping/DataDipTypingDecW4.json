@@ -1326,5 +1326,88 @@
       }
     ],
     "date": "2026-12-22T10:47:36.250Z"
+  },
+  {
+    "name": "نرگس پروایی",
+    "nationalId": "7280006108",
+    "exam": "dip_typing",
+    "score": 13,
+    "total": 14,
+    "percent": 93,
+    "wrong": 1,
+    "unanswered": 0,
+    "answers": [
+      {
+        "question": "در کادر محاوره ای Border and Shading چه عملی را نمی توان انجام داد؟",
+        "selected": "تعیین رنگ متن داخل جدول",
+        "correct": "تعیین رنگ متن داخل جدول"
+      },
+      {
+        "question": "برای چاپ پاکت نامه از کدام گزینه استفاده میشود؟",
+        "selected": "Envelopes",
+        "correct": "Envelopes"
+      },
+      {
+        "question": "کدام یک از برنامه های زیر جزء واژه پردازها محسوب میشود؟",
+        "selected": "Word",
+        "correct": "Word"
+      },
+      {
+        "question": "کدام گزینه باعث به وجود آمدن خطوط جدا کننده در بین متن های چند ستونی میشود؟",
+        "selected": "Line Between",
+        "correct": "Line Between"
+      },
+      {
+        "question": "کلید میان بر ذخیره سازی یک فایل کدام گزینه است؟",
+        "selected": "Ctrl + S",
+        "correct": "Ctrl + S"
+      },
+      {
+        "question": "در کدام گزینه میتوان تعداد سری های چاپ سند را تعیین کرد؟",
+        "selected": "Copies",
+        "correct": "Copies"
+      },
+      {
+        "question": "کدام سبک زیر جز تقسیم بندی Style در Word به حساب می آید؟",
+        "selected": "گزینه 1 و 2 (Heading و Title)",
+        "correct": "گزینه 1 و 2 (Heading و Title)"
+      },
+      {
+        "question": "جهت چاپ پاکت نامه از کدام گزینه استفاده می شود؟",
+        "selected": "Envelopes",
+        "correct": "Envelopes"
+      },
+      {
+        "question": "برای جایگزینی یکی از موارد یافت شده در سند کدام گزینه مناسب است؟",
+        "selected": "Replace",
+        "correct": "Replace"
+      },
+      {
+        "question": "برای تایپ سریع برآمدگیهای کوچک روی صفحه کلید بر روی کدام کلیدها قرار دارند؟",
+        "selected": "ث ، ی",
+        "correct": "ت ، ب"
+      },
+      {
+        "question": "با فشردن کدام کلیدها می توان به اولین صفحه فایل یا سند رفت؟",
+        "selected": "Ctrl + Home",
+        "correct": "Ctrl + Home"
+      },
+      {
+        "question": "برای تغییر رنگ پس زمینه ی خانه های جدول از کدام گزینه استفاده میشود؟",
+        "selected": "Shading",
+        "correct": "Shading"
+      },
+      {
+        "question": "کدام گزینه جهت جستجو یک کلمه یا عبارت است؟",
+        "selected": "Find",
+        "correct": "Find"
+      },
+      {
+        "question": "برای درج شماره صفحه از کدام گزینه می توان استفاده کرد؟",
+        "selected": "Page Number",
+        "correct": "Page Number"
+      }
+    ],
+    "date": "2026-12-22T11:02:41.950Z"
   }
 ]
