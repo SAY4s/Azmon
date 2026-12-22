@@ -579,5 +579,88 @@
       }
     ],
     "date": "2026-12-22T06:58:08.841Z"
+  },
+  {
+    "name": "فاطمه موسوی",
+    "nationalId": "2742668748",
+    "exam": "dip_typing",
+    "score": 13,
+    "total": 14,
+    "percent": 93,
+    "wrong": 1,
+    "unanswered": 0,
+    "answers": [
+      {
+        "question": "با انتخاب کدام گزینه از قسمت Section Breaks ، بخش جدید در صفحه های فرد تولید میشود؟",
+        "selected": "Odd Page",
+        "correct": "Odd Page"
+      },
+      {
+        "question": "منظور از خط راهنما چیست؟",
+        "selected": "Leader",
+        "correct": "Leader"
+      },
+      {
+        "question": "کدام گزینه برای حذف یک کار از صف چاپ به کار میرود؟",
+        "selected": "Cancel",
+        "correct": "Cancel"
+      },
+      {
+        "question": "آیکن در گوشه پایین جدول چه عملی انجام میدهد؟",
+        "selected": "گزینه ۱ و ۲",
+        "correct": "گزینه ۱ و ۲"
+      },
+      {
+        "question": "از کدام گزینه برای تعیین نحوه ی نمایش و قالب بندی شماره ها استفاده میشود؟",
+        "selected": "Number Format",
+        "correct": "Number Format"
+      },
+      {
+        "question": "برای رمزگذاری فایل در هنگام ذخیره سازی کدام گزینه باید انتخاب شود؟",
+        "selected": "General Option",
+        "correct": "General Option"
+      },
+      {
+        "question": "کدام گزینه از کاربردهای Tab نمیباشد؟",
+        "selected": "شماره بندی",
+        "correct": "شماره بندی"
+      },
+      {
+        "question": "سبک پیش فرض word برای متن چیست؟",
+        "selected": "Heading 1",
+        "correct": "Normal"
+      },
+      {
+        "question": "اشکال مربوط به طراحی فلوچارت در کدام قسمت وجود دارد؟",
+        "selected": "Flowchart",
+        "correct": "Flowchart"
+      },
+      {
+        "question": "کدام گزینه برای تعیین و تغییر رنگ خطوط جدول مناسب است؟",
+        "selected": "Pen Color",
+        "correct": "Pen Color"
+      },
+      {
+        "question": "کلید میانبر عمل Paste کدام است؟",
+        "selected": "Ctrl + V",
+        "correct": "Ctrl + V"
+      },
+      {
+        "question": "با انتخاب کدام گزینه متن در وسط و چپ خانه جدول قرار می گیرد؟",
+        "selected": "Align Center Left",
+        "correct": "Align Center Left"
+      },
+      {
+        "question": "با کدام گزینه میتوان متن های روزنامه ای ایجاد کرد؟",
+        "selected": "Column",
+        "correct": "Column"
+      },
+      {
+        "question": "با استفاده از کدام گزینه می توان یک صفحه ی جدید با طرح خاص ایجاد کرد ؟",
+        "selected": "Cover Page",
+        "correct": "Cover Page"
+      }
+    ],
+    "date": "2026-12-22T07:09:34.227Z"
   }
 ]
