@@ -1741,5 +1741,88 @@
       }
     ],
     "date": "2026-12-22T11:38:48.605Z"
+  },
+  {
+    "name": "نرگس پروایی",
+    "nationalId": "7280006108",
+    "exam": "dip_typing",
+    "score": 3,
+    "total": 14,
+    "percent": 21,
+    "wrong": 11,
+    "unanswered": 0,
+    "answers": [
+      {
+        "question": "با انتخاب کدام گزینه میتوان یک طیف رنگی را روی پس زمینه صفحه قرار داد؟",
+        "selected": "Picture",
+        "correct": "Gradient"
+      },
+      {
+        "question": "نوع چاپگر انتخابی در کدام گزینه از کادر Print دیده میشود؟",
+        "selected": "type",
+        "correct": "type"
+      },
+      {
+        "question": "با نگه داشتن کدام کلید و دابل کلیک کردن در خانه خالی کل جدول انتخاب می شود؟",
+        "selected": "Ctrl",
+        "correct": "Alt"
+      },
+      {
+        "question": "Insert Symbol برای چه کاری کاربرد دارد؟",
+        "selected": "درج جدول",
+        "correct": "درج علائم ویژه"
+      },
+      {
+        "question": "انتخاب کدام گزینه در منوی View سبب نمایش خطوط شبکه در صفحه می شود؟",
+        "selected": "Navigation Pane",
+        "correct": "Gridlines"
+      },
+      {
+        "question": "برای ایجاد کادر دور صفحه کدام تب از پنجره Border And Shading را انتخاب می کنیم ؟",
+        "selected": "Style",
+        "correct": "Page Border"
+      },
+      {
+        "question": "اشکال هندسی پایه در کدام قسمت از ابزار Shape قرار دارند؟",
+        "selected": "Stars and Banners",
+        "correct": "Basic Shapes"
+      },
+      {
+        "question": "برای ایجاد فاصله خالی به اندازه یک کاراکتر در ،متن کدام کلید مناسب است؟",
+        "selected": "Shift",
+        "correct": "Space"
+      },
+      {
+        "question": "برای جایگزینی یکی از موارد یافت شده در سند کدام گزینه مناسب است؟",
+        "selected": "Go To",
+        "correct": "Replace"
+      },
+      {
+        "question": "با استفاده از کدام گزینه میتوان برای یک Symbol کلید میانبر ایجاد کرد؟",
+        "selected": "Shortcut Key",
+        "correct": "Shortcut Key"
+      },
+      {
+        "question": "کلید میان بر گزینه ی Redo چیست؟",
+        "selected": "Ctrl + Y",
+        "correct": "Ctrl + Y"
+      },
+      {
+        "question": "برای شمارش ،حروف ،کلمات خطوط و..... از کدام دستور استفاده میشود؟",
+        "selected": "Character count",
+        "correct": "Word count"
+      },
+      {
+        "question": "کدام نوع تب TAB ، داده ها را از سمت راست تراز می کند؟",
+        "selected": "Left",
+        "correct": "Right"
+      },
+      {
+        "question": "کلید میان بر گزینه ی Word Count کدام مورد است؟",
+        "selected": "F7",
+        "correct": "Ctrl + Shift + G"
+      }
+    ],
+    "date": "2026-12-22T11:42:48.414Z"
   }
 ]
