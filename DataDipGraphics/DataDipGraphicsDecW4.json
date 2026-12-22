@@ -496,5 +496,88 @@
       }
     ],
     "date": "2026-12-22T10:07:28.128Z"
+  },
+  {
+    "name": "سعیده قبادی",
+    "nationalId": "5800015872",
+    "exam": "dip_graphics",
+    "score": 8,
+    "total": 14,
+    "percent": 57,
+    "wrong": 6,
+    "unanswered": 0,
+    "answers": [
+      {
+        "question": "کدام ابزار باعث تیره‌تر شدن تصویر می‌شود؟",
+        "selected": "Burn",
+        "correct": "Burn"
+      },
+      {
+        "question": "به طرح ایجاد شده روی نشانه چه می‌گویند؟",
+        "selected": "آرم",
+        "correct": "آرم"
+      },
+      {
+        "question": "برای برش قسمتی از شئ و حذف کردن بقیه‌ی قسمت‌ها از کدام ابزار در کورل استفاده می‌شود؟",
+        "selected": "Crop Tool",
+        "correct": "Crop Tool"
+      },
+      {
+        "question": "برای تصحیح لبه‌های انتخاب‌شده کدام گزینه کاربرد دارد؟",
+        "selected": "Refine Edge",
+        "correct": "Refine Edge"
+      },
+      {
+        "question": "برای ذخیره‌سازی مجدد فایل‌ها از کدام گزینه استفاده می‌شود؟",
+        "selected": "Save",
+        "correct": "Save As"
+      },
+      {
+        "question": "با استفاده از کدام گزینه می‌توان انتخاب‌های ذخیره‌شده را بازگرداند؟",
+        "selected": "Load Selection",
+        "correct": "Load Selection"
+      },
+      {
+        "question": "پسوند اصلی فایل‌های فتوشاپ چیست؟",
+        "selected": "AI",
+        "correct": "PSD"
+      },
+      {
+        "question": "برای تنظیم خودکار کنتراست از کدام دستور استفاده می‌شود؟",
+        "selected": "Auto Contrast",
+        "correct": "Auto Contrast"
+      },
+      {
+        "question": "در قسمت Orientation مربوط به پنجره‌ی چاپ کدام گزینه برای چاپ کاغذ به‌صورت ایستاده استفاده می‌شود؟",
+        "selected": "Landscape",
+        "correct": "Portrait"
+      },
+      {
+        "question": "انتخاب کدام گزینه باعث می‌شود محتویات لایه قفل شده و نتوان لایه را جابه‌جا کرد؟",
+        "selected": "Lock Transparency",
+        "correct": "Lock Position"
+      },
+      {
+        "question": "با فشردن کدام کلید نوار منو در یک پنجره نمایش داده می‌شود؟",
+        "selected": "Alt",
+        "correct": "Alt"
+      },
+      {
+        "question": "حداقل اندازه‌ی کارت گرافیک مورد نیاز برای کارهای گرافیکی چقدر می‌باشد؟",
+        "selected": "256 مگابایت",
+        "correct": "512 مگابایت"
+      },
+      {
+        "question": "در پنجره‌ی تصحیح لبه‌های تصویر، با تغییر کدام نوار لبه‌های قسمت انتخاب‌شده نرم‌تر می‌شود؟",
+        "selected": "Contrast",
+        "correct": "Smooth"
+      },
+      {
+        "question": "چگونه می‌توان از یک لایه کپی تهیه کرد؟",
+        "selected": "همه موارد",
+        "correct": "همه موارد"
+      }
+    ],
+    "date": "2026-12-22T12:31:51.474Z"
   }
 ]
