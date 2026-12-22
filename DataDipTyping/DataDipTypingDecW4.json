@@ -1575,5 +1575,88 @@
       }
     ],
     "date": "2026-12-22T11:04:09.647Z"
+  },
+  {
+    "name": "نرگس پروایی",
+    "nationalId": "7280006108",
+    "exam": "dip_typing",
+    "score": 6,
+    "total": 14,
+    "percent": 43,
+    "wrong": 8,
+    "unanswered": 0,
+    "answers": [
+      {
+        "question": "برای شکستگی متن در اطراف یک تصویر از کدام گزینه استفاده می شود؟",
+        "selected": "Wrap Text",
+        "correct": "Wrap Text"
+      },
+      {
+        "question": "با انتخاب کدام گزینه نوار Ribbon حداقل یا مینیمم می شود ؟",
+        "selected": "Minimize Ribbon",
+        "correct": "Minimize Ribbon"
+      },
+      {
+        "question": "اندازه ی پیش فرض Tab چند سانتی متر میباشد؟",
+        "selected": "1.27",
+        "correct": "1.27"
+      },
+      {
+        "question": "کدام گزینه سبب حذف خانه جاری شده و باقی خانه ها را به سمت راست حرکت می دهد",
+        "selected": "Shift Cells Down",
+        "correct": "Shift Cells Right"
+      },
+      {
+        "question": "برای لغو آخرین عمل از کدام فرمان استفاده میکنیم؟",
+        "selected": "Repeat",
+        "correct": "Undo"
+      },
+      {
+        "question": "با فشردن کدام کلید محتویات جدول پاک میشود؟",
+        "selected": "Delete",
+        "correct": "Delete"
+      },
+      {
+        "question": "برای شماره گذاری صفحه ها در زبانه Insert از کدام ابزار استفاده می شود؟",
+        "selected": "Page Number",
+        "correct": "Page Number"
+      },
+      {
+        "question": "برای حذف تمام Tabها از کدام دکمه استفاده می شود؟",
+        "selected": "Delete",
+        "correct": "Clear All"
+      },
+      {
+        "question": "کدام یک از روشهای زیر برای انتخاب کل جدول صحیح است؟",
+        "selected": "گزینه 2 و 3)",
+        "correct": "گزینه 2 و 3)"
+      },
+      {
+        "question": "بهترین تعریف برای ادغام پستی چیست؟",
+        "selected": "ایجاد لیست ایمیل",
+        "correct": "ادغام کردن دو سند و تبدیل به یک سند"
+      },
+      {
+        "question": "کدام منو جهت لایه بندی و قالب بندی جدول کاربرد دارد؟",
+        "selected": "Home",
+        "correct": "Layout"
+      },
+      {
+        "question": "با استفاده از کدام قابلیت میتوان عبارتها را به صورت خلاصه تایپ کرد و تکمیل آن را به برنامه ی Word سپرد؟",
+        "selected": "Auto Text",
+        "correct": "Auto Correct"
+      },
+      {
+        "question": "کدام یک از Ribbonهای زیر برای درج گزینه ها در Word استفاده می شود؟",
+        "selected": "Home",
+        "correct": "Insert"
+      },
+      {
+        "question": "برای رمزگذاری فایل در هنگام ذخیره سازی کدام گزینه باید انتخاب شود؟",
+        "selected": "Compatibility Options",
+        "correct": "General Option"
+      }
+    ],
+    "date": "2026-12-22T11:26:01.517Z"
   }
 ]
