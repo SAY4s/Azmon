@@ -1160,5 +1160,88 @@
       }
     ],
     "date": "2026-12-22T09:07:07.969Z"
+  },
+  {
+    "name": "نرگس پروایی",
+    "nationalId": "7280006108",
+    "exam": "dip_typing",
+    "score": 3,
+    "total": 14,
+    "percent": 21,
+    "wrong": 11,
+    "unanswered": 0,
+    "answers": [
+      {
+        "question": "کلید میان بر گزینه ی Redo چیست؟",
+        "selected": "Ctrl + U",
+        "correct": "Ctrl + Y"
+      },
+      {
+        "question": "برای درج پاورقی از کدام گزینه استفاده میشود؟",
+        "selected": "Citation",
+        "correct": "Footnote"
+      },
+      {
+        "question": "با استفاده از کدام کلید میتوان حروف بعد از مکان نما را حذف نمود؟",
+        "selected": "Insert",
+        "correct": "Delete"
+      },
+      {
+        "question": "برای شمارش ،حروف ،کلمات خطوط و..... از کدام دستور استفاده میشود؟",
+        "selected": "Character count",
+        "correct": "Word count"
+      },
+      {
+        "question": "کلید میان بر Hyperlink کدام گزینه است؟",
+        "selected": "Ctrl +F",
+        "correct": "Ctrl +K"
+      },
+      {
+        "question": "در کدام نما می توان شکستگی صفحه را مشاهده کرد؟",
+        "selected": "Web Layout",
+        "correct": "Print Layout"
+      },
+      {
+        "question": "انتخاب کدام گزینه سبب میشود تا متن از هر دو جهت عمودی و افقی در وسط سلول قرار گیرد؟",
+        "selected": "Align Center",
+        "correct": "Align Center"
+      },
+      {
+        "question": "با استفاده از کدام ابزار می توان قالب بندی یک متن را روی متن دیگر کپی کرد؟",
+        "selected": "Format Painter",
+        "correct": "Format Painter"
+      },
+      {
+        "question": "آیکن در گوشه پایین جدول چه عملی انجام میدهد؟",
+        "selected": "حذف جدول",
+        "correct": "گزینه ۱ و ۲"
+      },
+      {
+        "question": "کلید Ctrl به همراه کدام کلید سبب انجام عمل کپی میشود؟",
+        "selected": "Ctrl+C",
+        "correct": "Ctrl+C"
+      },
+      {
+        "question": "برای تعیین فاصله ی معمولی بین خطوط از کدام گزینه استفاده میشود؟",
+        "selected": "Double",
+        "correct": "Single"
+      },
+      {
+        "question": "کدام گزینه جهت کاغذ را عمودی و ایستاده تنظیم می کند؟",
+        "selected": "A4",
+        "correct": "Portrait"
+      },
+      {
+        "question": "سبک1 Heading برای ................مورد استفاده قرار می گیرد.",
+        "selected": "پاراگراف عادی",
+        "correct": "عنوان ابتدای متن"
+      },
+      {
+        "question": "کدام دستور در Run برای اجرای برنامه ی ماشین حساب استفاده میشود؟",
+        "selected": "MSCalc",
+        "correct": "Calc"
+      }
+    ],
+    "date": "2026-12-22T10:44:07.313Z"
   }
 ]
