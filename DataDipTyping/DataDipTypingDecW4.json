@@ -662,5 +662,88 @@
       }
     ],
     "date": "2026-12-22T07:09:34.227Z"
+  },
+  {
+    "name": "فاطمه موسوی",
+    "nationalId": "2742668748",
+    "exam": "dip_typing",
+    "score": 14,
+    "total": 14,
+    "percent": 100,
+    "wrong": 0,
+    "unanswered": 0,
+    "answers": [
+      {
+        "question": "با فشردن کدام کلید محتویات جدول پاک میشود؟",
+        "selected": "Delete",
+        "correct": "Delete"
+      },
+      {
+        "question": "کلید میان بر ذخیره سازی یک فایل کدام گزینه است؟",
+        "selected": "Ctrl + S",
+        "correct": "Ctrl + S"
+      },
+      {
+        "question": "اگر بخواهیم کاغذ چاپ به صورت افقی و خوابیده باشد کدام گزینه باید در نظر گرفته شود؟",
+        "selected": "Landscape",
+        "correct": "Landscape"
+      },
+      {
+        "question": "کدام یک از گزینه های زیر برای پیدا کردن افراد تکراری در داخل لیست گیرندگان به کار میرود؟",
+        "selected": "Find Duplicate",
+        "correct": "Find Duplicate"
+      },
+      {
+        "question": "کدام یک از برنامه های زیر جزء واژه پردازها محسوب میشود؟",
+        "selected": "Word",
+        "correct": "Word"
+      },
+      {
+        "question": "کدام دستور در Run برای اجرای برنامه ی ماشین حساب استفاده میشود؟",
+        "selected": "Calc",
+        "correct": "Calc"
+      },
+      {
+        "question": "با کدام گزینه میتوان متن های روزنامه ای ایجاد کرد؟",
+        "selected": "Column",
+        "correct": "Column"
+      },
+      {
+        "question": "برای ایجاد شیرازه جهت سیمی یا صحافی کردن صفحات باید ......... را تنظیم کنیم",
+        "selected": "Gutter",
+        "correct": "Gutter"
+      },
+      {
+        "question": "با انتخاب کدام گزینه از Wrap Text تصویر زیر نوشته ها قرار میگیرد؟",
+        "selected": "Behind Text",
+        "correct": "Behind Text"
+      },
+      {
+        "question": "جهت ایجاد سند جدید در گزینه New کدام زیرگزینه را باید انتخاب کرد؟",
+        "selected": "Blank Document",
+        "correct": "Blank Document"
+      },
+      {
+        "question": "برای درج پاورقی از کدام گزینه استفاده میشود؟",
+        "selected": "Footnote",
+        "correct": "Footnote"
+      },
+      {
+        "question": "بهترین تعریف برای ادغام پستی چیست؟",
+        "selected": "ادغام کردن دو سند و تبدیل به یک سند",
+        "correct": "ادغام کردن دو سند و تبدیل به یک سند"
+      },
+      {
+        "question": "با استفاده از کدام قابلیت میتوان عبارتها را به صورت خلاصه تایپ کرد و تکمیل آن را به برنامه ی Word سپرد؟",
+        "selected": "Auto Correct",
+        "correct": "Auto Correct"
+      },
+      {
+        "question": "پسوند فایلهای الگو در نرم افزار Word2019 چیست؟",
+        "selected": "Dotx",
+        "correct": "Dotx"
+      }
+    ],
+    "date": "2026-12-22T07:11:29.772Z"
   }
 ]
