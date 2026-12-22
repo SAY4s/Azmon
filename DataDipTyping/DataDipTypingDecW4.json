@@ -2156,5 +2156,88 @@
       }
     ],
     "date": "2026-12-22T16:27:40.511Z"
+  },
+  {
+    "name": "علی باقری",
+    "nationalId": "1534088830",
+    "exam": "dip_typing",
+    "score": 6,
+    "total": 14,
+    "percent": 43,
+    "wrong": 8,
+    "unanswered": 0,
+    "answers": [
+      {
+        "question": "با کدام گزینه میتوان متن های روزنامه ای ایجاد کرد؟",
+        "selected": "Text Box",
+        "correct": "Column"
+      },
+      {
+        "question": "کلید میان بر مخفی کردن نوار ریبون Ribbon کدام گزینه است؟",
+        "selected": "Alt+F1",
+        "correct": "CTRL+F1"
+      },
+      {
+        "question": "برای حذف حروف قبل مکان نما از کدام گزینه استفاده میشود؟",
+        "selected": "Backspace",
+        "correct": "Backspace"
+      },
+      {
+        "question": "برای ایجاد شیرازه جهت سیمی یا صحافی کردن صفحات باید ......... را تنظیم کنیم",
+        "selected": "Padding",
+        "correct": "Gutter"
+      },
+      {
+        "question": "با استفاده از کدام گزینه می توان سطری را که مکان نما در آن قرار دارد انتخاب نمود؟",
+        "selected": "Select Row",
+        "correct": "Select Row"
+      },
+      {
+        "question": "کدام سبک زیر جز تقسیم بندی Style در Word به حساب می آید؟",
+        "selected": "گزینه 1 و 2 (Heading و Title)",
+        "correct": "گزینه 1 و 2 (Heading و Title)"
+      },
+      {
+        "question": "برای حذف تمام Tabها از کدام دکمه استفاده می شود؟",
+        "selected": "Delete",
+        "correct": "Clear All"
+      },
+      {
+        "question": "کلید میان بر ذخیره سازی یک فایل کدام گزینه است؟",
+        "selected": "Ctrl + N",
+        "correct": "Ctrl + S"
+      },
+      {
+        "question": "با استفاده از کدام کلید میتوان حروف بعد از مکان نما را حذف نمود؟",
+        "selected": "Delete",
+        "correct": "Delete"
+      },
+      {
+        "question": "برای تنظیم تورفتگی در word میتوان ..............",
+        "selected": "Increase Indent",
+        "correct": "همه موارد"
+      },
+      {
+        "question": "در پنجره Zoom برای انتخاب صفحات چندگانه در یک نما به صورت مربعی، از کدام گزینه استفاده میشود؟",
+        "selected": "Many Pages",
+        "correct": "Many Pages"
+      },
+      {
+        "question": "برای چاپ صفحات فرد از کدام گزینه در کادر Print استفاده میشود؟",
+        "selected": "Odd Page",
+        "correct": "Odd Page"
+      },
+      {
+        "question": "در صورتی که بخواهیم فاصله بین سطرهای یک پاراگراف را سه برابر کنیم،کدام گزینه را از Line Spacing انتخاب میکنیم؟",
+        "selected": "At least",
+        "correct": "Multiple"
+      },
+      {
+        "question": "با انتخاب کدام گزینه میتوان متن را به صورت اندیس پایین نمایش داد؟",
+        "selected": "Strikethrough",
+        "correct": "Subscript"
+      }
+    ],
+    "date": "2026-12-22T16:33:05.858Z"
   }
 ]
