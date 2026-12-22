@@ -2239,5 +2239,88 @@
       }
     ],
     "date": "2026-12-22T16:33:05.858Z"
+  },
+  {
+    "name": "شیدا سبحانی",
+    "nationalId": "4311885431",
+    "exam": "dip_typing",
+    "score": 8,
+    "total": 14,
+    "percent": 57,
+    "wrong": 6,
+    "unanswered": 0,
+    "answers": [
+      {
+        "question": "کلید میانبر جهت زیر خط دار کردن متن کدام گزینه است؟",
+        "selected": "Ctrl + U",
+        "correct": "Ctrl + U"
+      },
+      {
+        "question": "کدام گزینه سبب اضافه شدن یک موجودیت می شود؟",
+        "selected": "Edit Entry",
+        "correct": "New Entry"
+      },
+      {
+        "question": "جهت چاپ پاکت نامه از کدام گزینه استفاده می شود؟",
+        "selected": "Envelopes",
+        "correct": "Envelopes"
+      },
+      {
+        "question": "برای فقط خواندنی کردن یک فایل از کدام گزینه استفاده می شود؟",
+        "selected": "Read Only",
+        "correct": "Read Only"
+      },
+      {
+        "question": "جهت تعیین فاصله ی بین خطوط به صورت دقیق با یک عدد از کدام گزینه استفاده می شود؟",
+        "selected": "Exactly",
+        "correct": "Exactly"
+      },
+      {
+        "question": "اگر زیر واژه ای که به لاتین نوشته شده است، خط موج دار قرمز کشیده شود به چه معناست؟",
+        "selected": "غلط املایی دارد",
+        "correct": "غلط املایی دارد"
+      },
+      {
+        "question": "برای ایجاد فاصله خالی به اندازه یک کاراکتر در ،متن کدام کلید مناسب است؟",
+        "selected": "Shift",
+        "correct": "Space"
+      },
+      {
+        "question": "کدام کلید برای درج یک سطر جدید در انتهای جدول مناسب است؟",
+        "selected": "Insert",
+        "correct": "Tab"
+      },
+      {
+        "question": "با انتخاب کدام گزینه از Wrap Text تصویر زیر نوشته ها قرار میگیرد؟",
+        "selected": "In Front of Text",
+        "correct": "Behind Text"
+      },
+      {
+        "question": "برای تغییر وضعیت تایپ به حالت فارسی راست به چپ از کدام کلید استفاده میشود؟",
+        "selected": "Ctrl + Shift راست",
+        "correct": "Ctrl + Shift راست"
+      },
+      {
+        "question": "برای چسباندن همه اطلاعات موجود در حافظه موقت به نقطه ی جاری از کدام گزینه میتوان استفاده کرد؟",
+        "selected": "Paste",
+        "correct": "Paste All"
+      },
+      {
+        "question": "برای هم ارتفاع کردن ستونهای انتخاب شده جدول از کدام گزینه استفاده میشود؟",
+        "selected": "Distribute Columns",
+        "correct": "Distribute Columns"
+      },
+      {
+        "question": "کدام گزینه جهت کاغذ را عمودی و ایستاده تنظیم می کند؟",
+        "selected": "Landscape",
+        "correct": "Portrait"
+      },
+      {
+        "question": "برای تنظیم تورفتگی در word میتوان ..............",
+        "selected": "همه موارد",
+        "correct": "همه موارد"
+      }
+    ],
+    "date": "2026-12-22T17:44:32.704Z"
   }
 ]
