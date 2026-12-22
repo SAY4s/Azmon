@@ -911,5 +911,88 @@
       }
     ],
     "date": "2026-12-22T08:58:53.524Z"
+  },
+  {
+    "name": "مهدی خشکبارفروشها",
+    "nationalId": "4320794567",
+    "exam": "dip_typing",
+    "score": 12,
+    "total": 14,
+    "percent": 86,
+    "wrong": 2,
+    "unanswered": 0,
+    "answers": [
+      {
+        "question": "منظور از خط راهنما چیست؟",
+        "selected": "Leader",
+        "correct": "Leader"
+      },
+      {
+        "question": "انتخاب کدام گزینه سبب میشود تا متن از هر دو جهت عمودی و افقی در وسط سلول قرار گیرد؟",
+        "selected": "Align Center",
+        "correct": "Align Center"
+      },
+      {
+        "question": "کلید میانبر پنجره ی Font جهت تنظیمات قالب بندی کدام گزینه است؟",
+        "selected": "Ctrl + E",
+        "correct": "Ctrl + D"
+      },
+      {
+        "question": "جهت تنظیم Tab از کدام گزینه می توان استفاده نمود؟",
+        "selected": "Set",
+        "correct": "Set"
+      },
+      {
+        "question": "برای لغو آخرین عمل از کدام فرمان استفاده میکنیم؟",
+        "selected": "Undo",
+        "correct": "Undo"
+      },
+      {
+        "question": "برای هم ارتفاع کردن ستونهای انتخاب شده جدول از کدام گزینه استفاده میشود؟",
+        "selected": "Fixed Column Width",
+        "correct": "Distribute Columns"
+      },
+      {
+        "question": "کدام گزینه سبب پیش فرض word است؟",
+        "selected": "Normal",
+        "correct": "Normal"
+      },
+      {
+        "question": "کدام سبک زیر جز تقسیم بندی Style در Word به حساب می آید؟",
+        "selected": "گزینه 1 و 2 (Heading و Title)",
+        "correct": "گزینه 1 و 2 (Heading و Title)"
+      },
+      {
+        "question": "برای توپر یا ضخیم کردن ،قلم کدام کلید میانبر مناسب است؟",
+        "selected": "Ctrl + B",
+        "correct": "Ctrl + B"
+      },
+      {
+        "question": "با انتخاب کدام گزینه می توان برای صفحه ی اول سرصفحه یا پاصفحه متفاوت ایجاد کرد؟",
+        "selected": "Different First Page",
+        "correct": "Different First Page"
+      },
+      {
+        "question": "کدام دسته از Shape شامل اشکال شبیه به ابر یا اشکال راهنما است؟",
+        "selected": "Callouts",
+        "correct": "Callouts"
+      },
+      {
+        "question": "برای درج سطر یا سطرها در پایین سطر جاری کدام گزینه کاربرد دارد؟",
+        "selected": "Insert Rows Below",
+        "correct": "Insert Rows Below"
+      },
+      {
+        "question": "بعد از رسم جدول کدام زبانه ها به Ribbon اضافه میشوند؟",
+        "selected": "Layout -- Design",
+        "correct": "Layout -- Design"
+      },
+      {
+        "question": "بهترین تعریف برای ادغام پستی چیست؟",
+        "selected": "ادغام کردن دو سند و تبدیل به یک سند",
+        "correct": "ادغام کردن دو سند و تبدیل به یک سند"
+      }
+    ],
+    "date": "2026-12-22T09:03:22.823Z"
   }
 ]
