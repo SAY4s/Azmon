@@ -330,5 +330,88 @@
       }
     ],
     "date": "2026-12-22T06:43:46.758Z"
+  },
+  {
+    "name": "مهدی خشکبارفروشها",
+    "nationalId": "4320794567",
+    "exam": "dip_typing",
+    "score": 10,
+    "total": 14,
+    "percent": 71,
+    "wrong": 4,
+    "unanswered": 0,
+    "answers": [
+      {
+        "question": "جهت تعیین فاصله ی بین خطوط به صورت دقیق با یک عدد از کدام گزینه استفاده می شود؟",
+        "selected": "Multiple",
+        "correct": "Exactly"
+      },
+      {
+        "question": "برای تصادفی پخش شدن آهنگها از کدام گزینه استفاده میشود؟",
+        "selected": "Repeat",
+        "correct": "Shuffle"
+      },
+      {
+        "question": "با استفاده از کدام گزینه میتوان برای یک Symbol کلید میانبر ایجاد کرد؟",
+        "selected": "Shortcut Key",
+        "correct": "Shortcut Key"
+      },
+      {
+        "question": "کدام گزینه جهت کاغذ را عمودی و ایستاده تنظیم می کند؟",
+        "selected": "Landscape",
+        "correct": "Portrait"
+      },
+      {
+        "question": "با انتخاب کدام گزینه متن در وسط و چپ خانه جدول قرار می گیرد؟",
+        "selected": "Align Center Left",
+        "correct": "Align Center Left"
+      },
+      {
+        "question": "برای درج ستون یا ستونها در سمت چپ ستون جاری در یک جدول از کدام گزینه استفاده میشود؟",
+        "selected": "Insert Left",
+        "correct": "Insert Left"
+      },
+      {
+        "question": "جهت چاپ پاکت نامه از کدام گزینه استفاده می شود؟",
+        "selected": "Envelopes",
+        "correct": "Envelopes"
+      },
+      {
+        "question": "با کلیک بر روی کدام ابزار متن به صورت اندیس بالا نوشته میشود؟",
+        "selected": "Superscript",
+        "correct": "Superscript"
+      },
+      {
+        "question": "انتخاب کدام گزینه سبب ضخیم شدن متن میشود؟",
+        "selected": "Bold",
+        "correct": "Bold"
+      },
+      {
+        "question": "برای توپر یا ضخیم کردن ،قلم کدام کلید میانبر مناسب است؟",
+        "selected": "Ctrl + B",
+        "correct": "Ctrl + B"
+      },
+      {
+        "question": "در پنجره ی Font با انتخاب کدام گزینه حروف انگلیسی بزرگ نمایش داده میشوند و حرف اول از لحاظ گرافیکی بزرگتر میشود؟",
+        "selected": "Small Caps",
+        "correct": "Small Caps"
+      },
+      {
+        "question": "کدام گزینه از کاربردهای Tab نمیباشد؟",
+        "selected": "تنظیم نقطه چین",
+        "correct": "شماره بندی"
+      },
+      {
+        "question": "کدام دسته از Shape شامل اشکال شبیه به ابر یا اشکال راهنما است؟",
+        "selected": "Callouts",
+        "correct": "Callouts"
+      },
+      {
+        "question": "برای ایجاد یک سند جدید در Word از کدام گزینه استفاده میکنید؟",
+        "selected": "New",
+        "correct": "New"
+      }
+    ],
+    "date": "2026-12-22T06:47:55.416Z"
   }
 ]
