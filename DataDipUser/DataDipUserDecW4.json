@@ -413,5 +413,88 @@
       }
     ],
     "date": "2026-12-22T07:02:40.900Z"
+  },
+  {
+    "name": "فائزه داداشی",
+    "nationalId": "4312151679",
+    "exam": "dip_user",
+    "score": 14,
+    "total": 14,
+    "percent": 100,
+    "wrong": 0,
+    "unanswered": 0,
+    "answers": [
+      {
+        "question": "معمولا اولین حرفی که به درایوهای دیسک سخت اختصاص داده میشود چیست؟",
+        "selected": "C",
+        "correct": "C"
+      },
+      {
+        "question": "کدام یک از پسوندهای زیر جهت فایل های اجرایی می باشد؟",
+        "selected": ".exe",
+        "correct": ".exe"
+      },
+      {
+        "question": "کدام کلید روی Case جهت راه اندازی دوباره رایانه میباشد؟",
+        "selected": "Reset",
+        "correct": "Reset"
+      },
+      {
+        "question": "کدام ابزار در برنامه نقاشی برای رنگ آمیزی ناحیه های بسته شکل استفاده می شود؟",
+        "selected": "Fill with color",
+        "correct": "Fill with color"
+      },
+      {
+        "question": "نشانه و سمبلهای روی میزکار چه نام دارند؟",
+        "selected": "Icon",
+        "correct": "Icon"
+      },
+      {
+        "question": "در کدام حالت تصویر روی میزکار را میپوشاند و به دلیل عدم تغییر تناسب تصویر، ممکن است بخش هایی از تصویر دیده نشود؟",
+        "selected": "Fill",
+        "correct": "Fill"
+      },
+      {
+        "question": "در پنجره خصوصیات فایل ها کدام گزینه اندازه فایل برروی دیسک را مشخص می کند؟",
+        "selected": "Size on disk",
+        "correct": "Size on disk"
+      },
+      {
+        "question": "کدام نوار ابزار، امکان تغییر زبان را به کار میدهد؟",
+        "selected": "Language Bar",
+        "correct": "Language Bar"
+      },
+      {
+        "question": "کدام یک از کلیدهای زیر یک کلید ترکیبی می باشد؟",
+        "selected": "Shift",
+        "correct": "Shift"
+      },
+      {
+        "question": "وجود علامت پیکان کوچک کنار یک آیکن، نشانه چیست؟",
+        "selected": "آیکن میانبر",
+        "correct": "آیکن میانبر"
+      },
+      {
+        "question": "کدام گزینه باعث ادامه عملیات چاپ از نقطه توقف میشود؟",
+        "selected": "Resume",
+        "correct": "Resume"
+      },
+      {
+        "question": "گزینه Open each folder in the same window در پنجره Folder Options چه عملی را انجام می دهد؟",
+        "selected": "هر پوشه را در پنجره فعلی باز میکند",
+        "correct": "هر پوشه را در پنجره فعلی باز میکند"
+      },
+      {
+        "question": "کدام گزینه جهت نمایش دائمی تذکرهای برنامه ی فعال در سینی نوار وظیفه می باشد؟",
+        "selected": "Show icon and notification",
+        "correct": "Show icon and notification"
+      },
+      {
+        "question": "کدام گزینه کادر محاورهی وضعیت اتصال سرعت نقل و انتقال داده ها را نمایش میدهد؟",
+        "selected": "Speed",
+        "correct": "Speed"
+      }
+    ],
+    "date": "2026-12-22T07:45:12.703Z"
   }
 ]
