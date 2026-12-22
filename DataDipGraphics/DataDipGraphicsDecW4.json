@@ -579,5 +579,88 @@
       }
     ],
     "date": "2026-12-22T12:31:51.474Z"
+  },
+  {
+    "name": "سعیده قبادی",
+    "nationalId": "5800015872",
+    "exam": "dip_graphics",
+    "score": 7,
+    "total": 14,
+    "percent": 50,
+    "wrong": 7,
+    "unanswered": 0,
+    "answers": [
+      {
+        "question": "برای انتخاب همه‌ی تصویر از کدام کلید میان‌بر استفاده می‌شود؟",
+        "selected": "Ctrl + D",
+        "correct": "Ctrl + A"
+      },
+      {
+        "question": "با استفاده از کدام ابزار می‌توان ستونی به ارتفاع تصویر و پهنای یک پیکسل را انتخاب کرد؟",
+        "selected": "Single Column Marquee Tool",
+        "correct": "Single Column Marquee Tool"
+      },
+      {
+        "question": "برای رسم منحنی در نرم‌افزار کورل از کدام ابزار می‌توان استفاده کرد؟",
+        "selected": "Curve",
+        "correct": "Curve"
+      },
+      {
+        "question": "به طرح ایجاد شده روی نشانه چه می‌گویند؟",
+        "selected": "آرم",
+        "correct": "آرم"
+      },
+      {
+        "question": "در قسمت Orientation مربوط به پنجره‌ی چاپ کدام گزینه برای چاپ کاغذ به‌صورت ایستاده استفاده می‌شود؟",
+        "selected": "Auto Rotate",
+        "correct": "Portrait"
+      },
+      {
+        "question": "برای تنظیم دستی رنگ و نور تصویر از کدام گزینه می‌توان استفاده کرد؟",
+        "selected": "Curves",
+        "correct": "Color Balance"
+      },
+      {
+        "question": "برای ادغام لایه‌های نمایش داده‌شده از کدام گزینه استفاده می‌شود؟",
+        "selected": "Merge Layers",
+        "correct": "Merge Visible"
+      },
+      {
+        "question": "برای ذخیره‌سازی مجدد فایل‌ها از کدام گزینه استفاده می‌شود؟",
+        "selected": "Save As",
+        "correct": "Save As"
+      },
+      {
+        "question": "انتخاب کدام گزینه لایه ماسک را روی تصویر اصلی اعمال می‌کند؟",
+        "selected": "Apply Mask",
+        "correct": "Apply Mask"
+      },
+      {
+        "question": "برای بستن تمامی فایل‌های باز شده در نرم‌افزار فتوشاپ از کدام کلید میان‌بر می‌توان استفاده کرد؟",
+        "selected": "Ctrl + Q",
+        "correct": "Alt + Ctrl + W"
+      },
+      {
+        "question": "برای کپی کردن قسمت انتخاب‌شده در هنگام استفاده از ابزار Move کدام کلید را باید نگه داشت؟",
+        "selected": "Alt",
+        "correct": "Alt"
+      },
+      {
+        "question": "برای تبدیل اشکال توپر به گرافیک از کدام گزینه می‌توان استفاده کرد؟",
+        "selected": "Fill Content",
+        "correct": "Fill Content"
+      },
+      {
+        "question": "برای برقراری اتصال بین لایه‌ها از کدام گزینه استفاده می‌شود؟",
+        "selected": "Lock Layers",
+        "correct": "Link Layers"
+      },
+      {
+        "question": "در ابزار تایپ متن، کدام گزینه برای تعیین مقیاس بزرگ و کوچک شدن عمودی متن کاربرد دارد؟",
+        "selected": "Horizontally Scale",
+        "correct": "Vertically Scale"
+      }
+    ],
+    "date": "2026-12-22T12:53:29.883Z"
   }
 ]
