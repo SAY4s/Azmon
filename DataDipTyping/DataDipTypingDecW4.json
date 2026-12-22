@@ -1492,5 +1492,88 @@
       }
     ],
     "date": "2026-12-22T11:03:38.346Z"
+  },
+  {
+    "name": "نرگس پروایی",
+    "nationalId": "7280006108",
+    "exam": "dip_typing",
+    "score": 2,
+    "total": 14,
+    "percent": 14,
+    "wrong": 12,
+    "unanswered": 0,
+    "answers": [
+      {
+        "question": "کدام روش برای غیر فعال کردن سر صفحه مناسب میباشد؟",
+        "selected": "حذف محتوا",
+        "correct": "همه موارد"
+      },
+      {
+        "question": "انتخاب کدام گزینه سبب نادیده گرفتن خطاهای یک کلمه در سند می شود؟",
+        "selected": "Change All",
+        "correct": "Ignore All"
+      },
+      {
+        "question": "برای تنظیم تضاد رنگ تصویر از کدام ابزار استفاده میشود؟",
+        "selected": "Contrast",
+        "correct": "Contrast"
+      },
+      {
+        "question": "با استفاده از کدام گزینه میتوان عمل جایگزینی را به صورت یکجا بر روی کلیه ی كلمات متن انجام داد؟",
+        "selected": "Replace All",
+        "correct": "Replace All"
+      },
+      {
+        "question": "در پنجره ی Font با انتخاب کدام گزینه حروف انگلیسی بزرگ نمایش داده میشوند و حرف اول از لحاظ گرافیکی بزرگتر میشود؟",
+        "selected": "Title Case",
+        "correct": "Small Caps"
+      },
+      {
+        "question": "کدام فرمان برای رفتن به سطر یا صفحه ای دیگر از یک سند استفاده می شود",
+        "selected": "Select",
+        "correct": "Go To"
+      },
+      {
+        "question": "در کدام نما می توان شکستگی صفحه را مشاهده کرد؟",
+        "selected": "Draft",
+        "correct": "Print Layout"
+      },
+      {
+        "question": "جهت تعیین فاصله ی بین خطوط به صورت دقیق با یک عدد از کدام گزینه استفاده می شود؟",
+        "selected": "Single",
+        "correct": "Exactly"
+      },
+      {
+        "question": "برای ذخیره یک فایل با نام دیگر و یا در مسیر دیگر کدام گزینه مناسب است؟",
+        "selected": "Export",
+        "correct": "Save As"
+      },
+      {
+        "question": "برای شکستگی متن در اطراف یک تصویر از کدام گزینه استفاده می شود؟",
+        "selected": "Position",
+        "correct": "Wrap Text"
+      },
+      {
+        "question": "در کادر محاوره ای Border and Shading چه عملی را نمی توان انجام داد؟",
+        "selected": "اعمال سایه",
+        "correct": "تعیین رنگ متن داخل جدول"
+      },
+      {
+        "question": "با انتخاب کدام گزینه میتوان متن را به صورت اندیس پایین نمایش داد؟",
+        "selected": "Underline",
+        "correct": "Subscript"
+      },
+      {
+        "question": "کلید میان برای چاپ سند کدام گزینه است؟",
+        "selected": "Ctrl + S",
+        "correct": "Ctrl + P"
+      },
+      {
+        "question": "کدام گزینه جهت کاغذ را عمودی و ایستاده تنظیم می کند؟",
+        "selected": "A4",
+        "correct": "Portrait"
+      }
+    ],
+    "date": "2026-12-22T11:04:09.647Z"
   }
 ]
