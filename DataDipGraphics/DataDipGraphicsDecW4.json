@@ -247,5 +247,88 @@
       }
     ],
     "date": "2026-12-22T06:21:45.969Z"
+  },
+  {
+    "name": "سعیده قبادی",
+    "nationalId": "5800015872",
+    "exam": "dip_graphics",
+    "score": 3,
+    "total": 14,
+    "percent": 21,
+    "wrong": 9,
+    "unanswered": 2,
+    "answers": [
+      {
+        "question": "هنگام کلیک بر روی شکل لایه، با نگه‌داشتن کدام کلید متن درون لایه به‌صورت پیکسلی انتخاب می‌شود؟",
+        "selected": "Alt",
+        "correct": "Ctrl"
+      },
+      {
+        "question": "در جلوه‌ی ویژه‌ی Bevel And Emboss با انتخاب کدام حالت، برجستگی‌ها پرداخت سخت و خشن پیدا خواهند کرد؟",
+        "selected": "Chisel Soft",
+        "correct": "Chisel Hard"
+      },
+      {
+        "question": "در نرم‌افزار کورل با استفاده از کدام ابزار می‌توان عمل تغییر شکل یک شئ را انجام داد؟",
+        "selected": "Pick Tool",
+        "correct": "Shape Tool"
+      },
+      {
+        "question": "انتخاب کدام گزینه سبب نمایش تمام صفحه بدون منو نرم‌افزار می‌شود؟",
+        "selected": "Standard Screen Mode",
+        "correct": "Full Screen Mode"
+      },
+      {
+        "question": "در نرم‌افزار کورل در کدام حالت تصویر برداری‌شده فقط به‌صورت بزرگ نمایش داده می‌شود؟",
+        "selected": "Before and After",
+        "correct": "Large Preview"
+      },
+      {
+        "question": "برای کپی کردن قسمت انتخاب‌شده در هنگام استفاده از ابزار Move کدام کلید را باید نگه داشت؟",
+        "selected": "Shift",
+        "correct": "Alt"
+      },
+      {
+        "question": "در نرم‌افزار کورل برای ایجاد تصویربرداری به سبک خطوط هنری از کدام گزینه استفاده می‌شود؟",
+        "selected": "Silhouette",
+        "correct": "Line Art"
+      },
+      {
+        "question": "برای وارد کردن فایلی که در نرم‌افزار دیگری ایجاد شده و جز پسوندهای قابل پشتیبانی فتوشاپ نیست، از کدام روش استفاده می‌شود؟",
+        "selected": "Import",
+        "correct": "Import"
+      },
+      {
+        "question": "ابزار Interactive Blend Tool در نرم‌افزار کورل برای چه کاری استفاده می‌شود؟",
+        "selected": "برای مخلوط کردن دو شی",
+        "correct": "برای مخلوط کردن دو شی"
+      },
+      {
+        "question": "با کدام گزینه می‌توان رنگ‌های پیکسل تصویر را در کورل برعکس کرد؟",
+        "selected": "Posterize",
+        "correct": "Invert"
+      },
+      {
+        "question": "برای بازگرداندن آخرین انتخاب‌های خارج‌شده از حالت انتخاب، کدام دستور کاربرد دارد؟",
+        "selected": "Deselect",
+        "correct": "Reselect"
+      },
+      {
+        "question": "به میزان روشنایی دو نقطه‌ی مختلف نسبت به هم در تصویر چه می‌گویند؟",
+        "selected": "کنتراست",
+        "correct": "کنتراست"
+      },
+      {
+        "question": "با استفاده از کدام دستور می‌توان رنگ تصویر را به‌صورت خودکار تنظیم کرد؟",
+        "selected": null,
+        "correct": "Auto Color"
+      },
+      {
+        "question": "برای تغییر نام آیکن از کدام کلید تابعی استفاده می‌شود؟",
+        "selected": null,
+        "correct": "F2"
+      }
+    ],
+    "date": "2026-12-22T07:25:44.991Z"
   }
 ]
