@@ -413,5 +413,88 @@
       }
     ],
     "date": "2026-12-22T09:59:56.683Z"
+  },
+  {
+    "name": "سعیده قبادی",
+    "nationalId": "5800015872",
+    "exam": "dip_graphics",
+    "score": 3,
+    "total": 14,
+    "percent": 21,
+    "wrong": 11,
+    "unanswered": 0,
+    "answers": [
+      {
+        "question": "با استفاده از کدام گزینه می‌توان تمامی پیکسل‌های تصویر را قفل کرد؟",
+        "selected": "Lock Image Pixels",
+        "correct": "Lock Image Pixels"
+      },
+      {
+        "question": "از کدام گزینه برای انتخاب پیکسل‌ها و رنگ‌های مشابه با قسمت انتخاب‌شده استفاده می‌شود؟",
+        "selected": "Inverse",
+        "correct": "Similar"
+      },
+      {
+        "question": "دسته‌بندی پالت‌ها برای انجام کارهای مختلف چه نام دارد؟",
+        "selected": "Panel Group",
+        "correct": "Workspace"
+      },
+      {
+        "question": "برای کپی کردن قسمت انتخاب‌شده در هنگام استفاده از ابزار Move کدام کلید را باید نگه داشت؟",
+        "selected": "Shift",
+        "correct": "Alt"
+      },
+      {
+        "question": "ابعاد مجله و نشریه معمولاً در چه اندازه‌ای هستند؟",
+        "selected": "رحلی",
+        "correct": "رحلی"
+      },
+      {
+        "question": "برای تنظیم دستی رنگ و نور تصویر از کدام گزینه می‌توان استفاده کرد؟",
+        "selected": "Color Balance",
+        "correct": "Color Balance"
+      },
+      {
+        "question": "انتخاب کدام گزینه باعث می‌شود محتویات لایه قفل شده و نتوان لایه را جابه‌جا کرد؟",
+        "selected": "Lock Image Pixels",
+        "correct": "Lock Position"
+      },
+      {
+        "question": "برای ایجاد درخشندگی داخلی کدام گزینه کاربرد دارد؟",
+        "selected": "Drop Shadow",
+        "correct": "Inner Glow"
+      },
+      {
+        "question": "برای ترسیم بیضی از کدام ابزار می‌توان استفاده کرد؟",
+        "selected": "Rectangle",
+        "correct": "Ellipse"
+      },
+      {
+        "question": "در ابزار برش با انتخاب کدام گزینه کادر برش به‌صورت خطوط شبکه‌ای دیده می‌شود؟",
+        "selected": "Golden Ratio",
+        "correct": "Grid"
+      },
+      {
+        "question": "برای تصحیح لبه‌های انتخاب‌شده کدام گزینه کاربرد دارد؟",
+        "selected": "Border",
+        "correct": "Refine Edge"
+      },
+      {
+        "question": "برای اجرای آخرین فیلتر اعمال‌شده از کدام کلید میان‌بر استفاده می‌شود؟",
+        "selected": "Ctrl + Shift + F",
+        "correct": "Ctrl + F"
+      },
+      {
+        "question": "برای بازگرداندن آخرین انتخاب‌های خارج‌شده از حالت انتخاب، کدام دستور کاربرد دارد؟",
+        "selected": "Load Selection",
+        "correct": "Reselect"
+      },
+      {
+        "question": "با استفاده از کدام ابزار می‌توان الگوهای از پیش طراحی‌شده را روی یک تصویر مانند یک مُهر انداخت؟",
+        "selected": "History Brush",
+        "correct": "Pattern Stamp"
+      }
+    ],
+    "date": "2026-12-22T10:07:28.128Z"
   }
 ]
