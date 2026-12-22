@@ -745,5 +745,88 @@
       }
     ],
     "date": "2026-12-22T07:11:29.772Z"
+  },
+  {
+    "name": "مهدی خشکبارفروشها",
+    "nationalId": "4320794567",
+    "exam": "dip_typing",
+    "score": 12,
+    "total": 14,
+    "percent": 86,
+    "wrong": 2,
+    "unanswered": 0,
+    "answers": [
+      {
+        "question": "با استفاده از کدام گزینه میتوان عمل جایگزینی را به صورت یکجا بر روی کلیه ی كلمات متن انجام داد؟",
+        "selected": "Replace All",
+        "correct": "Replace All"
+      },
+      {
+        "question": "کدام گزینه از کاربردهای Tab نمیباشد؟",
+        "selected": "شماره بندی",
+        "correct": "شماره بندی"
+      },
+      {
+        "question": "کدام گزینه یک سطر به بالای سطر انتخاب شده اضافه می کند",
+        "selected": "Insert Rows Above",
+        "correct": "Insert Rows Above"
+      },
+      {
+        "question": "برای تغییر جهت نمایش متن در خانه های جدول کدام گزینه کاربرد دارد؟",
+        "selected": "Alignment",
+        "correct": "Text Direction"
+      },
+      {
+        "question": "برای ایجاد فاصله خالی به اندازه یک کاراکتر در ،متن کدام کلید مناسب است؟",
+        "selected": "Space",
+        "correct": "Space"
+      },
+      {
+        "question": "برای ایجاد شماره صفحه در محل مکان نما ، از کدام گزینه استفاده می شود؟",
+        "selected": "Bottom of Page",
+        "correct": "Current Position"
+      },
+      {
+        "question": "برای درج شماره صفحه از کدام گزینه می توان استفاده کرد؟",
+        "selected": "Page Number",
+        "correct": "Page Number"
+      },
+      {
+        "question": "با انتخاب کدام گزینه فقط صفحه ای که در آن هستید چاپ می شود؟",
+        "selected": "Print Current Page",
+        "correct": "Print Current Page"
+      },
+      {
+        "question": "انتخاب کدام گزینه سبب نادیده گرفتن خطاهای یک کلمه در سند می شود؟",
+        "selected": "Ignore All",
+        "correct": "Ignore All"
+      },
+      {
+        "question": "با استفاده از کدام جلوه میتوان به متن انعکاس داد؟",
+        "selected": "Reflection",
+        "correct": "Reflection"
+      },
+      {
+        "question": "کدام یک از برنامه های زیر جزء واژه پردازها محسوب میشود؟",
+        "selected": "Word",
+        "correct": "Word"
+      },
+      {
+        "question": "سبک پیش فرض word برای متن چیست؟",
+        "selected": "Normal",
+        "correct": "Normal"
+      },
+      {
+        "question": "برای تغییر رنگ و ضخامت خطوط اطراف شکل در منوی Format از کدام گزینه استفاده می شود؟",
+        "selected": "Shape Outline",
+        "correct": "Shape Outline"
+      },
+      {
+        "question": "برای تغییر زبان در یک سند از چه کلیدهایی استفاده می کنید ؟",
+        "selected": "Alt + Shift",
+        "correct": "Alt + Shift"
+      }
+    ],
+    "date": "2026-12-22T08:54:13.535Z"
   }
 ]
