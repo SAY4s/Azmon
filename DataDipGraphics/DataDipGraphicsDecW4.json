@@ -1,0 +1,85 @@
+[
+  {
+    "name": "نرگس پروایی",
+    "nationalId": "7280006108",
+    "exam": "dip_graphics",
+    "score": 4,
+    "total": 14,
+    "percent": 29,
+    "wrong": 10,
+    "unanswered": 0,
+    "answers": [
+      {
+        "question": "در جلوه‌ی ویژه‌ی Bevel And Emboss با انتخاب کدام حالت، برجستگی‌ها پرداخت سخت و خشن پیدا خواهند کرد؟",
+        "selected": "Smooth",
+        "correct": "Chisel Hard"
+      },
+      {
+        "question": "کدام ابزار به ابزارهای تیغه برش‌زنی معروف هستند؟",
+        "selected": "Knife Tool",
+        "correct": "Slice Tool"
+      },
+      {
+        "question": "به مجموعه اطلاعات یا جمع‌بندی از یک سری کارهای کلی درباره‌ی یک شرکت چه می‌گویند؟",
+        "selected": "پوستر",
+        "correct": "بروشور"
+      },
+      {
+        "question": "با استفاده از کدام ابزار می‌توان رنگ موجود در هر قسمت از تصویر را با رنگ انتخابی جایگزین کرد؟",
+        "selected": "Color Replacement Tool",
+        "correct": "Color Replacement Tool"
+      },
+      {
+        "question": "برای انتخاب همه‌ی تصویر از کدام کلید میان‌بر استفاده می‌شود؟",
+        "selected": "Ctrl + Shift + A",
+        "correct": "Ctrl + A"
+      },
+      {
+        "question": "جهت ادغام لایه‌های انتخاب‌شده کدام گزینه کاربرد دارد؟",
+        "selected": "Merge Layers",
+        "correct": "Merge Layers"
+      },
+      {
+        "question": "در پنجره‌ی Selective Color کدام نوار رنگ ارغوانی را افزایش یا کاهش می‌دهد؟",
+        "selected": "Yellow",
+        "correct": "Magenta"
+      },
+      {
+        "question": "در پنجره‌ی Layer Style کدام زبانه جهت ایجاد برجستگی بیرونی است؟",
+        "selected": "Drop Shadow",
+        "correct": "Outer Glow"
+      },
+      {
+        "question": "برای یکی کردن و تخت نمودن تمامی لایه‌ها از کدام گزینه استفاده می‌شود؟",
+        "selected": "Flatten Image",
+        "correct": "Flatten Image"
+      },
+      {
+        "question": "به فضای خارجی که امکان نصب آگهی در آن باشد چه می‌گویند؟",
+        "selected": "استند تبلیغاتی",
+        "correct": "همه موارد"
+      },
+      {
+        "question": "در کدام یک از مدل‌های رنگ، نمایش رنگ‌ها به دستگاه نمایش وابسته نیست؟",
+        "selected": "RGB",
+        "correct": "LAB"
+      },
+      {
+        "question": "با استفاده از کدام ابزار می‌توان نویز و خراشیدگی تصویر را بیشتر کرد؟",
+        "selected": "Dodge Tool",
+        "correct": "Sharpen Tool"
+      },
+      {
+        "question": "پوسترهای مربوط به قوانین رانندگی جز کدام نوع پوسترهاست؟",
+        "selected": "پوستر فرهنگی",
+        "correct": "پوستر آموزشی"
+      },
+      {
+        "question": "در تنظیمات ماسک سریع، با انتخاب کدام گزینه رنگ ماسک سریع نشان‌دهنده‌ی بخش محافظت‌شده خواهد بود؟",
+        "selected": "Masked Areas",
+        "correct": "Masked Areas"
+      }
+    ],
+    "date": "2026-12-22T00:39:16.313Z"
+  }
+]
