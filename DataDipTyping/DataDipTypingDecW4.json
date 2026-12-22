@@ -247,5 +247,88 @@
       }
     ],
     "date": "2026-12-22T06:07:45.092Z"
+  },
+  {
+    "name": "مهدی خشکبارفروشها",
+    "nationalId": "4320794567",
+    "exam": "dip_typing",
+    "score": 12,
+    "total": 14,
+    "percent": 86,
+    "wrong": 2,
+    "unanswered": 0,
+    "answers": [
+      {
+        "question": "انتخاب کدام گزینه در منوی View سبب نمایش خطوط شبکه در صفحه می شود؟",
+        "selected": "Gridlines",
+        "correct": "Gridlines"
+      },
+      {
+        "question": "کدام گزینه جهت چرخش اشکال کاربرد دارد؟",
+        "selected": "Align",
+        "correct": "Rotate"
+      },
+      {
+        "question": "برای چاپ صفحات فرد از کدام گزینه در کادر Print استفاده میشود؟",
+        "selected": "Odd Page",
+        "correct": "Odd Page"
+      },
+      {
+        "question": "با کدام گزینه میتوان متن های روزنامه ای ایجاد کرد؟",
+        "selected": "Column",
+        "correct": "Column"
+      },
+      {
+        "question": "نوع چاپگر انتخابی در کدام گزینه از کادر Print دیده میشود؟",
+        "selected": "Pages",
+        "correct": "type"
+      },
+      {
+        "question": "کدام نوع تب TAB ، داده ها را از سمت راست تراز می کند؟",
+        "selected": "Right",
+        "correct": "Right"
+      },
+      {
+        "question": "کلید میان بر گزینه ی Spelling & Grammar کدام گزینه است؟",
+        "selected": "F7",
+        "correct": "F7"
+      },
+      {
+        "question": "انتخاب کدام گزینه سبب ادغام خانه های جدول میشود؟",
+        "selected": "Merge",
+        "correct": "Merge"
+      },
+      {
+        "question": "برای اصلاح گرامر و املاء از کدام گزینه استفاده میشود؟",
+        "selected": "Spelling & Grammar",
+        "correct": "Spelling & Grammar"
+      },
+      {
+        "question": "با انتخاب کدام گزینه تمام حروف لاتین به صورت کوچک نمایش داده میشود؟",
+        "selected": "Lowercase",
+        "correct": "Lowercase"
+      },
+      {
+        "question": "کدام دسته از Shape شامل اشکال شبیه به ابر یا اشکال راهنما است؟",
+        "selected": "Callouts",
+        "correct": "Callouts"
+      },
+      {
+        "question": "کدام گزینه در حاشیه قرار می گیرد؟",
+        "selected": "هر سه مورد (سرصفحه، پاصفحه، شماره صفحه)",
+        "correct": "هر سه مورد (سرصفحه، پاصفحه، شماره صفحه)"
+      },
+      {
+        "question": "کلید میانبر جهت اریب یا کج کردن متن کدام گزینه است؟",
+        "selected": "Ctrl + I",
+        "correct": "Ctrl + I"
+      },
+      {
+        "question": "برای توپر یا ضخیم کردن ،قلم کدام کلید میانبر مناسب است؟",
+        "selected": "Ctrl + B",
+        "correct": "Ctrl + B"
+      }
+    ],
+    "date": "2026-12-22T06:43:46.758Z"
   }
 ]
