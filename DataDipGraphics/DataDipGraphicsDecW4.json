@@ -662,5 +662,88 @@
       }
     ],
     "date": "2026-12-22T12:53:29.883Z"
+  },
+  {
+    "name": "سعیده قبادی",
+    "nationalId": "5800015872",
+    "exam": "dip_graphics",
+    "score": 5,
+    "total": 14,
+    "percent": 36,
+    "wrong": 9,
+    "unanswered": 0,
+    "answers": [
+      {
+        "question": "در تنظیمات ماسک سریع، با انتخاب کدام گزینه رنگ ماسک سریع نشان‌دهنده‌ی بخش محافظت‌شده خواهد بود؟",
+        "selected": "Quick Mask Options",
+        "correct": "Masked Areas"
+      },
+      {
+        "question": "برای تغییر نام آیکن از کدام کلید تابعی استفاده می‌شود؟",
+        "selected": "F5",
+        "correct": "F2"
+      },
+      {
+        "question": "با استفاده از کدام دستور می‌توان رنگ تصویر را به‌صورت خودکار تنظیم کرد؟",
+        "selected": "Auto Contrast",
+        "correct": "Auto Color"
+      },
+      {
+        "question": "به جلدهای کتابی که از انواع مقواهای نازک مانند گلاسه است چه می‌گویند؟",
+        "selected": "گالینگور",
+        "correct": "شومیز"
+      },
+      {
+        "question": "برای لک کردن تصویر یا کشیده کردن پیکسل‌های قسمتی از تصویر از کدام گزینه می‌توان استفاده کرد؟",
+        "selected": "Blur",
+        "correct": "Smudge"
+      },
+      {
+        "question": "با استفاده از کدام ابزار می‌توان ستونی به ارتفاع تصویر و پهنای یک پیکسل را انتخاب کرد؟",
+        "selected": "Single Column Marquee Tool",
+        "correct": "Single Column Marquee Tool"
+      },
+      {
+        "question": "در پنجره‌ی تصحیح لبه‌های تصویر، با تغییر کدام نوار لبه‌های قسمت انتخاب‌شده نرم‌تر می‌شود؟",
+        "selected": "Contrast",
+        "correct": "Smooth"
+      },
+      {
+        "question": "جهت نمایش تصویر با اندازه واقعی پیکسل‌ها کدام گزینه کاربرد دارد؟",
+        "selected": "Actual Pixel",
+        "correct": "Actual Pixel"
+      },
+      {
+        "question": "برای تعیین اندازه‌ی بین دو نقطه و نمایش آن روی صفحه در کورل از کدام گزینه استفاده می‌شود؟",
+        "selected": "Dimension Tool",
+        "correct": "Dimension Tool"
+      },
+      {
+        "question": "کلید میان‌بر Ctrl + V برای انجام چه عملی به کار می‌رود؟",
+        "selected": "Paste",
+        "correct": "Paste"
+      },
+      {
+        "question": "برای رسم منحنی در نرم‌افزار کورل از کدام ابزار می‌توان استفاده کرد؟",
+        "selected": "Line",
+        "correct": "Curve"
+      },
+      {
+        "question": "برای وارد کردن فایلی که در نرم‌افزار دیگری ایجاد شده و جز پسوندهای قابل پشتیبانی فتوشاپ نیست، از کدام روش استفاده می‌شود؟",
+        "selected": "Open As",
+        "correct": "Import"
+      },
+      {
+        "question": "با استفاده از کدام ابزار می‌توان الگوهای از پیش طراحی‌شده را روی یک تصویر مانند یک مُهر انداخت؟",
+        "selected": "Healing Brush",
+        "correct": "Pattern Stamp"
+      },
+      {
+        "question": "برای کپی کردن قسمت انتخاب‌شده در هنگام استفاده از ابزار Move کدام کلید را باید نگه داشت؟",
+        "selected": "Alt",
+        "correct": "Alt"
+      }
+    ],
+    "date": "2026-12-22T17:24:20.819Z"
   }
 ]
