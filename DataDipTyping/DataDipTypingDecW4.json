@@ -3152,5 +3152,88 @@
       }
     ],
     "date": "2026-12-23T15:32:24.231Z"
+  },
+  {
+    "name": "مهدی خشکبارفروشها",
+    "nationalId": "4320794567",
+    "exam": "dip_typing",
+    "score": 13,
+    "total": 14,
+    "percent": 93,
+    "wrong": 1,
+    "unanswered": 0,
+    "answers": [
+      {
+        "question": "منظور از خط راهنما چیست؟",
+        "selected": "Leader",
+        "correct": "Leader"
+      },
+      {
+        "question": "با انتخاب کدام گزینه از قسمت Section Breaks ، بخش جدید در صفحه های فرد تولید میشود؟",
+        "selected": "Odd Page",
+        "correct": "Odd Page"
+      },
+      {
+        "question": "کدام یک از گزینه های زیر برای پیدا کردن افراد تکراری در داخل لیست گیرندگان به کار میرود؟",
+        "selected": "Find Duplicate",
+        "correct": "Find Duplicate"
+      },
+      {
+        "question": "برای ایجاد شیرازه جهت سیمی یا صحافی کردن صفحات باید ......... را تنظیم کنیم",
+        "selected": "Gutter",
+        "correct": "Gutter"
+      },
+      {
+        "question": "آیکن در گوشه پایین جدول چه عملی انجام میدهد؟",
+        "selected": "گزینه ۱ و ۲",
+        "correct": "گزینه ۱ و ۲"
+      },
+      {
+        "question": "جهت ایجاد سند جدید در گزینه New کدام زیرگزینه را باید انتخاب کرد؟",
+        "selected": "Blank Document",
+        "correct": "Blank Document"
+      },
+      {
+        "question": "برای چاپ رکورد جاری در یک ترکیب پستی کدام گزینه انتخاب می شود؟",
+        "selected": "Current Record",
+        "correct": "Current Record"
+      },
+      {
+        "question": "کدام یک از روشهای زیر برای انتخاب کل جدول صحیح است؟",
+        "selected": "گزینه 2 و 3)",
+        "correct": "گزینه 2 و 3)"
+      },
+      {
+        "question": "نوع چاپگر انتخابی در کدام گزینه از کادر Print دیده میشود؟",
+        "selected": "Copies",
+        "correct": "type"
+      },
+      {
+        "question": "برای چاپ صفحات فرد از کدام گزینه در کادر Print استفاده میشود؟",
+        "selected": "Odd Page",
+        "correct": "Odd Page"
+      },
+      {
+        "question": "برای تراز کردن متن از دو طرف کدام گزینه کاربرد دارد؟",
+        "selected": "Justify",
+        "correct": "Justify"
+      },
+      {
+        "question": "اشکال مربوط به طراحی فلوچارت در کدام قسمت وجود دارد؟",
+        "selected": "Flowchart",
+        "correct": "Flowchart"
+      },
+      {
+        "question": "برای داشتن انتخاب ،آزاد کدام کلید را هنگام انتخاب باید پایین نگه داشت؟",
+        "selected": "Alt",
+        "correct": "Alt"
+      },
+      {
+        "question": "سبک پیش فرض word برای متن چیست؟",
+        "selected": "Normal",
+        "correct": "Normal"
+      }
+    ],
+    "date": "2026-12-23T15:38:55.961Z"
   }
 ]
