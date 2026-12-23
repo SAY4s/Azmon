@@ -2737,5 +2737,88 @@
       }
     ],
     "date": "2026-12-22T21:01:13.693Z"
+  },
+  {
+    "name": "علیرضا صمدی",
+    "nationalId": "5080042044",
+    "exam": "dip_typing",
+    "score": 14,
+    "total": 14,
+    "percent": 100,
+    "wrong": 0,
+    "unanswered": 0,
+    "answers": [
+      {
+        "question": "در پنجره ی Font با انتخاب کدام گزینه حروف انگلیسی بزرگ نمایش داده میشوند و حرف اول از لحاظ گرافیکی بزرگتر میشود؟",
+        "selected": "Small Caps",
+        "correct": "Small Caps"
+      },
+      {
+        "question": "کلید میان بر Hyperlink کدام گزینه است؟",
+        "selected": "Ctrl +K",
+        "correct": "Ctrl +K"
+      },
+      {
+        "question": "کدام گزینه برای ایجاد سبکهای عنوان استفاده می شود ؟",
+        "selected": "Title",
+        "correct": "Title"
+      },
+      {
+        "question": "جهت حذف Watermark کدام گزینه کاربرد دارد؟",
+        "selected": "Remove Watermark",
+        "correct": "Remove Watermark"
+      },
+      {
+        "question": "با انتخاب کدام گزینه تمام حروف لاتین به صورت کوچک نمایش داده میشود؟",
+        "selected": "Lowercase",
+        "correct": "Lowercase"
+      },
+      {
+        "question": "در کادر محاوره ای Border and Shading چه عملی را نمی توان انجام داد؟",
+        "selected": "تعیین رنگ متن داخل جدول",
+        "correct": "تعیین رنگ متن داخل جدول"
+      },
+      {
+        "question": "منظور از خط راهنما چیست؟",
+        "selected": "Leader",
+        "correct": "Leader"
+      },
+      {
+        "question": "برای حذف تمام Tabها از کدام دکمه استفاده می شود؟",
+        "selected": "Clear All",
+        "correct": "Clear All"
+      },
+      {
+        "question": "برای چپ چین کردن پاراگراف از کدام ابزار می توان استفاده کرد؟",
+        "selected": "Align Left",
+        "correct": "Align Left"
+      },
+      {
+        "question": "با استفاده از کدام گزینه میتوان اشکال را گروه بندی کرد؟",
+        "selected": "Group",
+        "correct": "Group"
+      },
+      {
+        "question": "کلید میانبر جهت وسط چین کردن پاراگراف کدام گزینه است؟",
+        "selected": "Ctrl + E",
+        "correct": "Ctrl + E"
+      },
+      {
+        "question": "با انتخاب کدام گزینه متن در وسط و چپ خانه جدول قرار می گیرد؟",
+        "selected": "Align Center Left",
+        "correct": "Align Center Left"
+      },
+      {
+        "question": "با استفاده از کدام ابزار می توان قالب بندی یک متن را روی متن دیگر کپی کرد؟",
+        "selected": "Format Painter",
+        "correct": "Format Painter"
+      },
+      {
+        "question": "از کدام گزینه برای تعیین نحوه ی نمایش و قالب بندی شماره ها استفاده میشود؟",
+        "selected": "Number Format",
+        "correct": "Number Format"
+      }
+    ],
+    "date": "2026-12-23T06:44:42.971Z"
   }
 ]
