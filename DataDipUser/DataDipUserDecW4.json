@@ -1990,5 +1990,88 @@
       }
     ],
     "date": "2026-12-23T07:53:00.248Z"
+  },
+  {
+    "name": "رضا عسگری",
+    "nationalId": "5909985647",
+    "exam": "dip_user",
+    "score": 9,
+    "total": 14,
+    "percent": 64,
+    "wrong": 5,
+    "unanswered": 0,
+    "answers": [
+      {
+        "question": "جهت پاکسازی دیسک و حذف فایل های اضافی و موقت از کدام گزینه استفاده می شود؟",
+        "selected": "Disk defragmenter",
+        "correct": "Disk cleanup"
+      },
+      {
+        "question": "زمان انتظار سیستم بر حسب دقیقه در کدام قسمت محافظ صفحه نمایش تنظیم می شود؟",
+        "selected": "On resume,display logon screen",
+        "correct": "Wait"
+      },
+      {
+        "question": "کدام گزینه پنجره ها را به صورت افقی یا کاشی افقی مرتب می کند؟",
+        "selected": "Show Windows Side by Side",
+        "correct": "Show Windows Stacked"
+      },
+      {
+        "question": "کدام دستگاه برای برقراری ارتباط بین دو کامپیوتر کاربرد دارد؟",
+        "selected": "گزینه 1 و 2",
+        "correct": "گزینه 1 و 2"
+      },
+      {
+        "question": "کدام گزینه تصویر را به اندازه ی صفحه نمایش نشان می دهد و نسبت ابعاد تصویر را حفظ می کند؟",
+        "selected": "Fill",
+        "correct": "Fill"
+      },
+      {
+        "question": "کدام دستور برای کپی فایل ها در Dos استفاده میشود؟",
+        "selected": "move",
+        "correct": "copy"
+      },
+      {
+        "question": "مهمترین و اصلی ترین آیکن ویندوز که برای نمایش و مدیریت همه فایلها، پوشه ها و... استفاده میشود، چیست؟",
+        "selected": "Computer",
+        "correct": "Computer"
+      },
+      {
+        "question": "کدام گزینه درباره Taskbar نادرست است؟",
+        "selected": "لیست برنامه های نصب شده روی ویندوز را نمایش میدهد",
+        "correct": "لیست برنامه های نصب شده روی ویندوز را نمایش میدهد"
+      },
+      {
+        "question": "کلید میان بر paste کدام گزینه می باشد؟",
+        "selected": "Ctrl+ X",
+        "correct": "Ctrl+ V"
+      },
+      {
+        "question": "کلید میان بر جهت تغییر نام آیکن ها کدام گزینه می باشد؟",
+        "selected": "F2",
+        "correct": "F2"
+      },
+      {
+        "question": "عمل کشیدن و رها کردن یک آیکن با ماوس چه نام دارد؟",
+        "selected": "Drag& Drop",
+        "correct": "Drag& Drop"
+      },
+      {
+        "question": "مسیر پیش فرض ذخیره سازی فایل ها در اکثر نرم افزارها کدام گزینه می باشد؟",
+        "selected": "Documents",
+        "correct": "Documents"
+      },
+      {
+        "question": "کلید میان بر گزینه Reply چیست؟",
+        "selected": "Ctrl+R",
+        "correct": "Ctrl+R"
+      },
+      {
+        "question": "کدام گزینه محلی برای نگهداری فایل های موسیقی می باشد؟",
+        "selected": "Music",
+        "correct": "Music"
+      }
+    ],
+    "date": "2026-12-23T15:34:37.959Z"
   }
 ]
