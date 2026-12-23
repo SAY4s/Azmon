@@ -2986,5 +2986,88 @@
       }
     ],
     "date": "2026-12-23T12:54:12.254Z"
+  },
+  {
+    "name": "سعیده قبادی",
+    "nationalId": "5800015872",
+    "exam": "dip_typing",
+    "score": 5,
+    "total": 14,
+    "percent": 36,
+    "wrong": 9,
+    "unanswered": 0,
+    "answers": [
+      {
+        "question": "برای چپ چین کردن پاراگراف از کدام ابزار می توان استفاده کرد؟",
+        "selected": "Align Left",
+        "correct": "Align Left"
+      },
+      {
+        "question": "برای تایپ سریع برآمدگیهای کوچک روی صفحه کلید بر روی کدام کلیدها قرار دارند؟",
+        "selected": "ت ، ب",
+        "correct": "ت ، ب"
+      },
+      {
+        "question": "پسوند فایلهای الگو در نرم افزار Word2019 چیست؟",
+        "selected": "Doc",
+        "correct": "Dotx"
+      },
+      {
+        "question": "برای نمایش اطلاعات سند به صورت پیش نویس از کدام گزینه استفاده میشود؟",
+        "selected": "Print Layout",
+        "correct": "Draft"
+      },
+      {
+        "question": "برای اعمال تورفتگی به سطرهای دوم به بعد یک پاراگراف کدام گزینه مناسب است؟",
+        "selected": "Hanging Indent",
+        "correct": "Hanging Indent"
+      },
+      {
+        "question": "با انتخاب کدام گزینه می توان برای صفحه ی اول سرصفحه یا پاصفحه متفاوت ایجاد کرد؟",
+        "selected": "Header from Top",
+        "correct": "Different First Page"
+      },
+      {
+        "question": "برای قرار دادن شماره صفحه در حاشیه های کاغذ یا اطراف آن کدام گزینه کاربرد دارد؟",
+        "selected": "Current Position",
+        "correct": "Page Margins"
+      },
+      {
+        "question": "برای تغییر رنگ و ضخامت خطوط اطراف شکل در منوی Format از کدام گزینه استفاده می شود؟",
+        "selected": "Shape Outline",
+        "correct": "Shape Outline"
+      },
+      {
+        "question": "از کدام دکمه جهت اعمال Tab استفاده میشود؟",
+        "selected": "Set",
+        "correct": "Set"
+      },
+      {
+        "question": "برای ایجاد پیوند بین فایلها و آدرسهای اینترنتی از کدام گزینه می توان استفاده نمود؟",
+        "selected": "Cross-reference",
+        "correct": "Hyperlink"
+      },
+      {
+        "question": "با استفاده از کدام کلید میتوان حروف بعد از مکان نما را حذف نمود؟",
+        "selected": "Insert",
+        "correct": "Delete"
+      },
+      {
+        "question": "با انتخاب کدام گزینه تمام حروف لاتین به صورت کوچک نمایش داده میشود؟",
+        "selected": "Title Case",
+        "correct": "Lowercase"
+      },
+      {
+        "question": "برای از بین بردن رنگ زمینه کدام گزینه مناسب است؟",
+        "selected": "Automatic",
+        "correct": "No Color"
+      },
+      {
+        "question": "برای شکستگی متن در اطراف یک تصویر از کدام گزینه استفاده می شود؟",
+        "selected": "Align",
+        "correct": "Wrap Text"
+      }
+    ],
+    "date": "2026-12-23T14:14:06.163Z"
   }
 ]
