@@ -3069,5 +3069,88 @@
       }
     ],
     "date": "2026-12-23T14:14:06.163Z"
+  },
+  {
+    "name": "فاطمه موسوی",
+    "nationalId": "2742668748",
+    "exam": "dip_typing",
+    "score": 13,
+    "total": 14,
+    "percent": 93,
+    "wrong": 1,
+    "unanswered": 0,
+    "answers": [
+      {
+        "question": "کلید میانبر پنجره ی Font جهت تنظیمات قالب بندی کدام گزینه است؟",
+        "selected": "Ctrl + D",
+        "correct": "Ctrl + D"
+      },
+      {
+        "question": "برای فقط خواندنی کردن یک فایل کدام گزینه کاربرد دارد؟",
+        "selected": "Read only",
+        "correct": "Read only"
+      },
+      {
+        "question": "با استفاده از کدام کلید میتوان حروف بعد از مکان نما را حذف نمود؟",
+        "selected": "Delete",
+        "correct": "Delete"
+      },
+      {
+        "question": "کلید میانبر عمل Paste کدام است؟",
+        "selected": "Ctrl + V",
+        "correct": "Ctrl + V"
+      },
+      {
+        "question": "کدام گزینه برای تعیین و تغییر رنگ خطوط جدول مناسب است؟",
+        "selected": "Pen Color",
+        "correct": "Pen Color"
+      },
+      {
+        "question": "کدام روش برای غیر فعال کردن سر صفحه مناسب میباشد؟",
+        "selected": "همه موارد",
+        "correct": "همه موارد"
+      },
+      {
+        "question": "کدام کلید مکان نما را به صفحه قبل یا صفحات بالایی منتقل میکند؟",
+        "selected": "Page Up",
+        "correct": "Page Up"
+      },
+      {
+        "question": "انتخاب کدام گزینه سبب ادغام خانه های جدول میشود؟",
+        "selected": "Merge",
+        "correct": "Merge"
+      },
+      {
+        "question": "از کدام گزینه برای تعیین نحوه ی نمایش و قالب بندی شماره ها استفاده میشود؟",
+        "selected": "Page Number",
+        "correct": "Number Format"
+      },
+      {
+        "question": "برای توپر یا ضخیم کردن ،قلم کدام کلید میانبر مناسب است؟",
+        "selected": "Ctrl + B",
+        "correct": "Ctrl + B"
+      },
+      {
+        "question": "کدام گزینه از کاربردهای Tab نمیباشد؟",
+        "selected": "شماره بندی",
+        "correct": "شماره بندی"
+      },
+      {
+        "question": "آیکن در گوشه پایین جدول چه عملی انجام میدهد؟",
+        "selected": "گزینه ۱ و ۲",
+        "correct": "گزینه ۱ و ۲"
+      },
+      {
+        "question": "از کدام گزینه برای باز کردن یک فایل از قبل ذخیره شده استفاده میشود؟",
+        "selected": "Open",
+        "correct": "Open"
+      },
+      {
+        "question": "برای لغو آخرین عمل از کدام فرمان استفاده میکنیم؟",
+        "selected": "Undo",
+        "correct": "Undo"
+      }
+    ],
+    "date": "2026-12-23T15:32:24.231Z"
   }
 ]
