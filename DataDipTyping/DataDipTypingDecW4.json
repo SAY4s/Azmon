@@ -3318,5 +3318,88 @@
       }
     ],
     "date": "2026-12-23T15:44:35.761Z"
+  },
+  {
+    "name": "مهدی خشکبارفروشها",
+    "nationalId": "4320794567",
+    "exam": "dip_typing",
+    "score": 14,
+    "total": 14,
+    "percent": 100,
+    "wrong": 0,
+    "unanswered": 0,
+    "answers": [
+      {
+        "question": "انتخاب کدام گزینه سبب ضخیم شدن متن میشود؟",
+        "selected": "Bold",
+        "correct": "Bold"
+      },
+      {
+        "question": "با کلیک بر روی کدام گزینه متن در بالا و سمت راست خانه در جدول قرار میگیرد؟",
+        "selected": "Align Top Right",
+        "correct": "Align Top Right"
+      },
+      {
+        "question": "نام فایل جاری در کدام بخش از پنجره ی Word دیده میشود؟",
+        "selected": "نوار عنوان",
+        "correct": "نوار عنوان"
+      },
+      {
+        "question": "برای هم ارتفاع کردن ستونهای انتخاب شده جدول از کدام گزینه استفاده میشود؟",
+        "selected": "Distribute Columns",
+        "correct": "Distribute Columns"
+      },
+      {
+        "question": "با استفاده از کدام گزینه میتوان عمل جایگزینی را به صورت یکجا بر روی کلیه ی كلمات متن انجام داد؟",
+        "selected": "Replace All",
+        "correct": "Replace All"
+      },
+      {
+        "question": "از کدام دکمه جهت اعمال Tab استفاده میشود؟",
+        "selected": "Set",
+        "correct": "Set"
+      },
+      {
+        "question": "کلید میان بر مخفی کردن نوار ریبون Ribbon کدام گزینه است؟",
+        "selected": "CTRL+F1",
+        "correct": "CTRL+F1"
+      },
+      {
+        "question": "برای چاپ صفحات زوج از کدام گزینه در کادر Print استفاده میشود؟",
+        "selected": "Even Page",
+        "correct": "Even Page"
+      },
+      {
+        "question": "برای درج ستون یا ستونها در سمت چپ ستون جاری در یک جدول از کدام گزینه استفاده میشود؟",
+        "selected": "Insert Left",
+        "correct": "Insert Left"
+      },
+      {
+        "question": "کاربرد گزینه ی Check Grammar در پنجره ی Spelling & Grammar چیست؟",
+        "selected": "چک کردن لغتها از نظر غلط دستوری",
+        "correct": "چک کردن لغتها از نظر غلط دستوری"
+      },
+      {
+        "question": "جهت اضافه کردن یک سلول و انتقال سلولهای دیگر به سمت چپ کدام گزینه کاربرد دارد؟",
+        "selected": "Shift Cells Left",
+        "correct": "Shift Cells Left"
+      },
+      {
+        "question": "با استفاده از کدام گزینه می توان یک صفحه ی جدید با طرح خاص ایجاد کرد ؟",
+        "selected": "Cover Page",
+        "correct": "Cover Page"
+      },
+      {
+        "question": "کدام دستور در Run برای اجرای برنامه ی ماشین حساب استفاده میشود؟",
+        "selected": "Calc",
+        "correct": "Calc"
+      },
+      {
+        "question": "با نگه داشتن کدام کلید و دابل کلیک کردن در خانه خالی کل جدول انتخاب می شود؟",
+        "selected": "Alt",
+        "correct": "Alt"
+      }
+    ],
+    "date": "2026-12-23T15:48:41.994Z"
   }
 ]
