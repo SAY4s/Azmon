@@ -3899,5 +3899,88 @@
       }
     ],
     "date": "2026-12-23T20:50:31.748Z"
+  },
+  {
+    "name": "سعیده قبادی",
+    "nationalId": "5800015872",
+    "exam": "dip_typing",
+    "score": 7,
+    "total": 14,
+    "percent": 50,
+    "wrong": 7,
+    "unanswered": 0,
+    "answers": [
+      {
+        "question": "برای چاپ رکورد جاری در یک ترکیب پستی کدام گزینه انتخاب می شود؟",
+        "selected": "Current Record",
+        "correct": "Current Record"
+      },
+      {
+        "question": "کدام گزینه برای ایجاد سبکهای عنوان استفاده می شود ؟",
+        "selected": "Strong",
+        "correct": "Title"
+      },
+      {
+        "question": "برای ایجاد شماره صفحه در محل مکان نما ، از کدام گزینه استفاده می شود؟",
+        "selected": "Bottom of Page",
+        "correct": "Current Position"
+      },
+      {
+        "question": "کلید میانبر جهت وسط چین کردن پاراگراف کدام گزینه است؟",
+        "selected": "Ctrl + E",
+        "correct": "Ctrl + E"
+      },
+      {
+        "question": "در کدام زبانه گزینه های مربوط به درج منابع و فهرست قرار دارد؟",
+        "selected": "References",
+        "correct": "References"
+      },
+      {
+        "question": "اندازه ی پیش فرض Tab چند سانتی متر میباشد؟",
+        "selected": "1.27",
+        "correct": "1.27"
+      },
+      {
+        "question": "با فشردن کدام دکمه مکان نما به انتهای سطر منتقل میشود؟",
+        "selected": "End",
+        "correct": "End"
+      },
+      {
+        "question": "کدام ابزار سبب پاک شدن فرمت انتخاب شده برای متن میشود؟",
+        "selected": "Normal Style",
+        "correct": "Clear Formating"
+      },
+      {
+        "question": "کدام گزینه جهت چرخش اشکال کاربرد دارد؟",
+        "selected": "Group",
+        "correct": "Rotate"
+      },
+      {
+        "question": "اگر بخواهیم صفحات ۲ و ۳ و ۴ از یک سند چاپ ،شوند از کدام عملگر استفاده میکنیم؟",
+        "selected": ",",
+        "correct": ","
+      },
+      {
+        "question": "جهت حذف Watermark کدام گزینه کاربرد دارد؟",
+        "selected": "No Watermark",
+        "correct": "Remove Watermark"
+      },
+      {
+        "question": "کدام گزینه جهت درج پاصفحه میباشد؟",
+        "selected": "Footnote",
+        "correct": "Footer"
+      },
+      {
+        "question": "کدام گزینه سبب قرینه عمودی شکل می شود؟",
+        "selected": "Flip Vertical",
+        "correct": "Flip Vertical"
+      },
+      {
+        "question": "برای قرار دادن شماره صفحه در حاشیه های کاغذ یا اطراف آن کدام گزینه کاربرد دارد؟",
+        "selected": "Bottom of Page",
+        "correct": "Page Margins"
+      }
+    ],
+    "date": "2026-12-23T21:02:11.266Z"
   }
 ]
