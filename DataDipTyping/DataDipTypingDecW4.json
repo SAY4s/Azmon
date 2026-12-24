@@ -4231,5 +4231,88 @@
       }
     ],
     "date": "2026-12-24T05:36:02.895Z"
+  },
+  {
+    "name": "مهدی خشکبارفروشها",
+    "nationalId": "4320794567",
+    "exam": "dip_typing",
+    "score": 9,
+    "total": 14,
+    "percent": 64,
+    "wrong": 5,
+    "unanswered": 0,
+    "answers": [
+      {
+        "question": "برای رمزگذاری فایل در هنگام ذخیره سازی کدام گزینه باید انتخاب شود؟",
+        "selected": "Security Options",
+        "correct": "General Option"
+      },
+      {
+        "question": "جهت حذف Watermark کدام گزینه کاربرد دارد؟",
+        "selected": "No Watermark",
+        "correct": "Remove Watermark"
+      },
+      {
+        "question": "دستورات کاربردی و مهم Word در کدام منو قرار دارد؟",
+        "selected": "Insert",
+        "correct": "File"
+      },
+      {
+        "question": "کدام سبک زیر جز تقسیم بندی Style در Word به حساب می آید؟",
+        "selected": "گزینه 1 و 2 (Heading و Title)",
+        "correct": "گزینه 1 و 2 (Heading و Title)"
+      },
+      {
+        "question": "انتخاب کدام گزینه در منوی View سبب نمایش خطوط شبکه در صفحه می شود؟",
+        "selected": "Gridlines",
+        "correct": "Gridlines"
+      },
+      {
+        "question": "در پنجره ی Font با انتخاب کدام گزینه حروف انگلیسی بزرگ نمایش داده میشوند و حرف اول از لحاظ گرافیکی بزرگتر میشود؟",
+        "selected": "Small Caps",
+        "correct": "Small Caps"
+      },
+      {
+        "question": "برای تراز کردن متن از دو طرف کدام گزینه کاربرد دارد؟",
+        "selected": "Justify",
+        "correct": "Justify"
+      },
+      {
+        "question": "برای رنگ کردن داخل یک شکل از کدام گزینه ی زبانه Drawing Tools استفاده میشود؟",
+        "selected": "Shape Fill",
+        "correct": "Shape Fill"
+      },
+      {
+        "question": "برای ایجاد فاصله خالی به اندازه یک کاراکتر در ،متن کدام کلید مناسب است؟",
+        "selected": "Tab",
+        "correct": "Space"
+      },
+      {
+        "question": "کلید میان بر جهت وسط چین کردن پاراگراف کدام گزینه است؟",
+        "selected": "Ctrl+E",
+        "correct": "Ctrl+E"
+      },
+      {
+        "question": "کدام کلید برای درج یک سطر جدید در انتهای جدول مناسب است؟",
+        "selected": "Enter",
+        "correct": "Tab"
+      },
+      {
+        "question": "تب TAB مربوط به اعداد کدام گزینه است؟",
+        "selected": "Decimal",
+        "correct": "Decimal"
+      },
+      {
+        "question": "اشکال مربوط به طراحی فلوچارت در کدام قسمت وجود دارد؟",
+        "selected": "Flowchart",
+        "correct": "Flowchart"
+      },
+      {
+        "question": "برای چاپ رکورد جاری در یک ترکیب پستی کدام گزینه انتخاب می شود؟",
+        "selected": "Current Record",
+        "correct": "Current Record"
+      }
+    ],
+    "date": "2026-12-24T05:40:39.655Z"
   }
 ]
