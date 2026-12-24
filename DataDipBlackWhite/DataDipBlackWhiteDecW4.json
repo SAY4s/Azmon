@@ -6970,5 +6970,88 @@
       }
     ],
     "date": "2026-12-24T12:11:23.103Z"
+  },
+  {
+    "name": "سعیده قبادی",
+    "nationalId": "5800015872",
+    "exam": "dip_graphics",
+    "score": 1,
+    "total": 14,
+    "percent": 7,
+    "wrong": 0,
+    "unanswered": 13,
+    "answers": [
+      {
+        "question": "پسوند فایل‌های کورل چه می‌باشد؟",
+        "selected": "CDR",
+        "correct": "CDR"
+      },
+      {
+        "question": "با فعال بودن کدام گزینه، انتخاب جدید به انتخاب قبلی می‌چسبد (اضافه می‌شود)؟",
+        "selected": null,
+        "correct": "Add To Selection"
+      },
+      {
+        "question": "با استفاده از کدام ابزار می‌توان تصویر را روشن‌تر کرد؟",
+        "selected": null,
+        "correct": "Dodge Tool"
+      },
+      {
+        "question": "کدام ابزار به ابزار چشم قرمز معروف است؟",
+        "selected": null,
+        "correct": "Red Eye Tool"
+      },
+      {
+        "question": "با استفاده از کدام گزینه می‌توان تصویر را بزرگ‌تر کرد؟",
+        "selected": null,
+        "correct": "Zoom In"
+      },
+      {
+        "question": "اگر بخواهید فقط شی لایه یا محتویات لایه شفاف شوند و جلوه‌های ویژه اعمال‌شده روی آن تغییری نکنند، کدام زبانه در پالت لایه‌ها کاربرد دارد؟",
+        "selected": null,
+        "correct": "Fill"
+      },
+      {
+        "question": "برای درج صفحه بعد از صفحه‌ی جاری در نرم‌افزار کورل کدام گزینه کاربرد دارد؟",
+        "selected": null,
+        "correct": "Insert Page After"
+      },
+      {
+        "question": "برای پاک کردن قسمت دلخواه از کدام ابزار می‌توان استفاده کرد؟",
+        "selected": null,
+        "correct": "Eraser Tool"
+      },
+      {
+        "question": "با فشردن کدام کلید نوار منو در یک پنجره نمایش داده می‌شود؟",
+        "selected": null,
+        "correct": "Alt"
+      },
+      {
+        "question": "با استفاده از کدام ابزار می‌توان الگوهای از پیش طراحی‌شده را روی یک تصویر مانند یک مُهر انداخت؟",
+        "selected": null,
+        "correct": "Pattern Stamp"
+      },
+      {
+        "question": "برای ترسیم بیضی از کدام ابزار می‌توان استفاده کرد؟",
+        "selected": null,
+        "correct": "Ellipse"
+      },
+      {
+        "question": "کلید میان‌بر Ctrl + V برای انجام چه عملی به کار می‌رود؟",
+        "selected": null,
+        "correct": "Paste"
+      },
+      {
+        "question": "برای تعیین رنگ خطوط اطراف شکل از کدام گزینه می‌توان استفاده کرد؟",
+        "selected": null,
+        "correct": "Stroke"
+      },
+      {
+        "question": "برای تصحیح لبه‌های انتخاب‌شده کدام گزینه کاربرد دارد؟",
+        "selected": null,
+        "correct": "Refine Edge"
+      }
+    ],
+    "date": "2026-12-24T13:23:58.203Z"
   }
 ]
