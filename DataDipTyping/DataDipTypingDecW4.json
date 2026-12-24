@@ -5061,5 +5061,88 @@
       }
     ],
     "date": "2026-12-24T18:30:54.770Z"
+  },
+  {
+    "name": "رویا کشاورز",
+    "nationalId": "4310013317",
+    "exam": "dip_typing",
+    "score": 14,
+    "total": 14,
+    "percent": 100,
+    "wrong": 0,
+    "unanswered": 0,
+    "answers": [
+      {
+        "question": "کدام کادر محل قرار گرفتن آدرس گیرنده اصلي است؟",
+        "selected": "To",
+        "correct": "To"
+      },
+      {
+        "question": "کلید میان بر Hyperlink کدام گزینه است؟",
+        "selected": "Ctrl +K",
+        "correct": "Ctrl +K"
+      },
+      {
+        "question": "برای ذخیره یک فایل با نام دیگر و یا در مسیر دیگر کدام گزینه مناسب است؟",
+        "selected": "Save As",
+        "correct": "Save As"
+      },
+      {
+        "question": "برای چاپ رکورد جاری در یک ترکیب پستی کدام گزینه انتخاب می شود؟",
+        "selected": "Current Record",
+        "correct": "Current Record"
+      },
+      {
+        "question": "کلید میان بر گزینه ی Select All برای انتخاب، کدام گزینه است؟",
+        "selected": "Ctrl + A",
+        "correct": "Ctrl + A"
+      },
+      {
+        "question": "برای تراز کردن متن از دو طرف کدام گزینه کاربرد دارد؟",
+        "selected": "Justify",
+        "correct": "Justify"
+      },
+      {
+        "question": "برای تغییر رنگ و ضخامت خطوط اطراف شکل در منوی Format از کدام گزینه استفاده می شود؟",
+        "selected": "Shape Outline",
+        "correct": "Shape Outline"
+      },
+      {
+        "question": "برای چاپ صفحات فرد از کدام گزینه در کادر Print استفاده میشود؟",
+        "selected": "Odd Page",
+        "correct": "Odd Page"
+      },
+      {
+        "question": "با استفاده از کدام گزینه میتوان عمل جایگزینی را به صورت یکجا بر روی کلیه ی كلمات متن انجام داد؟",
+        "selected": "Replace All",
+        "correct": "Replace All"
+      },
+      {
+        "question": "برای شمارش ،حروف ،کلمات خطوط و..... از کدام دستور استفاده میشود؟",
+        "selected": "Word count",
+        "correct": "Word count"
+      },
+      {
+        "question": "پسوند فایلهای الگو در نرم افزار Word2019 چیست؟",
+        "selected": "Dotx",
+        "correct": "Dotx"
+      },
+      {
+        "question": "برای شماره گذاری صفحه ها در زبانه Insert از کدام ابزار استفاده می شود؟",
+        "selected": "Page Number",
+        "correct": "Page Number"
+      },
+      {
+        "question": "برای تقسیم یک جدول به دو جدول از کدام گزینه استفاده میشود؟",
+        "selected": "Split Table",
+        "correct": "Split Table"
+      },
+      {
+        "question": "کلید میانبر جهت وسط چین کردن پاراگراف کدام گزینه است؟",
+        "selected": "Ctrl + E",
+        "correct": "Ctrl + E"
+      }
+    ],
+    "date": "2026-12-24T18:33:01.056Z"
   }
 ]
