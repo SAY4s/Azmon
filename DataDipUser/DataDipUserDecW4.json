@@ -3152,5 +3152,88 @@
       }
     ],
     "date": "2026-12-24T09:22:03.865Z"
+  },
+  {
+    "name": "فاطمه موسوی",
+    "nationalId": "2742668748",
+    "exam": "dip_user",
+    "score": 0,
+    "total": 14,
+    "percent": 0,
+    "wrong": 0,
+    "unanswered": 14,
+    "answers": [
+      {
+        "question": "مهمترین و اصلی ترین آیکن ویندوز که برای نمایش و مدیریت همه فایلها، پوشه ها و ... استفاده میشود، چیست؟",
+        "selected": null,
+        "correct": "Computer"
+      },
+      {
+        "question": "کدام گزینه یکی از راههای مقابله با برنامه های مخرب می باشد؟",
+        "selected": null,
+        "correct": "همه موارد"
+      },
+      {
+        "question": "در منوی سیستم یک پنجره، کدام گزینه پنجره را جا به جا میکند؟",
+        "selected": null,
+        "correct": "Move"
+      },
+      {
+        "question": "کدام دستور در Run برای اجرای ماشین حساب استفاده می شود؟",
+        "selected": null,
+        "correct": "Calc"
+      },
+      {
+        "question": "شرکتی که وظیفه ی ارائه ی خدمات اینترنتی به کاربران را بر عهده دارد چه نامیده میشود؟",
+        "selected": null,
+        "correct": "ISP"
+      },
+      {
+        "question": "کدام گزینه از وظایف سیستم عامل نمیباشد؟",
+        "selected": null,
+        "correct": "ویروس یابی سیستم"
+      },
+      {
+        "question": "کدام دستور در Run برای اجرای برنامه ی Paint استفاده می شود؟",
+        "selected": null,
+        "correct": "Mspaint"
+      },
+      {
+        "question": "کدام ابزار در برنامه نقاشی برای بزرگ نمایی تصویر استفاده می شود؟",
+        "selected": null,
+        "correct": "Magnifier"
+      },
+      {
+        "question": "دستور Ali Rd چه عملی را در پنجره CMD انجام می دهد؟",
+        "selected": null,
+        "correct": "پوشه خالی Ali را حذف می کند"
+      },
+      {
+        "question": "به مجموعه دستورالعمل ها و عملیاتی که برروی داده صورت می گیرد تا نتیجه مورد نظرکاربر حاصل شود؟",
+        "selected": null,
+        "correct": "Process"
+      },
+      {
+        "question": "پسوند فایل های Word pad کدام گزینه می باشد؟",
+        "selected": null,
+        "correct": ".rtf"
+      },
+      {
+        "question": "به دوبار سریع و پشت سرهم کلیک با دکمه سمت چپ ماوس، ........ میگویند",
+        "selected": null,
+        "correct": "Double Click"
+      },
+      {
+        "question": "جهت حذف آیکن ها بصورتی که به صندوق بازیافت منتقل نشود کدام کلید در هنگام حذف باید نگه داشته شود؟",
+        "selected": null,
+        "correct": "Shift"
+      },
+      {
+        "question": "جهت سنجاق کردن آیکن یک برنامه به نوار وظیفه با کلیک راست بر روی آن از کدام گزینه میتوان استفاده کرد؟",
+        "selected": null,
+        "correct": "Pin to Taskbar"
+      }
+    ],
+    "date": "2026-12-24T09:24:00.389Z"
   }
 ]
