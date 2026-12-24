@@ -911,5 +911,88 @@
       }
     ],
     "date": "2026-12-24T13:24:03.635Z"
+  },
+  {
+    "name": "سعیده قبادی",
+    "nationalId": "5800015872",
+    "exam": "dip_graphics",
+    "score": 0,
+    "total": 14,
+    "percent": 0,
+    "wrong": 0,
+    "unanswered": 14,
+    "answers": [
+      {
+        "question": "برای برش قسمتی از شئ و حذف کردن بقیه‌ی قسمت‌ها از کدام ابزار در کورل استفاده می‌شود؟",
+        "selected": null,
+        "correct": "Crop Tool"
+      },
+      {
+        "question": "با استفاده از کدام ابزار می‌توان یک سطر از پیکسل‌ها را انتخاب کرد؟",
+        "selected": null,
+        "correct": "Single Row Marquee Tool"
+      },
+      {
+        "question": "تصاویر سیاه و سفید به‌طور خودکار در نرم‌افزار فتوشاپ با کدام مد رنگ تعریف می‌شوند؟",
+        "selected": null,
+        "correct": "Grayscale"
+      },
+      {
+        "question": "جهت انتخاب یک محدوده به‌صورت بیضی از کدام ابزار می‌توان استفاده کرد؟",
+        "selected": null,
+        "correct": "Elliptical Marquee Tool"
+      },
+      {
+        "question": "با استفاده از کدام گزینه می‌توان تصویر را بزرگ‌تر کرد؟",
+        "selected": null,
+        "correct": "Zoom In"
+      },
+      {
+        "question": "برای نمایش تمام صفحه بدون منو نرم‌افزار فتوشاپ از کدام گزینه استفاده می‌شود؟",
+        "selected": null,
+        "correct": "Full Screen Mode"
+      },
+      {
+        "question": "با استفاده از کدام گزینه شکل‌های ترسیم‌شده با یکدیگر ترکیب می‌شوند؟",
+        "selected": null,
+        "correct": "Combine Shape"
+      },
+      {
+        "question": "جهت ادغام لایه‌های انتخاب‌شده کدام گزینه کاربرد دارد؟",
+        "selected": null,
+        "correct": "Merge Layers"
+      },
+      {
+        "question": "انتخاب کدام گزینه باعث می‌شود محتویات لایه قفل شده و نتوان لایه را جابه‌جا کرد؟",
+        "selected": null,
+        "correct": "Lock Position"
+      },
+      {
+        "question": "برای برقراری اتصال بین لایه‌ها از کدام گزینه استفاده می‌شود؟",
+        "selected": null,
+        "correct": "Link Layers"
+      },
+      {
+        "question": "در جلوه‌ی ویژه‌ی Bevel And Emboss با انتخاب کدام حالت، برجستگی‌ها پرداخت سخت و خشن پیدا خواهند کرد؟",
+        "selected": null,
+        "correct": "Chisel Hard"
+      },
+      {
+        "question": "برای رسم منحنی در نرم‌افزار کورل از کدام ابزار می‌توان استفاده کرد؟",
+        "selected": null,
+        "correct": "Curve"
+      },
+      {
+        "question": "به مجموعه اطلاعات یا جمع‌بندی از یک سری کارهای کلی درباره‌ی یک شرکت چه می‌گویند؟",
+        "selected": null,
+        "correct": "بروشور"
+      },
+      {
+        "question": "در ابزار تایپ متن، کدام گزینه برای تعیین مقیاس بزرگ و کوچک شدن عمودی متن کاربرد دارد؟",
+        "selected": null,
+        "correct": "Vertically Scale"
+      }
+    ],
+    "date": "2026-12-24T18:33:22.383Z"
   }
 ]
