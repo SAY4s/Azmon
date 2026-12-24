@@ -3401,5 +3401,88 @@
       }
     ],
     "date": "2026-12-24T11:55:41.842Z"
+  },
+  {
+    "name": "علیرضا صمدی",
+    "nationalId": "5080042044",
+    "exam": "dip_user",
+    "score": 0,
+    "total": 14,
+    "percent": 0,
+    "wrong": 0,
+    "unanswered": 14,
+    "answers": [
+      {
+        "question": "به ناحیه بالا و سمت چپ منوی Start که امکان دسترسی سریع به برنامه ها، پوشه ها و فایلها را ایجاد میکند ........... گفته میشود؟",
+        "selected": null,
+        "correct": "لیست برنامه های اخیر"
+      },
+      {
+        "question": "کاربر مدیر یا اصلی برنامه چه نام دارد؟",
+        "selected": null,
+        "correct": "Administrator"
+      },
+      {
+        "question": "جهت حذف کاراکترهای قبل از مکان نما از کدام کلید استفاده میشود؟",
+        "selected": null,
+        "correct": "Backspace"
+      },
+      {
+        "question": "کار کلید Enter چیست؟",
+        "selected": null,
+        "correct": "اجرای فرمان ها و ورود اطلاعات"
+      },
+      {
+        "question": "در ارسال یک نامه اینترنتی،کدام ستون دربرگیرنده موضوع نامه است؟",
+        "selected": null,
+        "correct": "Subject"
+      },
+      {
+        "question": "محل نگهداری نامه های ارسال نشده یا نیمه کاره کدام گزینه است؟",
+        "selected": null,
+        "correct": "Drafts"
+      },
+      {
+        "question": "کدام گزینه جز دستگاه های قابل حمل محسوب نمیشود؟",
+        "selected": null,
+        "correct": "دیسک منطقی"
+      },
+      {
+        "question": "جهت پاکسازی دیسک و حذف فایل های اضافی و موقت از کدام گزینه استفاده می شود؟",
+        "selected": null,
+        "correct": "Disk cleanup"
+      },
+      {
+        "question": "کدام سوئیچ در فرمان Dir ،باعث نمایش اطلاعات به صورت صفحه به صفحه میشود؟",
+        "selected": null,
+        "correct": "/p"
+      },
+      {
+        "question": "کدام ابزار در برنامه نقاشی برای رنگ آمیزی ناحیه های بسته شکل استفاده می شود؟",
+        "selected": null,
+        "correct": "Fill with color"
+      },
+      {
+        "question": "کدام گزینه در خصوصیات درایو، فضای استفاده شده ی درایو را نمایش می دهد؟",
+        "selected": null,
+        "correct": "Used Space"
+      },
+      {
+        "question": "کدام گزینه برای جابه جایی سریع بین حسابهای کاربری استفاده میشود؟",
+        "selected": null,
+        "correct": "Switch User"
+      },
+      {
+        "question": "کدام دستور زیر برای تنظیم زمان سیستم کاربرد دارد؟",
+        "selected": null,
+        "correct": "Time"
+      },
+      {
+        "question": "به دریافت فایل از اینترنت چه می گویند؟",
+        "selected": null,
+        "correct": "Download"
+      }
+    ],
+    "date": "2026-12-24T12:24:33.644Z"
   }
 ]
