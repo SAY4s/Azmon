@@ -6721,5 +6721,88 @@
       }
     ],
     "date": "2026-12-25T15:38:50.382Z"
+  },
+  {
+    "name": "فاطمه اسدی",
+    "nationalId": "4310409814",
+    "exam": "dip_typing",
+    "score": 10,
+    "total": 14,
+    "percent": 71,
+    "wrong": 4,
+    "unanswered": 0,
+    "answers": [
+      {
+        "question": "در نمای Print Layout. ........سند به همان صورتی که چاپ می شود به نمایش در می آید.",
+        "selected": "صحیح",
+        "correct": "صحیح"
+      },
+      {
+        "question": "برای ایجاد فاصله خالی به اندازه یک کاراکتر در ،متن کدام کلید مناسب است؟",
+        "selected": "Space",
+        "correct": "Space"
+      },
+      {
+        "question": "برای شکستگی متن در اطراف یک تصویر از کدام گزینه استفاده می شود؟",
+        "selected": "Wrap Text",
+        "correct": "Wrap Text"
+      },
+      {
+        "question": "در کدام زبانه گزینه های مربوط به درج منابع و فهرست قرار دارد؟",
+        "selected": "Insert",
+        "correct": "References"
+      },
+      {
+        "question": "کدام گزینه جهت درج متن های هنری کاربرد دارد؟",
+        "selected": "Text Effects",
+        "correct": "Word Art"
+      },
+      {
+        "question": "برای تعیین فاصله ی معمولی بین خطوط از کدام گزینه استفاده میشود؟",
+        "selected": "Single",
+        "correct": "Single"
+      },
+      {
+        "question": "برای حذف حروف قبل مکان نما از کدام گزینه استفاده میشود؟",
+        "selected": "Backspace",
+        "correct": "Backspace"
+      },
+      {
+        "question": "فرمان CutPaste برای ............کاربرد دارد.",
+        "selected": "انتقال فایل",
+        "correct": "انتقال فایل"
+      },
+      {
+        "question": "جهت تعیین فاصله ی بین خطوط به صورت دقیق با یک عدد از کدام گزینه استفاده می شود؟",
+        "selected": "Single",
+        "correct": "Exactly"
+      },
+      {
+        "question": "تب TAB مربوط به اعداد کدام گزینه است؟",
+        "selected": "Decimal",
+        "correct": "Decimal"
+      },
+      {
+        "question": "برای درج شماره صفحه از کدام گزینه می توان استفاده کرد؟",
+        "selected": "Page Number",
+        "correct": "Page Number"
+      },
+      {
+        "question": "برای تغییر جهت نمایش متن در خانه های جدول کدام گزینه کاربرد دارد؟",
+        "selected": "Text Direction",
+        "correct": "Text Direction"
+      },
+      {
+        "question": "برای تغییر رنگ و ضخامت خطوط اطراف شکل در منوی Format از کدام گزینه استفاده می شود؟",
+        "selected": "Line Style",
+        "correct": "Shape Outline"
+      },
+      {
+        "question": "بهترین تعریف برای ادغام پستی چیست؟",
+        "selected": "ادغام کردن دو سند و تبدیل به یک سند",
+        "correct": "ادغام کردن دو سند و تبدیل به یک سند"
+      }
+    ],
+    "date": "2026-12-25T15:43:56.553Z"
   }
 ]
