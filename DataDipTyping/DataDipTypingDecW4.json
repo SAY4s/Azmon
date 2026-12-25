@@ -6555,5 +6555,88 @@
       }
     ],
     "date": "2026-12-25T15:25:47.833Z"
+  },
+  {
+    "name": "فاطمه اسدی",
+    "nationalId": "4310409814",
+    "exam": "dip_typing",
+    "score": 7,
+    "total": 14,
+    "percent": 50,
+    "wrong": 7,
+    "unanswered": 0,
+    "answers": [
+      {
+        "question": "برای تقسیم یک جدول به دو جدول از کدام گزینه استفاده میشود؟",
+        "selected": "Merge Cells",
+        "correct": "Split Table"
+      },
+      {
+        "question": "در پنجره ی Font با انتخاب کدام گزینه حروف انگلیسی بزرگ نمایش داده میشوند و حرف اول از لحاظ گرافیکی بزرگتر میشود؟",
+        "selected": "Title Case",
+        "correct": "Small Caps"
+      },
+      {
+        "question": "در صورتی که بخواهیم فاصله بین سطرهای یک پاراگراف را سه برابر کنیم،کدام گزینه را از Line Spacing انتخاب میکنیم؟",
+        "selected": "Multiple",
+        "correct": "Multiple"
+      },
+      {
+        "question": "کدام یک از روشهای زیر برای انتخاب کل جدول صحیح است؟",
+        "selected": "گزینه 2 و 3)",
+        "correct": "گزینه 2 و 3)"
+      },
+      {
+        "question": "برای رنگ کردن داخل یک شکل از کدام گزینه ی زبانه Drawing Tools استفاده میشود؟",
+        "selected": "Shape Outline",
+        "correct": "Shape Fill"
+      },
+      {
+        "question": "در کدام زبانه گزینه های مربوط به درج منابع و فهرست قرار دارد؟",
+        "selected": "Insert",
+        "correct": "References"
+      },
+      {
+        "question": "کدام گزینه سبب پیش فرض word است؟",
+        "selected": "Normal",
+        "correct": "Normal"
+      },
+      {
+        "question": "اگر در هنگام حذف یک سل در جدول بخواهیم سطر شامل شونده آن خانه را حذف کنیم چه گزینه ای باید انتخاب شود؟",
+        "selected": "Shift cells left",
+        "correct": "Delete entire row"
+      },
+      {
+        "question": "کلید میان بر Hyperlink کدام گزینه است؟",
+        "selected": "Ctrl +H",
+        "correct": "Ctrl +K"
+      },
+      {
+        "question": "با کدام گزینه یا ابزار می توان فاصله ی بین خطوط را تنظیم کرد؟",
+        "selected": "Line Spacing",
+        "correct": "Line Spacing"
+      },
+      {
+        "question": "جهت حذف Watermark کدام گزینه کاربرد دارد؟",
+        "selected": "Custom Watermark",
+        "correct": "Remove Watermark"
+      },
+      {
+        "question": "برای ایجاد کادر دور صفحه کدام تب از پنجره Border And Shading را انتخاب می کنیم ؟",
+        "selected": "Page Border",
+        "correct": "Page Border"
+      },
+      {
+        "question": "کاربرد گزینه ی Check Grammar در پنجره ی Spelling & Grammar چیست؟",
+        "selected": "چک کردن لغتها از نظر غلط دستوری",
+        "correct": "چک کردن لغتها از نظر غلط دستوری"
+      },
+      {
+        "question": "برای فقط خواندنی کردن یک فایل کدام گزینه کاربرد دارد؟",
+        "selected": "Read only",
+        "correct": "Read only"
+      }
+    ],
+    "date": "2026-12-25T15:32:26.340Z"
   }
 ]
