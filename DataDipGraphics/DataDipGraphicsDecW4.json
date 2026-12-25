@@ -1160,5 +1160,88 @@
       }
     ],
     "date": "2026-12-25T16:00:30.645Z"
+  },
+  {
+    "name": "مریم فغانی",
+    "nationalId": "4324045828",
+    "exam": "dip_graphics",
+    "score": 8,
+    "total": 14,
+    "percent": 57,
+    "wrong": 6,
+    "unanswered": 0,
+    "answers": [
+      {
+        "question": "با فعال بودن کدام گزینه، انتخاب جدید به انتخاب قبلی می‌چسبد (اضافه می‌شود)؟",
+        "selected": "Intersect With Selection",
+        "correct": "Add To Selection"
+      },
+      {
+        "question": "با استفاده از کدام گزینه می‌توان محتوای لایه را کج کرد؟",
+        "selected": "Rotate",
+        "correct": "Skew"
+      },
+      {
+        "question": "با انتخاب کدام گزینه می‌توان شکل مستطیل را فقط به‌صورت مربع ترسیم کرد؟",
+        "selected": "Rounded Rectangle",
+        "correct": "Square"
+      },
+      {
+        "question": "برای حذف قسمت انتخاب‌شده از منوی Edit کدام گزینه را باید انتخاب کرد؟",
+        "selected": "Delete Layer",
+        "correct": "Clear"
+      },
+      {
+        "question": "برای پاک کردن قسمت دلخواه از کدام ابزار می‌توان استفاده کرد؟",
+        "selected": "Eraser Tool",
+        "correct": "Eraser Tool"
+      },
+      {
+        "question": "برای برقراری اتصال بین لایه‌ها از کدام گزینه استفاده می‌شود؟",
+        "selected": "Link Layers",
+        "correct": "Link Layers"
+      },
+      {
+        "question": "به میزان روشنایی دو نقطه‌ی مختلف نسبت به هم در تصویر چه می‌گویند؟",
+        "selected": "کنتراست",
+        "correct": "کنتراست"
+      },
+      {
+        "question": "کدام ابزار باعث تیره‌تر شدن تصویر می‌شود؟",
+        "selected": "Burn",
+        "correct": "Burn"
+      },
+      {
+        "question": "برای انتخاب همه‌ی تصویر از کدام کلید میان‌بر استفاده می‌شود؟",
+        "selected": "Ctrl + A",
+        "correct": "Ctrl + A"
+      },
+      {
+        "question": "برای لک کردن تصویر یا کشیده کردن پیکسل‌های قسمتی از تصویر از کدام گزینه می‌توان استفاده کرد؟",
+        "selected": "Sharpen",
+        "correct": "Smudge"
+      },
+      {
+        "question": "در کدام نوع اسکنر برگه‌ای که اسکن می‌شود روی نوار حرکت کرده و نوار حسگر نوری بی‌حرکت است؟",
+        "selected": "اسکنرهای طبل دوار",
+        "correct": "اسکنرهای برگه‌خور"
+      },
+      {
+        "question": "پسوند اصلی فایل‌های فتوشاپ چیست؟",
+        "selected": "PSD",
+        "correct": "PSD"
+      },
+      {
+        "question": "تعریف تیتر چیست؟",
+        "selected": "هدایت‌کننده یا نشان‌دهنده‌ی ادامه‌ی مطلب ارائه‌شده در مجله یا کتاب",
+        "correct": "هدایت‌کننده یا نشان‌دهنده‌ی ادامه‌ی مطلب ارائه‌شده در مجله یا کتاب"
+      },
+      {
+        "question": "برای تنظیم خودکار کنتراست از کدام دستور استفاده می‌شود؟",
+        "selected": "Auto Contrast",
+        "correct": "Auto Contrast"
+      }
+    ],
+    "date": "2026-12-25T16:14:05.732Z"
   }
 ]
