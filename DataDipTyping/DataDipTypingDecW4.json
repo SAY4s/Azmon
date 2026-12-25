@@ -7219,5 +7219,88 @@
       }
     ],
     "date": "2026-12-25T16:55:32.284Z"
+  },
+  {
+    "name": "زهرا الیاسی",
+    "nationalId": "0314322019",
+    "exam": "dip_typing",
+    "score": 7,
+    "total": 14,
+    "percent": 50,
+    "wrong": 7,
+    "unanswered": 0,
+    "answers": [
+      {
+        "question": "کلید میانبر ۱.۵ برابر کردن فاصله ی بین خطوط پاراگراف چیست؟",
+        "selected": "Ctrl + 1",
+        "correct": "Ctrl + 5"
+      },
+      {
+        "question": "در کادر محاوره ای Border and Shading چه عملی را نمی توان انجام داد؟",
+        "selected": "تعیین رنگ متن داخل جدول",
+        "correct": "تعیین رنگ متن داخل جدول"
+      },
+      {
+        "question": "از کدام گزینه برای تعیین نحوه ی نمایش و قالب بندی شماره ها استفاده میشود؟",
+        "selected": "Number Format",
+        "correct": "Number Format"
+      },
+      {
+        "question": "برای درج ستون یا ستونها در سمت چپ ستون جاری در یک جدول از کدام گزینه استفاده میشود؟",
+        "selected": "Insert Right",
+        "correct": "Insert Left"
+      },
+      {
+        "question": "کلید میانبر پنجره ی Font جهت تنظیمات قالب بندی کدام گزینه است؟",
+        "selected": "Ctrl + F",
+        "correct": "Ctrl + D"
+      },
+      {
+        "question": "پسوند فایلهای ۲۰۱۹ Word چه میباشد؟",
+        "selected": "Docx",
+        "correct": "Docx"
+      },
+      {
+        "question": "جهت چاپ پاکت نامه از کدام گزینه استفاده می شود؟",
+        "selected": "Labels",
+        "correct": "Envelopes"
+      },
+      {
+        "question": "برای تغییر وضعیت تایپ به حالت فارسی راست به چپ از کدام کلید استفاده میشود؟",
+        "selected": "Alt + Shift",
+        "correct": "Ctrl + Shift راست"
+      },
+      {
+        "question": "با انتخاب کدام گزینه از قسمت Section Breaks ، بخش جدید در صفحه های فرد تولید میشود؟",
+        "selected": "Odd Page",
+        "correct": "Odd Page"
+      },
+      {
+        "question": "برای فقط خواندنی کردن یک فایل از کدام گزینه استفاده می شود؟",
+        "selected": "Mark as Final",
+        "correct": "Read Only"
+      },
+      {
+        "question": "کدام گزینه سبب اضافه شدن یک موجودیت می شود؟",
+        "selected": "New Entry",
+        "correct": "New Entry"
+      },
+      {
+        "question": "برای شکستگی متن در اطراف یک تصویر از کدام گزینه استفاده می شود؟",
+        "selected": "Position",
+        "correct": "Wrap Text"
+      },
+      {
+        "question": "با کدام گزینه میتوان مشخصات و ویژگیهای یک جدول را مشاهده کرد؟",
+        "selected": "Properties",
+        "correct": "Properties"
+      },
+      {
+        "question": "با کدام گزینه میتوان متن های روزنامه ای ایجاد کرد؟",
+        "selected": "Column",
+        "correct": "Column"
+      }
+    ],
+    "date": "2026-12-25T17:01:45.546Z"
   }
 ]
