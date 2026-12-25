@@ -1326,5 +1326,88 @@
       }
     ],
     "date": "2026-12-25T17:39:39.489Z"
+  },
+  {
+    "name": "مونا قهرمانی پور",
+    "nationalId": "5080039019",
+    "exam": "dip_graphics",
+    "score": 3,
+    "total": 14,
+    "percent": 21,
+    "wrong": 11,
+    "unanswered": 0,
+    "answers": [
+      {
+        "question": "در ابزار تایپ متن، کدام گزینه برای تعیین مقیاس بزرگ و کوچک شدن عمودی متن کاربرد دارد؟",
+        "selected": "Vertically Scale",
+        "correct": "Vertically Scale"
+      },
+      {
+        "question": "در مدل رنگ HSB مقدار Hue نشان‌دهنده‌ی چیست؟",
+        "selected": "میزان اشباع رنگ",
+        "correct": "سایه رنگ"
+      },
+      {
+        "question": "کدام ابزار به ابزارهای تیغه برش‌زنی معروف هستند؟",
+        "selected": "Knife Tool",
+        "correct": "Slice Tool"
+      },
+      {
+        "question": "در پنجره‌ی Selective Color کدام نوار رنگ ارغوانی را افزایش یا کاهش می‌دهد؟",
+        "selected": "Cyan",
+        "correct": "Magenta"
+      },
+      {
+        "question": "برای استوانه‌ای کردن تصویر در کورل از کدام گزینه استفاده می‌شود؟",
+        "selected": "Punch",
+        "correct": "Cylinder"
+      },
+      {
+        "question": "در هنگام کار با ابزارهای انتخاب، فعال کردن کدام گزینه سبب می‌شود انتخاب‌های جدید از محدوده انتخاب‌های قبلی کم شود؟",
+        "selected": "Intersect With Selection",
+        "correct": "Subtract from Selection"
+      },
+      {
+        "question": "انتخاب کدام گزینه باعث می‌شود محتویات لایه قفل شده و نتوان لایه را جابه‌جا کرد؟",
+        "selected": "Lock All",
+        "correct": "Lock Position"
+      },
+      {
+        "question": "در نرم‌افزار کورل در کدام حالت تصویر برداری‌شده فقط به‌صورت بزرگ نمایش داده می‌شود؟",
+        "selected": "Large Preview",
+        "correct": "Large Preview"
+      },
+      {
+        "question": "جهت نمایش تصویر با اندازه واقعی پیکسل‌ها کدام گزینه کاربرد دارد؟",
+        "selected": "Actual Pixel",
+        "correct": "Actual Pixel"
+      },
+      {
+        "question": "پوسترهای مربوط به قوانین رانندگی جز کدام نوع پوسترهاست؟",
+        "selected": "پوستر تجاری",
+        "correct": "پوستر آموزشی"
+      },
+      {
+        "question": "برای برجسته کردن لایه و تصویر موجود در آن از کدام جلوه می‌توان استفاده کرد؟",
+        "selected": "Drop Shadow",
+        "correct": "Emboss"
+      },
+      {
+        "question": "ابزار Interactive Blend Tool در نرم‌افزار کورل برای چه کاری استفاده می‌شود؟",
+        "selected": "برای بزرگ‌نمایی یک شی",
+        "correct": "برای مخلوط کردن دو شی"
+      },
+      {
+        "question": "به جلدهای کتابی که از انواع مقواهای نازک مانند گلاسه است چه می‌گویند؟",
+        "selected": "جلد سخت",
+        "correct": "شومیز"
+      },
+      {
+        "question": "در پنجره‌ی Gallery Filter کدام دسته فیلترهای هنری هستند و کار شبیه‌سازی نقاشی را انجام می‌دهند؟",
+        "selected": "Texture",
+        "correct": "Artistic"
+      }
+    ],
+    "date": "2026-12-25T19:56:33.252Z"
   }
 ]
