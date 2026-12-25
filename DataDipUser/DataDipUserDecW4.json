@@ -6555,5 +6555,88 @@
       }
     ],
     "date": "2026-12-25T18:54:36.256Z"
+  },
+  {
+    "name": "رضا نصری",
+    "nationalId": "4320793099",
+    "exam": "dip_user",
+    "score": 7,
+    "total": 14,
+    "percent": 50,
+    "wrong": 7,
+    "unanswered": 0,
+    "answers": [
+      {
+        "question": "علامت تیک کنار نام چاپگر به چه معنی است؟",
+        "selected": "چاپگر در حال چاپ است",
+        "correct": "چاپگر پیشفرض است"
+      },
+      {
+        "question": "وجود علامت پیکان کوچک کنار یک آیکن، نشانه چیست؟",
+        "selected": "آیکن میانبر",
+        "correct": "آیکن میانبر"
+      },
+      {
+        "question": "در صورتی که بر روی میزکار پنجرهای باز نباشد فشردن کدام کلیدها منجر به باز شدن پنجره ی Down Shut میشود؟",
+        "selected": "Alt+ Tab",
+        "correct": "Alt+ F4"
+      },
+      {
+        "question": "کدام ابزار در نقاشی جهت تایپ متن استفاده می شود؟",
+        "selected": "Shapes",
+        "correct": "Text"
+      },
+      {
+        "question": "پسوند فایل های پشتیبان کدام گزینه می باشد؟",
+        "selected": ".tmp",
+        "correct": ".bkf"
+      },
+      {
+        "question": "کدام گزینه کادر محاورهی وضعیت اتصال سرعت نقل و انتقال داده ها را نمایش میدهد؟",
+        "selected": "Speed",
+        "correct": "Speed"
+      },
+      {
+        "question": "به دوبار سریع و پشت سرهم کلیک با دکمه سمت چپ ماوس، ........ میگویند",
+        "selected": "Double Click",
+        "correct": "Double Click"
+      },
+      {
+        "question": "میانبر برنامه ها در کدام پوشه قرار گیرد که هنگام بالا آمدن سیستم به طور خودکار اجرا شود؟",
+        "selected": "Program Files",
+        "correct": "Startup"
+      },
+      {
+        "question": "جهت مرتب سازی پنجره ها به صورت عمودی یا کاشی عمودی از کدام گزینه استفاده میگردد؟",
+        "selected": "Show Windows Side by Side",
+        "correct": "Show Windows Side by Side"
+      },
+      {
+        "question": "کدام گزینه یکی از راههای مقابله با برنامه های مخرب می باشد؟",
+        "selected": "نصب و به روزرسانی نرم افزارهای ضدویروس",
+        "correct": "نصب و به روزرسانی نرم افزارهای ضدویروس"
+      },
+      {
+        "question": "کدام گزینه جهت فشرده سازی اطلاعات کاربرد دارد؟",
+        "selected": "Compressed Folder",
+        "correct": "Compressed Folder"
+      },
+      {
+        "question": "مسیر پوشه جاری در کدام نوار در پنجره ها نمایش داده میشود؟",
+        "selected": "Menu Bar",
+        "correct": "Address Bar"
+      },
+      {
+        "question": "دستور Ali Rd چه عملی را در پنجره CMD انجام می دهد؟",
+        "selected": "محتویات پوشه Ali را نمایش می دهد",
+        "correct": "پوشه خالی Ali را حذف می کند"
+      },
+      {
+        "question": "تمامی برنامه های قابل اجرا و نصب شده ی ویندوز و کاربر داخل کدام قسمت منوی Start است؟",
+        "selected": "All Programs",
+        "correct": "All Programs"
+      }
+    ],
+    "date": "2026-12-25T18:56:21.932Z"
   }
 ]
