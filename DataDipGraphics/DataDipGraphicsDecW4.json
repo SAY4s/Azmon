@@ -994,5 +994,88 @@
       }
     ],
     "date": "2026-12-24T18:33:22.383Z"
+  },
+  {
+    "name": "مریم فغانی",
+    "nationalId": "4324045828",
+    "exam": "dip_graphics",
+    "score": 3,
+    "total": 14,
+    "percent": 21,
+    "wrong": 11,
+    "unanswered": 0,
+    "answers": [
+      {
+        "question": "انتخاب کدام گزینه سبب نمایش تمام صفحه بدون منو نرم‌افزار می‌شود؟",
+        "selected": "Standard Screen Mode",
+        "correct": "Full Screen Mode"
+      },
+      {
+        "question": "برای بستن تمامی فایل‌های باز شده در نرم‌افزار فتوشاپ از کدام کلید میان‌بر می‌توان استفاده کرد؟",
+        "selected": "Ctrl + Shift + W",
+        "correct": "Alt + Ctrl + W"
+      },
+      {
+        "question": "در نرم‌افزار کورل برای ایجاد تصویربرداری به سبک خطوط هنری از کدام گزینه استفاده می‌شود؟",
+        "selected": "Line Drawing",
+        "correct": "Line Art"
+      },
+      {
+        "question": "کدام ابزار به ابزارهای تیغه برش‌زنی معروف هستند؟",
+        "selected": "Slice Tool",
+        "correct": "Slice Tool"
+      },
+      {
+        "question": "کدام ابزار برای کپی‌ زدن قسمتی از تصویر بر روی قسمت دیگر استفاده می‌شود؟",
+        "selected": "Pattern Stamp",
+        "correct": "Clone Stamp"
+      },
+      {
+        "question": "برای تنظیم خودکار کنتراست از کدام دستور استفاده می‌شود؟",
+        "selected": "Auto Contrast",
+        "correct": "Auto Contrast"
+      },
+      {
+        "question": "جامع‌ترین مدل رنگی کدام گزینه می‌باشد؟",
+        "selected": "CMYK",
+        "correct": "LAB"
+      },
+      {
+        "question": "با استفاده از کدام ابزار می‌توان رنگ موجود در هر قسمت از تصویر را با رنگ انتخابی جایگزین کرد؟",
+        "selected": "Gradient Tool",
+        "correct": "Color Replacement Tool"
+      },
+      {
+        "question": "برای کپی کردن قسمت انتخاب‌شده در هنگام استفاده از ابزار Move کدام کلید را باید نگه داشت؟",
+        "selected": "Shift",
+        "correct": "Alt"
+      },
+      {
+        "question": "پسوند فایل‌های کورل چه می‌باشد؟",
+        "selected": "AI",
+        "correct": "CDR"
+      },
+      {
+        "question": "برای لک کردن تصویر یا کشیده کردن پیکسل‌های قسمتی از تصویر از کدام گزینه می‌توان استفاده کرد؟",
+        "selected": "Sharpen",
+        "correct": "Smudge"
+      },
+      {
+        "question": "برای تبدیل اشکال توپر به گرافیک از کدام گزینه می‌توان استفاده کرد؟",
+        "selected": "Convert To Bitmap",
+        "correct": "Fill Content"
+      },
+      {
+        "question": "برای تعیین اندازه‌ی بین دو نقطه و نمایش آن روی صفحه در کورل از کدام گزینه استفاده می‌شود؟",
+        "selected": "Dimension Tool",
+        "correct": "Dimension Tool"
+      },
+      {
+        "question": "ابزار Interactive Blend Tool در نرم‌افزار کورل برای چه کاری استفاده می‌شود؟",
+        "selected": "برای برش دادن یک شی",
+        "correct": "برای مخلوط کردن دو شی"
+      }
+    ],
+    "date": "2026-12-25T15:56:55.505Z"
   }
 ]
