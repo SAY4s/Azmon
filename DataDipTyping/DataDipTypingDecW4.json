@@ -6223,5 +6223,88 @@
       }
     ],
     "date": "2026-12-25T15:09:54.515Z"
+  },
+  {
+    "name": "سیدامیرحسین خاموشی",
+    "nationalId": "4311852479",
+    "exam": "dip_typing",
+    "score": 6,
+    "total": 14,
+    "percent": 43,
+    "wrong": 8,
+    "unanswered": 0,
+    "answers": [
+      {
+        "question": "کدام منو جهت لایه بندی و قالب بندی جدول کاربرد دارد؟",
+        "selected": "Design",
+        "correct": "Layout"
+      },
+      {
+        "question": "کدام کلید مکان نما را به صفحه قبل یا صفحات بالایی منتقل میکند؟",
+        "selected": "Page Up",
+        "correct": "Page Up"
+      },
+      {
+        "question": "انتخاب کدام گزینه سبب میشود کلمه ی خطادار به فرهنگ لغات اضافه شود؟",
+        "selected": "Change",
+        "correct": "Add to Dictionary"
+      },
+      {
+        "question": "کلید میانبر جهت وسط چین کردن پاراگراف کدام گزینه است؟",
+        "selected": "Ctrl + E",
+        "correct": "Ctrl + E"
+      },
+      {
+        "question": "برای تقسیم یک جدول به دو جدول از کدام گزینه استفاده میشود؟",
+        "selected": "Merge Cells",
+        "correct": "Split Table"
+      },
+      {
+        "question": "کدام کلید مکان نما را به صفحه قبل یا صفحات بالایی منتقل میکند؟",
+        "selected": "Home",
+        "correct": "Page Up"
+      },
+      {
+        "question": "برای جایگزینی یکی از موارد یافت شده در سند کدام گزینه مناسب است؟",
+        "selected": "Replace",
+        "correct": "Replace"
+      },
+      {
+        "question": "با استفاده از کدام گزینه میتوان عمل جایگزینی را به صورت یکجا بر روی کلیه ی كلمات متن انجام داد؟",
+        "selected": "Replace All",
+        "correct": "Replace All"
+      },
+      {
+        "question": "برای ایجاد سبک از کدام گزینه باید استفاده کرد؟",
+        "selected": "Theme",
+        "correct": "Style"
+      },
+      {
+        "question": "اندازه ی پیش فرض Tab چند سانتی متر میباشد؟",
+        "selected": "2.54",
+        "correct": "1.27"
+      },
+      {
+        "question": "کلید میانبر جهت اریب یا کج کردن متن کدام گزینه است؟",
+        "selected": "Ctrl + B",
+        "correct": "Ctrl + I"
+      },
+      {
+        "question": "کدام گزینه جهت درج کادر متنی میباشد؟",
+        "selected": "Textbox",
+        "correct": "Textbox"
+      },
+      {
+        "question": "برای تغییر رنگ پس زمینه ی خانه های جدول از کدام گزینه استفاده میشود؟",
+        "selected": "Shading",
+        "correct": "Shading"
+      },
+      {
+        "question": "برای تایپ سریع برآمدگیهای کوچک روی صفحه کلید بر روی کدام کلیدها قرار دارند؟",
+        "selected": "ن ، م",
+        "correct": "ت ، ب"
+      }
+    ],
+    "date": "2026-12-25T15:10:14.049Z"
   }
 ]
