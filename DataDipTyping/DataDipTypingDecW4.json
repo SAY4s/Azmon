@@ -5974,5 +5974,88 @@
       }
     ],
     "date": "2026-12-25T10:24:30.314Z"
+  },
+  {
+    "name": "شیدا سبحانی",
+    "nationalId": "4311885431",
+    "exam": "dip_typing",
+    "score": 12,
+    "total": 14,
+    "percent": 86,
+    "wrong": 2,
+    "unanswered": 0,
+    "answers": [
+      {
+        "question": "انتخاب کدام گزینه سبب ادغام خانه های جدول میشود؟",
+        "selected": "Merge",
+        "correct": "Merge"
+      },
+      {
+        "question": "با انتخاب کدام گزینه از قسمت Section Breaks ، بخش جدید در صفحه های فرد تولید میشود؟",
+        "selected": "Odd Page",
+        "correct": "Odd Page"
+      },
+      {
+        "question": "برای ایجاد یک سند جدید در Word از کدام گزینه استفاده میکنید؟",
+        "selected": "New",
+        "correct": "New"
+      },
+      {
+        "question": "انتخاب کدام گزینه سبب نادیده گرفتن خطاهای یک کلمه در سند می شود؟",
+        "selected": "Ignore All",
+        "correct": "Ignore All"
+      },
+      {
+        "question": "جهت حذف Watermark کدام گزینه کاربرد دارد؟",
+        "selected": "Remove Watermark",
+        "correct": "Remove Watermark"
+      },
+      {
+        "question": "برای چاپ صفحات زوج از کدام گزینه در کادر Print استفاده میشود؟",
+        "selected": "Even Page",
+        "correct": "Even Page"
+      },
+      {
+        "question": "برای فقط خواندنی کردن یک فایل از کدام گزینه استفاده می شود؟",
+        "selected": "Read Only",
+        "correct": "Read Only"
+      },
+      {
+        "question": "برای ایجاد کادر دور صفحه کدام تب از پنجره Border And Shading را انتخاب می کنیم ؟",
+        "selected": "Page Border",
+        "correct": "Page Border"
+      },
+      {
+        "question": "کلید Ctrl به همراه کدام کلید سبب انجام عمل کپی میشود؟",
+        "selected": "Ctrl+C",
+        "correct": "Ctrl+C"
+      },
+      {
+        "question": "برای ایجاد شماره صفحه در محل مکان نما ، از کدام گزینه استفاده می شود؟",
+        "selected": "Page Margins",
+        "correct": "Current Position"
+      },
+      {
+        "question": "کدام گزینه سبب قرینه عمودی شکل می شود؟",
+        "selected": "Flip Vertical",
+        "correct": "Flip Vertical"
+      },
+      {
+        "question": "برای تغییر رنگ پس زمینه ی خانه های جدول از کدام گزینه استفاده میشود؟",
+        "selected": "Pattern",
+        "correct": "Shading"
+      },
+      {
+        "question": "در پنجره ی Font با انتخاب کدام گزینه حروف انگلیسی بزرگ نمایش داده میشوند و حرف اول از لحاظ گرافیکی بزرگتر میشود؟",
+        "selected": "Small Caps",
+        "correct": "Small Caps"
+      },
+      {
+        "question": "اگر بخواهیم صفحات ۲ و ۳ و ۴ از یک سند چاپ ،شوند از کدام عملگر استفاده میکنیم؟",
+        "selected": ",",
+        "correct": ","
+      }
+    ],
+    "date": "2026-12-25T13:21:35.632Z"
   }
 ]
