@@ -7634,5 +7634,88 @@
       }
     ],
     "date": "2026-12-25T17:53:35.715Z"
+  },
+  {
+    "name": "جواد شریفی",
+    "nationalId": "4310264034",
+    "exam": "dip_typing",
+    "score": 13,
+    "total": 14,
+    "percent": 93,
+    "wrong": 1,
+    "unanswered": 0,
+    "answers": [
+      {
+        "question": "با کلیک بر روی کدام گزینه متن در بالا و سمت راست خانه در جدول قرار میگیرد؟",
+        "selected": "Align Center",
+        "correct": "Align Top Right"
+      },
+      {
+        "question": "از کدام حالت نمایش برای طراحی صفحه وب در محیط Word استفاده میشود؟",
+        "selected": "Web Layout",
+        "correct": "Web Layout"
+      },
+      {
+        "question": "آیکن در گوشه پایین جدول چه عملی انجام میدهد؟",
+        "selected": "گزینه ۱ و ۲",
+        "correct": "گزینه ۱ و ۲"
+      },
+      {
+        "question": "جهت اضافه کردن یک سلول و انتقال سلولهای دیگر به سمت چپ کدام گزینه کاربرد دارد؟",
+        "selected": "Shift Cells Left",
+        "correct": "Shift Cells Left"
+      },
+      {
+        "question": "با فشردن کدام دکمه میتوان به ابتدای سطر جاری منتقل شد؟",
+        "selected": "Home",
+        "correct": "Home"
+      },
+      {
+        "question": "کلید میانبر جهت وسط چین کردن پاراگراف کدام گزینه است؟",
+        "selected": "Ctrl + E",
+        "correct": "Ctrl + E"
+      },
+      {
+        "question": "با انتخاب کدام گزینه از قسمت Section Breaks ، بخش جدید در صفحه های فرد تولید میشود؟",
+        "selected": "Odd Page",
+        "correct": "Odd Page"
+      },
+      {
+        "question": "برای اعمال تورفتگی به سطرهای دوم به بعد یک پاراگراف کدام گزینه مناسب است؟",
+        "selected": "Hanging Indent",
+        "correct": "Hanging Indent"
+      },
+      {
+        "question": "کدام گزینه سبب میشود تا یک خانه به جدول اضافه شود و بقیه ی خانه ها به پایین حرکت کنند؟",
+        "selected": "Shift Cells Down",
+        "correct": "Shift Cells Down"
+      },
+      {
+        "question": "کدام روش برای غیر فعال کردن سر صفحه مناسب میباشد؟",
+        "selected": "همه موارد",
+        "correct": "همه موارد"
+      },
+      {
+        "question": "برای ایجاد سبک از کدام گزینه باید استفاده کرد؟",
+        "selected": "Style",
+        "correct": "Style"
+      },
+      {
+        "question": "انتخاب کدام گزینه در منوی View سبب نمایش خطوط شبکه در صفحه می شود؟",
+        "selected": "Gridlines",
+        "correct": "Gridlines"
+      },
+      {
+        "question": "برای چاپ رکورد جاری در یک ترکیب پستی کدام گزینه انتخاب می شود؟",
+        "selected": "Current Record",
+        "correct": "Current Record"
+      },
+      {
+        "question": "کلید میان بر گزینه ی Redo چیست؟",
+        "selected": "Ctrl + Y",
+        "correct": "Ctrl + Y"
+      }
+    ],
+    "date": "2026-12-25T18:05:58.265Z"
   }
 ]
