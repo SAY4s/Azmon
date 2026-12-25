@@ -4978,5 +4978,88 @@
       }
     ],
     "date": "2026-12-25T16:26:39.071Z"
+  },
+  {
+    "name": "زهرا الیاسی",
+    "nationalId": "0314322019",
+    "exam": "dip_user",
+    "score": 9,
+    "total": 14,
+    "percent": 64,
+    "wrong": 5,
+    "unanswered": 0,
+    "answers": [
+      {
+        "question": "کدام گزینه جهت بیشینه کردن پنجره ها است؟",
+        "selected": "Maximize",
+        "correct": "Maximize"
+      },
+      {
+        "question": "کدام گزینه محلی برای نگهداری فایل های موسیقی می باشد؟",
+        "selected": "Music",
+        "correct": "Music"
+      },
+      {
+        "question": "عملکرد کدام ویروس ساده و خطرناک می باشد و غالباً با تصاویر گرافیکی زیبا همراه است؟",
+        "selected": "Spyware",
+        "correct": "Trojan"
+      },
+      {
+        "question": "کلید میان بر گزینه Reply چیست؟",
+        "selected": "Ctrl+R",
+        "correct": "Ctrl+R"
+      },
+      {
+        "question": "در کدام پوشه، تمام برنامه های موجود در آن، در زمان شروع به کار ویندوز به طور خودکار اجرا می شود؟",
+        "selected": "Program Files",
+        "correct": "Startup"
+      },
+      {
+        "question": "کدام گزینه جهت نمایش دائمی تذکرهای برنامه ی فعال در سینی نوار وظیفه می باشد؟",
+        "selected": "Show icon and notification",
+        "correct": "Show icon and notification"
+      },
+      {
+        "question": "کدام گزینه یکی از راه های تشخیص آلودگی سیستم است؟",
+        "selected": "ظاهر شدن پیغام های خطای غیر معمول",
+        "correct": "کاهش غیرعادی سرعت سیستم"
+      },
+      {
+        "question": "کاربرد برنامه Sound Recorder چیست؟",
+        "selected": "ضبط صدا",
+        "correct": "ضبط صدا"
+      },
+      {
+        "question": "محل نگهداری نامه های ارسال نشده یا نیمه کاره کدام گزینه است؟",
+        "selected": "Drafts",
+        "correct": "Drafts"
+      },
+      {
+        "question": "کدام دستور برای کپی فایل ها در Dos استفاده میشود؟",
+        "selected": "xcopy",
+        "correct": "copy"
+      },
+      {
+        "question": "جهت خالی نمودن صندوق بازیافت به صورت یکجا از کدام گزینه می توان استفاده نمود؟",
+        "selected": "Empty Recycle Bin",
+        "correct": "Empty Recycle Bin"
+      },
+      {
+        "question": "به دوبار سریع و پشت سرهم کلیک با دکمه سمت چپ ماوس، ........ میگویند",
+        "selected": "Double Click",
+        "correct": "Double Click"
+      },
+      {
+        "question": "کدام گزینه از متداول ترین دستگاههای ورودی است که برای واردکردن داده ها و دستورات به رایانه استفاده می شود؟",
+        "selected": "Mouse",
+        "correct": "Keyboard"
+      },
+      {
+        "question": "کلید میانبر برای نمایش پنجره Help and support چیست؟",
+        "selected": "F1",
+        "correct": "F1"
+      }
+    ],
+    "date": "2026-12-25T16:30:53.750Z"
   }
 ]
