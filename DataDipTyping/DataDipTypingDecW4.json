@@ -8298,5 +8298,88 @@
       }
     ],
     "date": "2026-12-26T10:18:08.675Z"
+  },
+  {
+    "name": "رویا کشاورز",
+    "nationalId": "4310013317",
+    "exam": "dip_typing",
+    "score": 13,
+    "total": 14,
+    "percent": 93,
+    "wrong": 1,
+    "unanswered": 0,
+    "answers": [
+      {
+        "question": "پسوند فایلهای الگو در نرم افزار Word2019 چیست؟",
+        "selected": "Dotx",
+        "correct": "Dotx"
+      },
+      {
+        "question": "کلید میانبر پنجره ی Font جهت تنظیمات قالب بندی کدام گزینه است؟",
+        "selected": "Ctrl + D",
+        "correct": "Ctrl + D"
+      },
+      {
+        "question": "کدام گزینه برای نشانه گذاری یک سند به کار میرود؟",
+        "selected": "Hyperlink",
+        "correct": "Bookmark"
+      },
+      {
+        "question": "فرمان CutPaste برای ............کاربرد دارد.",
+        "selected": "انتقال فایل",
+        "correct": "انتقال فایل"
+      },
+      {
+        "question": "کدام گزینه سبب حذف خانه جاری شده و باقی خانه ها را به سمت راست حرکت می دهد",
+        "selected": "Shift Cells Right",
+        "correct": "Shift Cells Right"
+      },
+      {
+        "question": "کدام گزینه جهت انتخاب یک ستون از جدول است؟",
+        "selected": "Select Column",
+        "correct": "Select Column"
+      },
+      {
+        "question": "جهت ایجاد سند جدید در گزینه New کدام زیرگزینه را باید انتخاب کرد؟",
+        "selected": "Blank Document",
+        "correct": "Blank Document"
+      },
+      {
+        "question": "کدام گزینه سبب بیشینه شدن پنجره ها میگردد؟",
+        "selected": "Maximize",
+        "correct": "Maximize"
+      },
+      {
+        "question": "از کدام حالت نمایش برای طراحی صفحه وب در محیط Word استفاده میشود؟",
+        "selected": "Web Layout",
+        "correct": "Web Layout"
+      },
+      {
+        "question": "کدام دسته از Shape شامل اشکال شبیه به ابر یا اشکال راهنما است؟",
+        "selected": "Callouts",
+        "correct": "Callouts"
+      },
+      {
+        "question": "اشکال مربوط به طراحی فلوچارت در کدام قسمت وجود دارد؟",
+        "selected": "Flowchart",
+        "correct": "Flowchart"
+      },
+      {
+        "question": "کاربرد Firstline در تورفتگی چیست ؟",
+        "selected": "تورفتگی خط اول پارگراف",
+        "correct": "تورفتگی خط اول پارگراف"
+      },
+      {
+        "question": "اشکال هندسی پایه در کدام قسمت از ابزار Shape قرار دارند؟",
+        "selected": "Basic Shapes",
+        "correct": "Basic Shapes"
+      },
+      {
+        "question": "سبک1 Heading برای ................مورد استفاده قرار می گیرد.",
+        "selected": "عنوان ابتدای متن",
+        "correct": "عنوان ابتدای متن"
+      }
+    ],
+    "date": "2026-12-26T10:20:40.325Z"
   }
 ]
