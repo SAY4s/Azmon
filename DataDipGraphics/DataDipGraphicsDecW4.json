@@ -1824,5 +1824,88 @@
       }
     ],
     "date": "2026-12-26T17:06:44.689Z"
+  },
+  {
+    "name": "مریم فغانی",
+    "nationalId": "4324045828",
+    "exam": "dip_graphics",
+    "score": 9,
+    "total": 14,
+    "percent": 64,
+    "wrong": 4,
+    "unanswered": 1,
+    "answers": [
+      {
+        "question": "برای یکی کردن و تخت نمودن تمامی لایه‌ها از کدام گزینه استفاده می‌شود؟",
+        "selected": "Flatten Image",
+        "correct": "Flatten Image"
+      },
+      {
+        "question": "در پنجره‌ی Layer Style کدام زبانه جهت ایجاد برجستگی بیرونی است؟",
+        "selected": "Outer Glow",
+        "correct": "Outer Glow"
+      },
+      {
+        "question": "در نرم‌افزار کورل کدام گزینه عمل تبدیل تصویر پیکسلی به برداری را سریع انجام می‌دهد؟",
+        "selected": "Quick Trace",
+        "correct": "Quick Trace"
+      },
+      {
+        "question": "برای حذف قسمت انتخاب‌شده از منوی Edit کدام گزینه را باید انتخاب کرد؟",
+        "selected": "Clear",
+        "correct": "Clear"
+      },
+      {
+        "question": "ابزار Interactive Blend Tool در نرم‌افزار کورل برای چه کاری استفاده می‌شود؟",
+        "selected": "برای مخلوط کردن دو شی",
+        "correct": "برای مخلوط کردن دو شی"
+      },
+      {
+        "question": "جهت نمایش تصویر با اندازه واقعی پیکسل‌ها کدام گزینه کاربرد دارد؟",
+        "selected": "Actual Pixel",
+        "correct": "Actual Pixel"
+      },
+      {
+        "question": "به مجموعه‌ی اطلاعات درباره‌ی محصولات شرکت که به‌صورت کاتالوگ است چه می‌گویند؟",
+        "selected": "بروشور",
+        "correct": "بروشور"
+      },
+      {
+        "question": "از کدام مد رنگ برای ایجاد تصاویر تلویزیون و صفحه نمایش استفاده می‌شود؟",
+        "selected": "RGB",
+        "correct": "RGB"
+      },
+      {
+        "question": "در پنجره‌ی تصحیح لبه‌های تصویر، با تغییر کدام نوار لبه‌های قسمت انتخاب‌شده نرم‌تر می‌شود؟",
+        "selected": "Smooth",
+        "correct": "Smooth"
+      },
+      {
+        "question": "کدام ابزار به ابزارهای تیغه برش‌زنی معروف هستند؟",
+        "selected": null,
+        "correct": "Slice Tool"
+      },
+      {
+        "question": "کدام ابزار برای کپی‌ زدن قسمتی از تصویر بر روی قسمت دیگر استفاده می‌شود؟",
+        "selected": "Patch Tool",
+        "correct": "Clone Stamp"
+      },
+      {
+        "question": "در نرم‌افزار کورل با استفاده از کدام ابزار می‌توان عمل تغییر شکل یک شئ را انجام داد؟",
+        "selected": "Knife Tool",
+        "correct": "Shape Tool"
+      },
+      {
+        "question": "در کدام حالت کورل تصویر نقشه بیتی وارد شده را بهتر ردیابی می‌کند؟",
+        "selected": "حالت خطی",
+        "correct": "کیفیت بالاتر"
+      },
+      {
+        "question": "در ابزار تایپ متن، کدام گزینه برای تعیین مقیاس بزرگ و کوچک شدن عمودی متن کاربرد دارد؟",
+        "selected": "Leading",
+        "correct": "Vertically Scale"
+      }
+    ],
+    "date": "2026-12-26T21:08:14.820Z"
   }
 ]
