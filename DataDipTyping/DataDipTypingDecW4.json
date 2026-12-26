@@ -9377,5 +9377,88 @@
       }
     ],
     "date": "2026-12-26T15:10:08.682Z"
+  },
+  {
+    "name": "میناسادات حسینی روزبهانی",
+    "nationalId": "7280077145",
+    "exam": "dip_typing",
+    "score": 9,
+    "total": 14,
+    "percent": 64,
+    "wrong": 5,
+    "unanswered": 0,
+    "answers": [
+      {
+        "question": "برای ایجاد شیرازه جهت سیمی یا صحافی کردن صفحات باید ......... را تنظیم کنیم",
+        "selected": "Border",
+        "correct": "Gutter"
+      },
+      {
+        "question": "انتخاب کدام گزینه سبب میشود کلمه ی خطادار به فرهنگ لغات اضافه شود؟",
+        "selected": "Add to Dictionary",
+        "correct": "Add to Dictionary"
+      },
+      {
+        "question": "با کلیک بر روی کدام گزینه متن در بالا و سمت راست خانه در جدول قرار میگیرد؟",
+        "selected": "Align Top Right",
+        "correct": "Align Top Right"
+      },
+      {
+        "question": "کلید میان بر مخفی کردن نوار ریبون Ribbon کدام گزینه است؟",
+        "selected": "CTRL+F1",
+        "correct": "CTRL+F1"
+      },
+      {
+        "question": "جهت حذف Watermark کدام گزینه کاربرد دارد؟",
+        "selected": "Remove Watermark",
+        "correct": "Remove Watermark"
+      },
+      {
+        "question": "سبک1 Heading برای ................مورد استفاده قرار می گیرد.",
+        "selected": "پاورقی",
+        "correct": "عنوان ابتدای متن"
+      },
+      {
+        "question": "کدام مورد برای تبدیل جدول به متن و برعکس میباشد؟",
+        "selected": "Split Table",
+        "correct": "Convert to text"
+      },
+      {
+        "question": "با انتخاب کدام گزینه از Wrap Text تصویر زیر نوشته ها قرار میگیرد؟",
+        "selected": "Behind Text",
+        "correct": "Behind Text"
+      },
+      {
+        "question": "برای درج شماره صفحه از کدام گزینه می توان استفاده کرد؟",
+        "selected": "Page Number",
+        "correct": "Page Number"
+      },
+      {
+        "question": "با انتخاب کدام گزینه می توان برای صفحه ی اول سرصفحه یا پاصفحه متفاوت ایجاد کرد؟",
+        "selected": "Show Document Text",
+        "correct": "Different First Page"
+      },
+      {
+        "question": "برای چاپ پاکت نامه از کدام گزینه استفاده میشود؟",
+        "selected": "Envelopes",
+        "correct": "Envelopes"
+      },
+      {
+        "question": "کدام گزینه جهت چرخش اشکال کاربرد دارد؟",
+        "selected": "Align",
+        "correct": "Rotate"
+      },
+      {
+        "question": "کدام دستور در Run برای اجرای برنامه ی ماشین حساب استفاده میشود؟",
+        "selected": "Calc",
+        "correct": "Calc"
+      },
+      {
+        "question": "با انتخاب کدام گزینه میتوان جهت کاغذ را به صورت خوابیده نمایش داد؟",
+        "selected": "Landscape",
+        "correct": "Landscape"
+      }
+    ],
+    "date": "2026-12-26T15:19:35.740Z"
   }
 ]
