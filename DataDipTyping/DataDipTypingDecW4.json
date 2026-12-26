@@ -8879,5 +8879,88 @@
       }
     ],
     "date": "2026-12-26T11:10:50.141Z"
+  },
+  {
+    "name": "شیدا سبحانی",
+    "nationalId": "4311885431",
+    "exam": "dip_typing",
+    "score": 10,
+    "total": 14,
+    "percent": 71,
+    "wrong": 4,
+    "unanswered": 0,
+    "answers": [
+      {
+        "question": "برای شمارش ،حروف ،کلمات خطوط و..... از کدام دستور استفاده میشود؟",
+        "selected": "Page count",
+        "correct": "Word count"
+      },
+      {
+        "question": "Insert Symbol برای چه کاری کاربرد دارد؟",
+        "selected": "درج علائم ویژه",
+        "correct": "درج علائم ویژه"
+      },
+      {
+        "question": "کدام دسته از Shape شامل اشکال شبیه به ابر یا اشکال راهنما است؟",
+        "selected": "Callouts",
+        "correct": "Callouts"
+      },
+      {
+        "question": "کدام فرمان برای رفتن به سطر یا صفحه ای دیگر از یک سند استفاده می شود",
+        "selected": "Go To",
+        "correct": "Go To"
+      },
+      {
+        "question": "کدام کلید برای درج یک سطر جدید در انتهای جدول مناسب است؟",
+        "selected": "Insert",
+        "correct": "Tab"
+      },
+      {
+        "question": "کلید میان بر ذخیره سازی یک فایل کدام گزینه است؟",
+        "selected": "Ctrl + S",
+        "correct": "Ctrl + S"
+      },
+      {
+        "question": "کدام ابزار سبب پاک شدن فرمت انتخاب شده برای متن میشود؟",
+        "selected": "Remove Styles",
+        "correct": "Clear Formating"
+      },
+      {
+        "question": "کدام گزینه باعث به وجود آمدن خطوط جدا کننده در بین متن های چند ستونی میشود؟",
+        "selected": "Column Break",
+        "correct": "Line Between"
+      },
+      {
+        "question": "کلید میان بر مخفی کردن نوار ریبون Ribbon کدام گزینه است؟",
+        "selected": "CTRL+F1",
+        "correct": "CTRL+F1"
+      },
+      {
+        "question": "در هنگام درج جدول با استفاده از کدام گزینه میتوان مقدار ثابتی را برای عرض ستونهای جدول در نظر گرفت؟",
+        "selected": "Fixed Column Width",
+        "correct": "Fixed Column Width"
+      },
+      {
+        "question": "با انتخاب کدام گزینه میتوان یک طیف رنگی را روی پس زمینه صفحه قرار داد؟",
+        "selected": "Gradient",
+        "correct": "Gradient"
+      },
+      {
+        "question": "برای ایجاد یک پس زمینه محو شده بر روی صفحات از کدام دستور استفاده میشود؟",
+        "selected": "Watermark",
+        "correct": "Watermark"
+      },
+      {
+        "question": "برای تایپ سریع برآمدگیهای کوچک روی صفحه کلید بر روی کدام کلیدها قرار دارند؟",
+        "selected": "ت ، ب",
+        "correct": "ت ، ب"
+      },
+      {
+        "question": "برای تایپ سریع برآمدگیهای کوچک روی صفحه کلید بر روی کدام کلیدها قرار دارند؟",
+        "selected": "F,J",
+        "correct": "F,J"
+      }
+    ],
+    "date": "2026-12-26T12:49:08.715Z"
   }
 ]
