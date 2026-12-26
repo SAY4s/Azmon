@@ -8132,5 +8132,88 @@
       }
     ],
     "date": "2026-12-26T08:38:14.072Z"
+  },
+  {
+    "name": "فاطمه قنبری",
+    "nationalId": "4312034184",
+    "exam": "dip_typing",
+    "score": 14,
+    "total": 14,
+    "percent": 100,
+    "wrong": 0,
+    "unanswered": 0,
+    "answers": [
+      {
+        "question": "برای رنگ کردن داخل یک شکل از کدام گزینه ی زبانه Drawing Tools استفاده میشود؟",
+        "selected": "Shape Fill",
+        "correct": "Shape Fill"
+      },
+      {
+        "question": "برای تغییر یک تصویر در ابزار Picture از کدام گزینه ی منوی کلیک راست باید استفاده کرد؟",
+        "selected": "Change Picture",
+        "correct": "Change Picture"
+      },
+      {
+        "question": "Insert Symbol برای چه کاری کاربرد دارد؟",
+        "selected": "درج علائم ویژه",
+        "correct": "درج علائم ویژه"
+      },
+      {
+        "question": "کلید میان بر ذخیره سازی یک فایل کدام گزینه است؟",
+        "selected": "Ctrl + S",
+        "correct": "Ctrl + S"
+      },
+      {
+        "question": "جهت اضافه کردن یک سلول و انتقال سلولهای دیگر به سمت چپ کدام گزینه کاربرد دارد؟",
+        "selected": "Shift Cells Left",
+        "correct": "Shift Cells Left"
+      },
+      {
+        "question": "با انتخاب کدام گزینه نوار Ribbon حداقل یا مینیمم می شود ؟",
+        "selected": "Minimize Ribbon",
+        "correct": "Minimize Ribbon"
+      },
+      {
+        "question": "برای تغییر رنگ و ضخامت خطوط اطراف شکل در منوی Format از کدام گزینه استفاده می شود؟",
+        "selected": "Shape Outline",
+        "correct": "Shape Outline"
+      },
+      {
+        "question": "برای تغییر رنگ پس زمینه ی خانه های جدول از کدام گزینه استفاده میشود؟",
+        "selected": "Shading",
+        "correct": "Shading"
+      },
+      {
+        "question": "کاربرد گزینه ی Check Grammar در پنجره ی Spelling & Grammar چیست؟",
+        "selected": "چک کردن لغتها از نظر غلط دستوری",
+        "correct": "چک کردن لغتها از نظر غلط دستوری"
+      },
+      {
+        "question": "نوع خط چین تب در کدام قسمت مشخص میشود؟",
+        "selected": "Leader",
+        "correct": "Leader"
+      },
+      {
+        "question": "در کدام نما می توان شکستگی صفحه را مشاهده کرد؟",
+        "selected": "Print Layout",
+        "correct": "Print Layout"
+      },
+      {
+        "question": "جهت تنظیم Tab از کدام گزینه می توان استفاده نمود؟",
+        "selected": "Set",
+        "correct": "Set"
+      },
+      {
+        "question": "کلید Ctrl به همراه کدام کلید سبب انجام عمل کپی میشود؟",
+        "selected": "Ctrl+C",
+        "correct": "Ctrl+C"
+      },
+      {
+        "question": "کدام منو جهت لایه بندی و قالب بندی جدول کاربرد دارد؟",
+        "selected": "Layout",
+        "correct": "Layout"
+      }
+    ],
+    "date": "2026-12-26T08:51:15.329Z"
   }
 ]
