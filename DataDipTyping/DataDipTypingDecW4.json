@@ -9460,5 +9460,88 @@
       }
     ],
     "date": "2026-12-26T15:19:35.740Z"
+  },
+  {
+    "name": "محمدرضا ابراهیمی",
+    "nationalId": "4312325626",
+    "exam": "dip_typing",
+    "score": 9,
+    "total": 14,
+    "percent": 64,
+    "wrong": 5,
+    "unanswered": 0,
+    "answers": [
+      {
+        "question": "با فشردن کدام دکمه میتوان به ابتدای سطر جاری منتقل شد؟",
+        "selected": "End",
+        "correct": "Home"
+      },
+      {
+        "question": "برای تغییر متن Word Art کدام گزینه صحیح است؟",
+        "selected": "کلیک راست روی متن -- Edit Text",
+        "correct": "کلیک راست روی متن -- Edit Text"
+      },
+      {
+        "question": "با انتخاب کدام گزینه میتوان متن را به صورت اندیس پایین نمایش داد؟",
+        "selected": "Superscript",
+        "correct": "Subscript"
+      },
+      {
+        "question": "انتخاب کدام گزینه در منوی View سبب نمایش خطوط شبکه در صفحه می شود؟",
+        "selected": "Thumbnails",
+        "correct": "Gridlines"
+      },
+      {
+        "question": "برای توپر یا ضخیم کردن ،قلم کدام کلید میانبر مناسب است؟",
+        "selected": "Ctrl + B",
+        "correct": "Ctrl + B"
+      },
+      {
+        "question": "با نگه داشتن کدام کلید و دابل کلیک کردن در خانه خالی کل جدول انتخاب می شود؟",
+        "selected": "Alt",
+        "correct": "Alt"
+      },
+      {
+        "question": "جهت تعیین فاصله ی بین خطوط به صورت دقیق با یک عدد از کدام گزینه استفاده می شود؟",
+        "selected": "Exactly",
+        "correct": "Exactly"
+      },
+      {
+        "question": "کدام ابزار برای علامت گذاری پاراگرافها به صورت خودکار استفاده میشود؟",
+        "selected": "Bullets",
+        "correct": "Bullets"
+      },
+      {
+        "question": "برای تغییر رنگ پس زمینه ی خانه های جدول از کدام گزینه استفاده میشود؟",
+        "selected": "Shading",
+        "correct": "Shading"
+      },
+      {
+        "question": "کدام کلید برای لغو عملیات کاربرد دارد؟",
+        "selected": "Esc",
+        "correct": "Esc"
+      },
+      {
+        "question": "کدام گزینه یک سطر به بالای سطر انتخاب شده اضافه می کند",
+        "selected": "Insert Column to the Right",
+        "correct": "Insert Rows Above"
+      },
+      {
+        "question": "با فشردن کدام دکمه مکان نما به انتهای سطر منتقل میشود؟",
+        "selected": "End",
+        "correct": "End"
+      },
+      {
+        "question": "با استفاده از کدام گزینه میتوان برای یک Symbol کلید میانبر ایجاد کرد؟",
+        "selected": "Insert",
+        "correct": "Shortcut Key"
+      },
+      {
+        "question": "برای تراز کردن متن از دو طرف کدام گزینه کاربرد دارد؟",
+        "selected": "Justify",
+        "correct": "Justify"
+      }
+    ],
+    "date": "2026-12-26T15:43:01.587Z"
   }
 ]
