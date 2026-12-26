@@ -1658,5 +1658,88 @@
       }
     ],
     "date": "2026-12-26T13:34:19.705Z"
+  },
+  {
+    "name": "محمدرضا ابراهیمی",
+    "nationalId": "4312325626",
+    "exam": "dip_graphics",
+    "score": 5,
+    "total": 14,
+    "percent": 36,
+    "wrong": 9,
+    "unanswered": 0,
+    "answers": [
+      {
+        "question": "با فعال بودن کدام گزینه، انتخاب جدید به انتخاب قبلی می‌چسبد (اضافه می‌شود)؟",
+        "selected": "New Selection",
+        "correct": "Add To Selection"
+      },
+      {
+        "question": "برای چیدن رنگ تصویر و انتخاب آن به‌عنوان رنگ پیش‌فرض از کدام ابزار استفاده می‌شود؟",
+        "selected": "Color Picker",
+        "correct": "Eyedropper Tool"
+      },
+      {
+        "question": "برای حذف قسمت انتخاب‌شده از منوی Edit کدام گزینه را باید انتخاب کرد؟",
+        "selected": "Delete Layer",
+        "correct": "Clear"
+      },
+      {
+        "question": "انتخاب کدام گزینه باعث می‌شود محتویات لایه قفل شده و نتوان لایه را جابه‌جا کرد؟",
+        "selected": "Lock All",
+        "correct": "Lock Position"
+      },
+      {
+        "question": "از کدام گزینه برای انتخاب پیکسل‌ها و رنگ‌های مشابه با قسمت انتخاب‌شده استفاده می‌شود؟",
+        "selected": "Feather",
+        "correct": "Similar"
+      },
+      {
+        "question": "به فضای خارجی که امکان نصب آگهی در آن باشد چه می‌گویند؟",
+        "selected": "همه موارد",
+        "correct": "همه موارد"
+      },
+      {
+        "question": "در نرم‌افزار کورل در کدام حالت تصویر برداری‌شده فقط به‌صورت بزرگ نمایش داده می‌شود؟",
+        "selected": "Large Preview",
+        "correct": "Large Preview"
+      },
+      {
+        "question": "در نرم‌افزار کورل با استفاده از کدام ابزار می‌توان عمل تغییر شکل یک شئ را انجام داد؟",
+        "selected": "Shape Tool",
+        "correct": "Shape Tool"
+      },
+      {
+        "question": "به مجموعه‌ی اطلاعات درباره‌ی محصولات شرکت که به‌صورت کاتالوگ است چه می‌گویند؟",
+        "selected": "آرم",
+        "correct": "بروشور"
+      },
+      {
+        "question": "با استفاده از کدام ابزار می‌توان یک حاشیه‌ی تورفته و ضربه‌خورده ایجاد کرد؟",
+        "selected": "Stroke",
+        "correct": "Stroke"
+      },
+      {
+        "question": "در کدام نوع اسکنر برگه‌ای که اسکن می‌شود روی نوار حرکت کرده و نوار حسگر نوری بی‌حرکت است؟",
+        "selected": "اسکنرهای دستی",
+        "correct": "اسکنرهای برگه‌خور"
+      },
+      {
+        "question": "در پنجره‌ی Gallery Filter کدام دسته فیلترهای هنری هستند و کار شبیه‌سازی نقاشی را انجام می‌دهند؟",
+        "selected": "Distort",
+        "correct": "Artistic"
+      },
+      {
+        "question": "برای استوانه‌ای کردن تصویر در کورل از کدام گزینه استفاده می‌شود؟",
+        "selected": "Cylinder",
+        "correct": "Cylinder"
+      },
+      {
+        "question": "در هنگام کار با ابزارهای انتخاب، فعال کردن کدام گزینه سبب می‌شود انتخاب‌های جدید از محدوده انتخاب‌های قبلی کم شود؟",
+        "selected": "Intersect With Selection",
+        "correct": "Subtract from Selection"
+      }
+    ],
+    "date": "2026-12-26T14:38:04.329Z"
   }
 ]
