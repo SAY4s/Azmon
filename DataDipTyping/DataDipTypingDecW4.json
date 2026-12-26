@@ -10373,5 +10373,88 @@
       }
     ],
     "date": "2026-12-26T19:55:03.840Z"
+  },
+  {
+    "name": "سیدرضا حسینی",
+    "nationalId": "4324440387",
+    "exam": "dip_typing",
+    "score": 8,
+    "total": 14,
+    "percent": 57,
+    "wrong": 6,
+    "unanswered": 0,
+    "answers": [
+      {
+        "question": "اگر زیر واژه ای که به لاتین نوشته شده است، خط موج دار قرمز کشیده شود به چه معناست؟",
+        "selected": "غلط دستوری دارد",
+        "correct": "غلط املایی دارد"
+      },
+      {
+        "question": "با کلیک بر روی کدام گزینه متن در بالا و سمت راست خانه در جدول قرار میگیرد؟",
+        "selected": "Align Top Right",
+        "correct": "Align Top Right"
+      },
+      {
+        "question": "با فشردن کدام کلیدها می توان به اولین صفحه فایل یا سند رفت؟",
+        "selected": "Home",
+        "correct": "Ctrl + Home"
+      },
+      {
+        "question": "با انتخاب کدام گزینه تمام حروف لاتین به صورت کوچک نمایش داده میشود؟",
+        "selected": "Lowercase",
+        "correct": "Lowercase"
+      },
+      {
+        "question": "کدام سبک زیر جز تقسیم بندی Style در Word به حساب می آید؟",
+        "selected": "گزینه 1 و 2 (Heading و Title)",
+        "correct": "گزینه 1 و 2 (Heading و Title)"
+      },
+      {
+        "question": "کدام دستور در Run برای اجرای برنامه ی ماشین حساب استفاده میشود؟",
+        "selected": "Calculator",
+        "correct": "Calc"
+      },
+      {
+        "question": "با استفاده از کدام گزینه می توان یک صفحه ی جدید با طرح خاص ایجاد کرد ؟",
+        "selected": "Cover Page",
+        "correct": "Cover Page"
+      },
+      {
+        "question": "برای هم ارتفاع کردن ستونهای انتخاب شده جدول از کدام گزینه استفاده میشود؟",
+        "selected": "Distribute Columns",
+        "correct": "Distribute Columns"
+      },
+      {
+        "question": "بعد از رسم جدول کدام زبانه ها به Ribbon اضافه میشوند؟",
+        "selected": "Layout -- Design",
+        "correct": "Layout -- Design"
+      },
+      {
+        "question": "کدام فرمان برای رفتن به سطر یا صفحه ای دیگر از یک سند استفاده می شود",
+        "selected": "Go To",
+        "correct": "Go To"
+      },
+      {
+        "question": "کدام گزینه سبب میشود تا یک خانه به جدول اضافه شود و بقیه ی خانه ها به پایین حرکت کنند؟",
+        "selected": "Shift Cells Left",
+        "correct": "Shift Cells Down"
+      },
+      {
+        "question": "برای رمزگذاری فایل در هنگام ذخیره سازی کدام گزینه باید انتخاب شود؟",
+        "selected": "Security Options",
+        "correct": "General Option"
+      },
+      {
+        "question": "برای درج یک نمودار یا Chart از کدام منو استفاده میکنیم؟",
+        "selected": "Insert",
+        "correct": "Insert"
+      },
+      {
+        "question": "کلید میان بر گزینه ی Word Count کدام مورد است؟",
+        "selected": "F7",
+        "correct": "Ctrl + Shift + G"
+      }
+    ],
+    "date": "2026-12-26T22:07:26.169Z"
   }
 ]
