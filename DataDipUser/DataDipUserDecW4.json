@@ -8049,5 +8049,88 @@
       }
     ],
     "date": "2026-12-26T14:48:25.412Z"
+  },
+  {
+    "name": "رضا عسگری",
+    "nationalId": "5909985647",
+    "exam": "dip_user",
+    "score": 7,
+    "total": 14,
+    "percent": 50,
+    "wrong": 7,
+    "unanswered": 0,
+    "answers": [
+      {
+        "question": "کلید میان بر گزینه copy کدام گزینه است؟",
+        "selected": "Ctrl+V",
+        "correct": "Ctrl+C"
+      },
+      {
+        "question": "کدام یک از پسوندهای زیر جهت فایل های اجرایی می باشد؟",
+        "selected": ".exe",
+        "correct": ".exe"
+      },
+      {
+        "question": "کدام کلید میان بر برای دوباره باز شدن سایت مورد استفاده قرار می گیرد؟",
+        "selected": "F5",
+        "correct": "F5"
+      },
+      {
+        "question": "مسیر پوشه جاری در کدام نوار در پنجره ها نمایش داده میشود؟",
+        "selected": "Address Bar",
+        "correct": "Address Bar"
+      },
+      {
+        "question": "در ویروس یاب ها، کدام گزینه سبب میشود که عمل بروزرسانی انجام شود؟",
+        "selected": "Update",
+        "correct": "Update"
+      },
+      {
+        "question": "در برنامه Notepad کدام منو برای انجام کارهای ویرایشی برروی متن می باشد؟",
+        "selected": "Format",
+        "correct": "Edit"
+      },
+      {
+        "question": "کدام گزینه جهت تنظیم محافظ صفحه نمایش کاربرد دارد؟",
+        "selected": "Desktop Background",
+        "correct": "Screen Saver"
+      },
+      {
+        "question": "کدام سوئیچ در فرمان Dir ،باعث نمایش اطلاعات به صورت صفحه به صفحه میشود؟",
+        "selected": "/p",
+        "correct": "/p"
+      },
+      {
+        "question": "مهمترین و اصلی ترین آیکن ویندوز که برای نمایش و مدیریت همه فایلها، پوشه ها و... استفاده میشود، چیست؟",
+        "selected": "Control Panel",
+        "correct": "Computer"
+      },
+      {
+        "question": "کدام قسمت منوی شروع جهت کمک گرفتن از ویندوز و شناختن قسمت های مختلف آن کاربرد دارد؟",
+        "selected": "Help& support",
+        "correct": "Help& support"
+      },
+      {
+        "question": "کدام دسته از نرم افزارها برای بهینه شدن نرم افزارهای دیگر مورد استفاده قرار می گیرند؟",
+        "selected": "نرم افزارهای کمکی",
+        "correct": "نرم افزارهای کمکی"
+      },
+      {
+        "question": "جهت پاکسازی دیسک و حذف فایل های اضافی و موقت از کدام گزینه استفاده می شود؟",
+        "selected": "Check disk",
+        "correct": "Disk cleanup"
+      },
+      {
+        "question": "زمانی که اطلاعات پنجره بیشتر از یک صفحه باشد با استفاده از کدام نوار می توان اطلاعات درون پنجره را دید؟",
+        "selected": "Address Bar",
+        "correct": "Scroll Bar"
+      },
+      {
+        "question": "کلید میان بر جهت تغییر نام آیکن ها کدام گزینه می باشد؟",
+        "selected": "F1",
+        "correct": "F2"
+      }
+    ],
+    "date": "2026-12-26T14:51:43.437Z"
   }
 ]
