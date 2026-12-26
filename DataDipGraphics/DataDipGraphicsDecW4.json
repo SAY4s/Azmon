@@ -1409,5 +1409,88 @@
       }
     ],
     "date": "2026-12-25T19:56:33.252Z"
+  },
+  {
+    "name": "بهنام خلیلی",
+    "nationalId": "4321500141",
+    "exam": "dip_graphics",
+    "score": 0,
+    "total": 14,
+    "percent": 0,
+    "wrong": 0,
+    "unanswered": 14,
+    "answers": [
+      {
+        "question": "در نرم‌افزار کورل کدام گزینه عمل تبدیل تصویر پیکسلی به برداری را سریع انجام می‌دهد؟",
+        "selected": null,
+        "correct": "Quick Trace"
+      },
+      {
+        "question": "برای انتخاب همه‌ی تصویر از کدام کلید میان‌بر استفاده می‌شود؟",
+        "selected": null,
+        "correct": "Ctrl + A"
+      },
+      {
+        "question": "به طرح ایجاد شده روی نشانه چه می‌گویند؟",
+        "selected": null,
+        "correct": "آرم"
+      },
+      {
+        "question": "تعریف تیتر چیست؟",
+        "selected": null,
+        "correct": "هدایت‌کننده یا نشان‌دهنده‌ی ادامه‌ی مطلب ارائه‌شده در مجله یا کتاب"
+      },
+      {
+        "question": "برای ذخیره‌سازی مجدد فایل‌ها از کدام گزینه استفاده می‌شود؟",
+        "selected": null,
+        "correct": "Save As"
+      },
+      {
+        "question": "با استفاده از کدام گزینه می‌توان انتخاب‌های ذخیره‌شده را بازگرداند؟",
+        "selected": null,
+        "correct": "Load Selection"
+      },
+      {
+        "question": "در پنجره‌ی Layer Style کدام زبانه جهت ایجاد برجستگی بیرونی است؟",
+        "selected": null,
+        "correct": "Outer Glow"
+      },
+      {
+        "question": "کدام ابزار به ابزار ترمیم معروف است؟",
+        "selected": null,
+        "correct": "Healing Brush"
+      },
+      {
+        "question": "با استفاده از کدام ابزار می‌توان یک سطر از پیکسل‌ها را انتخاب کرد؟",
+        "selected": null,
+        "correct": "Single Row Marquee Tool"
+      },
+      {
+        "question": "به مجموعه‌ی اطلاعات درباره‌ی محصولات شرکت که به‌صورت کاتالوگ است چه می‌گویند؟",
+        "selected": null,
+        "correct": "بروشور"
+      },
+      {
+        "question": "انتخاب کدام گزینه باعث می‌شود محتویات لایه قفل شده و نتوان لایه را جابه‌جا کرد؟",
+        "selected": null,
+        "correct": "Lock Position"
+      },
+      {
+        "question": "به میزان روشنایی دو نقطه‌ی مختلف نسبت به هم در تصویر چه می‌گویند؟",
+        "selected": null,
+        "correct": "کنتراست"
+      },
+      {
+        "question": "برای کپی کردن قسمت انتخاب‌شده در هنگام استفاده از ابزار Move کدام کلید را باید نگه داشت؟",
+        "selected": null,
+        "correct": "Alt"
+      },
+      {
+        "question": "برای رسم شکل مارپیچ کدام ابزار استفاده می‌شود؟",
+        "selected": null,
+        "correct": "Spiral"
+      }
+    ],
+    "date": "2026-12-26T10:40:53.421Z"
   }
 ]
