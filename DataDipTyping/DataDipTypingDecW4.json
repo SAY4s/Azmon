@@ -10041,5 +10041,88 @@
       }
     ],
     "date": "2026-12-26T17:25:47.383Z"
+  },
+  {
+    "name": "زهرا غیاثوند",
+    "nationalId": "4324541124",
+    "exam": "dip_typing",
+    "score": 3,
+    "total": 14,
+    "percent": 21,
+    "wrong": 11,
+    "unanswered": 0,
+    "answers": [
+      {
+        "question": "کدام ابزار سبب پاک شدن فرمت انتخاب شده برای متن میشود؟",
+        "selected": "Normal Style",
+        "correct": "Clear Formating"
+      },
+      {
+        "question": "با انتخاب کدام گزینه می توان برای صفحه ی اول سرصفحه یا پاصفحه متفاوت ایجاد کرد؟",
+        "selected": "Header from Top",
+        "correct": "Different First Page"
+      },
+      {
+        "question": "برای درج یا افزودن یک یا چند سلول به سلولهای جدول از کدام گزینه استفاده می شود؟",
+        "selected": "Split Cells",
+        "correct": "Insert Cells"
+      },
+      {
+        "question": "کلید میان برای چاپ سند کدام گزینه است؟",
+        "selected": "Ctrl + O",
+        "correct": "Ctrl + P"
+      },
+      {
+        "question": "کدام گزینه جهت چرخش اشکال کاربرد دارد؟",
+        "selected": "Rotate",
+        "correct": "Rotate"
+      },
+      {
+        "question": "کدام گزینه برای ایجاد سبکهای عنوان استفاده می شود ؟",
+        "selected": "Heading",
+        "correct": "Title"
+      },
+      {
+        "question": "جهت تعیین فاصله ی بین خطوط به صورت دقیق با یک عدد از کدام گزینه استفاده می شود؟",
+        "selected": "Single",
+        "correct": "Exactly"
+      },
+      {
+        "question": "برای اصلاح گرامر و املاء از کدام گزینه استفاده میشود؟",
+        "selected": "Language",
+        "correct": "Spelling & Grammar"
+      },
+      {
+        "question": "برای ایجاد سرصفحه و پاصفحه ی مشترک برای تمام صفحه های سند کدام گزینه مناسب است؟",
+        "selected": "Header & Footer",
+        "correct": "Header & Footer"
+      },
+      {
+        "question": "برای حذف حروف قبل مکان نما از کدام گزینه استفاده میشود؟",
+        "selected": "Delete",
+        "correct": "Backspace"
+      },
+      {
+        "question": "برای تنظیم تضاد رنگ تصویر از کدام ابزار استفاده میشود؟",
+        "selected": "Brightness",
+        "correct": "Contrast"
+      },
+      {
+        "question": "اگر زیر واژه ای که به لاتین نوشته شده است، خط موج دار قرمز کشیده شود به چه معناست؟",
+        "selected": "غلط املایی دارد",
+        "correct": "غلط املایی دارد"
+      },
+      {
+        "question": "برای رمزگذاری فایل در هنگام ذخیره سازی کدام گزینه باید انتخاب شود؟",
+        "selected": "Security Options",
+        "correct": "General Option"
+      },
+      {
+        "question": "کلید میان بر جهت وسط چین کردن پاراگراف کدام گزینه است؟",
+        "selected": "Ctrl+L",
+        "correct": "Ctrl+E"
+      }
+    ],
+    "date": "2026-12-26T17:40:17.966Z"
   }
 ]
