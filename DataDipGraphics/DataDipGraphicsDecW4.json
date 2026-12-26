@@ -1741,5 +1741,88 @@
       }
     ],
     "date": "2026-12-26T14:38:04.329Z"
+  },
+  {
+    "name": "مریم فغانی",
+    "nationalId": "4324045828",
+    "exam": "dip_graphics",
+    "score": 13,
+    "total": 14,
+    "percent": 93,
+    "wrong": 1,
+    "unanswered": 0,
+    "answers": [
+      {
+        "question": "برای تعیین اندازه‌ی بین دو نقطه و نمایش آن روی صفحه در کورل از کدام گزینه استفاده می‌شود؟",
+        "selected": "Dimension Tool",
+        "correct": "Dimension Tool"
+      },
+      {
+        "question": "با فشردن کدام کلید نوار منو در یک پنجره نمایش داده می‌شود؟",
+        "selected": "Alt",
+        "correct": "Alt"
+      },
+      {
+        "question": "تصاویر سیاه و سفید به‌طور خودکار در نرم‌افزار فتوشاپ با کدام مد رنگ تعریف می‌شوند؟",
+        "selected": "RGB",
+        "correct": "Grayscale"
+      },
+      {
+        "question": "ابزار Interactive Blend Tool در نرم‌افزار کورل برای چه کاری استفاده می‌شود؟",
+        "selected": "برای مخلوط کردن دو شی",
+        "correct": "برای مخلوط کردن دو شی"
+      },
+      {
+        "question": "برای اجرای آخرین فیلتر اعمال‌شده از کدام کلید میان‌بر استفاده می‌شود؟",
+        "selected": "Ctrl + F",
+        "correct": "Ctrl + F"
+      },
+      {
+        "question": "با استفاده از کدام گزینه می‌توان میزان شفافیت قسمت محافظت‌شده در برش را تعیین کرد؟",
+        "selected": "Opacity",
+        "correct": "Opacity"
+      },
+      {
+        "question": "کدام ابزار برای حرکت دادن و جابه‌جا کردن قسمت انتخاب‌شده می‌باشد؟",
+        "selected": "Move Tool",
+        "correct": "Move Tool"
+      },
+      {
+        "question": "در جلوه‌ی ویژه‌ی Bevel And Emboss با انتخاب کدام حالت، برجستگی‌ها پرداخت سخت و خشن پیدا خواهند کرد؟",
+        "selected": "Chisel Hard",
+        "correct": "Chisel Hard"
+      },
+      {
+        "question": "کدام ابزار باعث تیره‌تر شدن تصویر می‌شود؟",
+        "selected": "Burn",
+        "correct": "Burn"
+      },
+      {
+        "question": "تعریف تیتر چیست؟",
+        "selected": "هدایت‌کننده یا نشان‌دهنده‌ی ادامه‌ی مطلب ارائه‌شده در مجله یا کتاب",
+        "correct": "هدایت‌کننده یا نشان‌دهنده‌ی ادامه‌ی مطلب ارائه‌شده در مجله یا کتاب"
+      },
+      {
+        "question": "ابعاد مجله و نشریه معمولاً در چه اندازه‌ای هستند؟",
+        "selected": "رحلی",
+        "correct": "رحلی"
+      },
+      {
+        "question": "برای ایجاد سایه‌ی بیرونی بر روی لایه از کدام گزینه استفاده می‌شود؟",
+        "selected": "Drop Shadow",
+        "correct": "Drop Shadow"
+      },
+      {
+        "question": "در ابزار تایپ متن، کدام گزینه برای تعیین مقیاس بزرگ و کوچک شدن عمودی متن کاربرد دارد؟",
+        "selected": "Vertically Scale",
+        "correct": "Vertically Scale"
+      },
+      {
+        "question": "برای چیدن رنگ تصویر و انتخاب آن به‌عنوان رنگ پیش‌فرض از کدام ابزار استفاده می‌شود؟",
+        "selected": "Eyedropper Tool",
+        "correct": "Eyedropper Tool"
+      }
+    ],
+    "date": "2026-12-26T17:06:44.689Z"
   }
 ]
