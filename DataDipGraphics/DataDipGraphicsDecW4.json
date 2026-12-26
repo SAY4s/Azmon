@@ -1575,5 +1575,88 @@
       }
     ],
     "date": "2026-12-26T10:49:59.778Z"
+  },
+  {
+    "name": "محمدرضا ابراهیمی",
+    "nationalId": "4312325626",
+    "exam": "dip_graphics",
+    "score": 7,
+    "total": 14,
+    "percent": 50,
+    "wrong": 7,
+    "unanswered": 0,
+    "answers": [
+      {
+        "question": "با کدام گزینه می‌توان رنگ‌های پیکسل تصویر را در کورل برعکس کرد؟",
+        "selected": "Invert",
+        "correct": "Invert"
+      },
+      {
+        "question": "برای تبدیل اشکال توپر به گرافیک از کدام گزینه می‌توان استفاده کرد؟",
+        "selected": "Rasterize",
+        "correct": "Fill Content"
+      },
+      {
+        "question": "حداقل اندازه‌ی کارت گرافیک مورد نیاز برای کارهای گرافیکی چقدر می‌باشد؟",
+        "selected": "512 مگابایت",
+        "correct": "512 مگابایت"
+      },
+      {
+        "question": "دسته‌بندی پالت‌ها برای انجام کارهای مختلف چه نام دارد؟",
+        "selected": "Workspace",
+        "correct": "Workspace"
+      },
+      {
+        "question": "ابعاد مجله و نشریه معمولاً در چه اندازه‌ای هستند؟",
+        "selected": "وزیری",
+        "correct": "رحلی"
+      },
+      {
+        "question": "به جلدهای کتابی که از انواع مقواهای نازک مانند گلاسه است چه می‌گویند؟",
+        "selected": "گالینگور",
+        "correct": "شومیز"
+      },
+      {
+        "question": "با استفاده از کدام ابزار می‌توان یک سطر از پیکسل‌ها را انتخاب کرد؟",
+        "selected": "Single Row Marquee Tool",
+        "correct": "Single Row Marquee Tool"
+      },
+      {
+        "question": "انتخاب کدام گزینه باعث می‌شود محتویات لایه قفل شده و نتوان لایه را جابه‌جا کرد؟",
+        "selected": "Lock All",
+        "correct": "Lock Position"
+      },
+      {
+        "question": "برای انتخاب همه‌ی تصویر از کدام کلید میان‌بر استفاده می‌شود؟",
+        "selected": "Ctrl + A",
+        "correct": "Ctrl + A"
+      },
+      {
+        "question": "پنجره‌ی جلوه‌های ویژه لایه چه نام دارد؟",
+        "selected": "Layer Style",
+        "correct": "Layer Style"
+      },
+      {
+        "question": "برنامه فتوشاپ با کدام نمونه‌های رنگی سازگاری دارد؟",
+        "selected": "همه موارد",
+        "correct": "همه موارد"
+      },
+      {
+        "question": "برای رسم شکل مارپیچ کدام ابزار استفاده می‌شود؟",
+        "selected": "Curve",
+        "correct": "Spiral"
+      },
+      {
+        "question": "برای ترسیم بیضی از کدام ابزار می‌توان استفاده کرد؟",
+        "selected": "Polygon",
+        "correct": "Ellipse"
+      },
+      {
+        "question": "برای بازگرداندن آخرین انتخاب‌های خارج‌شده از حالت انتخاب، کدام دستور کاربرد دارد؟",
+        "selected": "Load Selection",
+        "correct": "Reselect"
+      }
+    ],
+    "date": "2026-12-26T13:34:19.705Z"
   }
 ]
