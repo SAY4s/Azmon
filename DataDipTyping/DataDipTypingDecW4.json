@@ -7883,5 +7883,88 @@
       }
     ],
     "date": "2026-12-25T18:35:20.851Z"
+  },
+  {
+    "name": "علی باقری",
+    "nationalId": "1534088830",
+    "exam": "dip_typing",
+    "score": 3,
+    "total": 14,
+    "percent": 21,
+    "wrong": 11,
+    "unanswered": 0,
+    "answers": [
+      {
+        "question": "کدام دستور برای تقسیم کردن یک سلول به چند سلول مناسب است؟",
+        "selected": "دستور Split Cells",
+        "correct": "دستور Split Cells"
+      },
+      {
+        "question": "سبک1 Heading برای ................مورد استفاده قرار می گیرد.",
+        "selected": "عنوان ابتدای متن",
+        "correct": "عنوان ابتدای متن"
+      },
+      {
+        "question": "کلید میانبر جهت زیر خط دار کردن متن کدام گزینه است؟",
+        "selected": "Ctrl + I",
+        "correct": "Ctrl + U"
+      },
+      {
+        "question": "کلید میان بر گزینه ی Word Count کدام مورد است؟",
+        "selected": "Ctrl + F",
+        "correct": "Ctrl + Shift + G"
+      },
+      {
+        "question": "برای رنگ کردن داخل یک شکل از کدام گزینه ی زبانه Drawing Tools استفاده میشود؟",
+        "selected": "Text Fill",
+        "correct": "Shape Fill"
+      },
+      {
+        "question": "کلید میانبر جهت اریب یا کج کردن متن کدام گزینه است؟",
+        "selected": "Ctrl + E",
+        "correct": "Ctrl + I"
+      },
+      {
+        "question": "اگر بخواهیم کاغذ چاپ به صورت افقی و خوابیده باشد کدام گزینه باید در نظر گرفته شود؟",
+        "selected": "Landscape",
+        "correct": "Landscape"
+      },
+      {
+        "question": "کدام گزینه از کاربردهای Tab نمیباشد؟",
+        "selected": "تنظیم نقطه چین",
+        "correct": "شماره بندی"
+      },
+      {
+        "question": "برای درج یا افزودن یک یا چند سلول به سلولهای جدول از کدام گزینه استفاده می شود؟",
+        "selected": "Split Cells",
+        "correct": "Insert Cells"
+      },
+      {
+        "question": "در صورتی که بخواهیم فاصله بین سطرهای یک پاراگراف را سه برابر کنیم،کدام گزینه را از Line Spacing انتخاب میکنیم؟",
+        "selected": "At least",
+        "correct": "Multiple"
+      },
+      {
+        "question": "با انتخاب کدام گزینه از قسمت Section Breaks ، بخش جدید در صفحه های فرد تولید میشود؟",
+        "selected": "Even Page",
+        "correct": "Odd Page"
+      },
+      {
+        "question": "برای ایجاد شیرازه جهت سیمی یا صحافی کردن صفحات باید ......... را تنظیم کنیم",
+        "selected": "Padding",
+        "correct": "Gutter"
+      },
+      {
+        "question": "کدام گزینه سبب پیش فرض word است؟",
+        "selected": "Subtitle",
+        "correct": "Normal"
+      },
+      {
+        "question": "کدام گزینه باعث به وجود آمدن خطوط جدا کننده در بین متن های چند ستونی میشود؟",
+        "selected": "Column Break",
+        "correct": "Line Between"
+      }
+    ],
+    "date": "2026-12-26T07:58:22.958Z"
   }
 ]
