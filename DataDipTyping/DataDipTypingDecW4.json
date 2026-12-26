@@ -8215,5 +8215,88 @@
       }
     ],
     "date": "2026-12-26T08:51:15.329Z"
+  },
+  {
+    "name": "رویا کشاورز",
+    "nationalId": "4310013317",
+    "exam": "dip_typing",
+    "score": 13,
+    "total": 14,
+    "percent": 93,
+    "wrong": 1,
+    "unanswered": 0,
+    "answers": [
+      {
+        "question": "با فشردن کدام دکمه میتوان به ابتدای سطر جاری منتقل شد؟",
+        "selected": "Home",
+        "correct": "Home"
+      },
+      {
+        "question": "کدام گزینه جهت درج یا ایجاد یک صفحه خالی کاربرد دارد؟",
+        "selected": "Blank Page",
+        "correct": "Blank Page"
+      },
+      {
+        "question": "برای جایگزینی یکی از موارد یافت شده در سند کدام گزینه مناسب است؟",
+        "selected": "Find Next",
+        "correct": "Replace"
+      },
+      {
+        "question": "کلید میان بر گزینه ی Spelling & Grammar کدام گزینه است؟",
+        "selected": "F7",
+        "correct": "F7"
+      },
+      {
+        "question": "کدام کلید مکان نما را به صفحه قبل یا صفحات بالایی منتقل میکند؟",
+        "selected": "Page Up",
+        "correct": "Page Up"
+      },
+      {
+        "question": "در صورتی که بخواهیم فاصله بین سطرهای یک پاراگراف را سه برابر کنیم،کدام گزینه را از Line Spacing انتخاب میکنیم؟",
+        "selected": "Multiple",
+        "correct": "Multiple"
+      },
+      {
+        "question": "کدام گزینه سبب میشود متن به صورت کج و مورب نمایش داده شود؟",
+        "selected": "Italic",
+        "correct": "Italic"
+      },
+      {
+        "question": "برای تنظیم تضاد رنگ تصویر از کدام ابزار استفاده میشود؟",
+        "selected": "Contrast",
+        "correct": "Contrast"
+      },
+      {
+        "question": "برای شماره گذاری صفحه ها در زبانه Insert از کدام ابزار استفاده می شود؟",
+        "selected": "Page Number",
+        "correct": "Page Number"
+      },
+      {
+        "question": "کدام گزینه یک ستون در سمت چپ ستون جاری اضافه میکند؟",
+        "selected": "Insert Column to the Left",
+        "correct": "Insert Column to the Left"
+      },
+      {
+        "question": "با کلیک بر روی کدام ابزار متن به صورت اندیس بالا نوشته میشود؟",
+        "selected": "Superscript",
+        "correct": "Superscript"
+      },
+      {
+        "question": "کلید میان بر جهت وسط چین کردن پاراگراف کدام گزینه است؟",
+        "selected": "Ctrl+E",
+        "correct": "Ctrl+E"
+      },
+      {
+        "question": "با کلیک بر روی کدام گزینه متن در بالا و سمت راست خانه در جدول قرار میگیرد؟",
+        "selected": "Align Top Right",
+        "correct": "Align Top Right"
+      },
+      {
+        "question": "کلید میانبر پنجره ی Font جهت تنظیمات قالب بندی کدام گزینه است؟",
+        "selected": "Ctrl + D",
+        "correct": "Ctrl + D"
+      }
+    ],
+    "date": "2026-12-26T10:18:08.675Z"
   }
 ]
