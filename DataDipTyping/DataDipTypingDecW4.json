@@ -10788,5 +10788,88 @@
       }
     ],
     "date": "2026-12-27T08:24:47.702Z"
+  },
+  {
+    "name": "فاطمه اسدی",
+    "nationalId": "4310409814",
+    "exam": "dip_typing",
+    "score": 0,
+    "total": 14,
+    "percent": 0,
+    "wrong": 0,
+    "unanswered": 14,
+    "answers": [
+      {
+        "question": "کدام گزینه یک سطر به بالای سطر انتخاب شده اضافه می کند",
+        "selected": null,
+        "correct": "Insert Rows Above"
+      },
+      {
+        "question": "با استفاده از کدام گزینه میتوان اشکال را گروه بندی کرد؟",
+        "selected": null,
+        "correct": "Group"
+      },
+      {
+        "question": "در کدام نما می توان شکستگی صفحه را مشاهده کرد؟",
+        "selected": null,
+        "correct": "Print Layout"
+      },
+      {
+        "question": "با انتخاب کدام گزینه متن در وسط و چپ خانه جدول قرار می گیرد؟",
+        "selected": null,
+        "correct": "Align Center Left"
+      },
+      {
+        "question": "کدام گزینه سبب میشود متن به صورت کج و مورب نمایش داده شود؟",
+        "selected": null,
+        "correct": "Italic"
+      },
+      {
+        "question": "کاربرد گزینه ی Check Grammar در پنجره ی Spelling & Grammar چیست؟",
+        "selected": null,
+        "correct": "چک کردن لغتها از نظر غلط دستوری"
+      },
+      {
+        "question": "بهترین تعریف برای ادغام پستی چیست؟",
+        "selected": null,
+        "correct": "ادغام کردن دو سند و تبدیل به یک سند"
+      },
+      {
+        "question": "از کدام حالت نمایش برای طراحی صفحه وب در محیط Word استفاده میشود؟",
+        "selected": null,
+        "correct": "Web Layout"
+      },
+      {
+        "question": "برای ایجاد شیرازه جهت سیمی یا صحافی کردن صفحات باید ......... را تنظیم کنیم",
+        "selected": null,
+        "correct": "Gutter"
+      },
+      {
+        "question": "کدام گزینه سبب بیشینه شدن پنجره ها میگردد؟",
+        "selected": null,
+        "correct": "Maximize"
+      },
+      {
+        "question": "کدام دستور ستونها را حذف می کند؟",
+        "selected": null,
+        "correct": "Delete Columns"
+      },
+      {
+        "question": "برای ذخیره ی یک فایل به صورت الگو کدام گزینه را باید از قسمت Save as Type انتخاب کنیم؟",
+        "selected": null,
+        "correct": "Word Template"
+      },
+      {
+        "question": "برای اعمال تورفتگی به سطرهای دوم به بعد یک پاراگراف کدام گزینه مناسب است؟",
+        "selected": null,
+        "correct": "Hanging Indent"
+      },
+      {
+        "question": "برای جایگزینی یکی از موارد یافت شده در سند کدام گزینه مناسب است؟",
+        "selected": null,
+        "correct": "Replace"
+      }
+    ],
+    "date": "2026-12-27T08:25:46.893Z"
   }
 ]
