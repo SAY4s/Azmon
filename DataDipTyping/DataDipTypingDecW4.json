@@ -10954,5 +10954,88 @@
       }
     ],
     "date": "2026-12-27T09:00:54.947Z"
+  },
+  {
+    "name": "بهنام خلیلی",
+    "nationalId": "4321500141",
+    "exam": "dip_typing",
+    "score": 14,
+    "total": 14,
+    "percent": 100,
+    "wrong": 0,
+    "unanswered": 0,
+    "answers": [
+      {
+        "question": "اگر بخواهیم هنگام طراحی ،شکل دایره رسم ،کنیم کدام کلید را باید نگه داریم؟",
+        "selected": "Shift",
+        "correct": "Shift"
+      },
+      {
+        "question": "نوع خط چین تب در کدام قسمت مشخص میشود؟",
+        "selected": "Leader",
+        "correct": "Leader"
+      },
+      {
+        "question": "برای چپ چین کردن پاراگراف از کدام ابزار می توان استفاده کرد؟",
+        "selected": "Align Left",
+        "correct": "Align Left"
+      },
+      {
+        "question": "برای تعیین فاصله ی معمولی بین خطوط از کدام گزینه استفاده میشود؟",
+        "selected": "Single",
+        "correct": "Single"
+      },
+      {
+        "question": "برای تنظیم تورفتگی در word میتوان ..............",
+        "selected": "همه موارد",
+        "correct": "همه موارد"
+      },
+      {
+        "question": "کدام مورد برای تبدیل جدول به متن و برعکس میباشد؟",
+        "selected": "Convert to text",
+        "correct": "Convert to text"
+      },
+      {
+        "question": "کلید میان بر گزینه ی Spelling & Grammar کدام گزینه است؟",
+        "selected": "F7",
+        "correct": "F7"
+      },
+      {
+        "question": "برای ذخیره ی یک فایل به صورت الگو کدام گزینه را باید از قسمت Save as Type انتخاب کنیم؟",
+        "selected": "Word Template",
+        "correct": "Word Template"
+      },
+      {
+        "question": "انتخاب کدام گزینه سبب ضخیم شدن متن میشود؟",
+        "selected": "Bold",
+        "correct": "Bold"
+      },
+      {
+        "question": "کدام یک از Ribbonهای زیر برای درج گزینه ها در Word استفاده می شود؟",
+        "selected": "Insert",
+        "correct": "Insert"
+      },
+      {
+        "question": "برای ایجاد شیرازه جهت سیمی یا صحافی کردن صفحات باید ......... را تنظیم کنیم",
+        "selected": "Gutter",
+        "correct": "Gutter"
+      },
+      {
+        "question": "برای لغو آخرین عمل از کدام فرمان استفاده میکنیم؟",
+        "selected": "Undo",
+        "correct": "Undo"
+      },
+      {
+        "question": "کدام گزینه سبب پیش فرض word است؟",
+        "selected": "Normal",
+        "correct": "Normal"
+      },
+      {
+        "question": "کدام نوع تب TAB ، داده ها را از سمت راست تراز می کند؟",
+        "selected": "Right",
+        "correct": "Right"
+      }
+    ],
+    "date": "2026-12-27T09:33:15.121Z"
   }
 ]
