@@ -11120,5 +11120,88 @@
       }
     ],
     "date": "2026-12-27T09:43:46.027Z"
+  },
+  {
+    "name": "بهنام زیرک کملهی",
+    "nationalId": "4310813860",
+    "exam": "dip_typing",
+    "score": 1,
+    "total": 14,
+    "percent": 7,
+    "wrong": 13,
+    "unanswered": 0,
+    "answers": [
+      {
+        "question": "مفهوم کلمه ی Distribute Rows کدام گزینه است؟",
+        "selected": "حذف سطرها",
+        "correct": "یکسان سازی ارتفاع سطرها"
+      },
+      {
+        "question": "برای ایجاد سرصفحه و پاصفحه ی مشترک برای تمام صفحه های سند کدام گزینه مناسب است؟",
+        "selected": "Footnote",
+        "correct": "Header & Footer"
+      },
+      {
+        "question": "کلید میان برای چاپ سند کدام گزینه است؟",
+        "selected": "Ctrl + S",
+        "correct": "Ctrl + P"
+      },
+      {
+        "question": "با استفاده از کدام گزینه میتوان برای یک Symbol کلید میانبر ایجاد کرد؟",
+        "selected": "Insert",
+        "correct": "Shortcut Key"
+      },
+      {
+        "question": "کدام گزینه برای حذف یک کار از صف چاپ به کار میرود؟",
+        "selected": "Restart",
+        "correct": "Cancel"
+      },
+      {
+        "question": "با انتخاب کدام گزینه از قسمت Section Breaks ، بخش جدید در صفحه های فرد تولید میشود؟",
+        "selected": "Continuous",
+        "correct": "Odd Page"
+      },
+      {
+        "question": "برای رمزگذاری فایل در هنگام ذخیره سازی کدام گزینه باید انتخاب شود؟",
+        "selected": "Privacy Options",
+        "correct": "General Option"
+      },
+      {
+        "question": "کدام یک از گزینه های زیر برای پیدا کردن افراد تکراری در داخل لیست گیرندگان به کار میرود؟",
+        "selected": "Filter",
+        "correct": "Find Duplicate"
+      },
+      {
+        "question": "برای چسباندن همه اطلاعات موجود در حافظه موقت به نقطه ی جاری از کدام گزینه میتوان استفاده کرد؟",
+        "selected": "Keep Source Formatting",
+        "correct": "Paste All"
+      },
+      {
+        "question": "کدام گزینه جهت درج پاصفحه میباشد؟",
+        "selected": "Footer",
+        "correct": "Footer"
+      },
+      {
+        "question": "انتخاب کدام گزینه در منوی View سبب نمایش خطوط شبکه در صفحه می شود؟",
+        "selected": "Thumbnails",
+        "correct": "Gridlines"
+      },
+      {
+        "question": "با انتخاب کدام گزینه فقط صفحه ای که در آن هستید چاپ می شود؟",
+        "selected": "Custom Print",
+        "correct": "Print Current Page"
+      },
+      {
+        "question": "برای ایجاد پیوند بین فایلها و آدرسهای اینترنتی از کدام گزینه می توان استفاده نمود؟",
+        "selected": "Bookmark",
+        "correct": "Hyperlink"
+      },
+      {
+        "question": "با نگه داشتن کدام کلید و دابل کلیک کردن در خانه خالی کل جدول انتخاب می شود؟",
+        "selected": "Shift",
+        "correct": "Alt"
+      }
+    ],
+    "date": "2026-12-27T09:47:05.011Z"
   }
 ]
