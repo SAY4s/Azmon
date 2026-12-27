@@ -10705,5 +10705,88 @@
       }
     ],
     "date": "2026-12-27T08:16:52.104Z"
+  },
+  {
+    "name": "فاطمه اسدی",
+    "nationalId": "4310409814",
+    "exam": "dip_typing",
+    "score": 1,
+    "total": 14,
+    "percent": 7,
+    "wrong": 3,
+    "unanswered": 10,
+    "answers": [
+      {
+        "question": "برای ایجاد شماره صفحه در محل مکان نما ، از کدام گزینه استفاده می شود؟",
+        "selected": "Current Position",
+        "correct": "Current Position"
+      },
+      {
+        "question": "جهت ایجاد سند جدید در گزینه New کدام زیرگزینه را باید انتخاب کرد؟",
+        "selected": "Online Template",
+        "correct": "Blank Document"
+      },
+      {
+        "question": "در صورتی که بخواهیم فاصله بین سطرهای یک پاراگراف را سه برابر کنیم،کدام گزینه را از Line Spacing انتخاب میکنیم؟",
+        "selected": "Exactly",
+        "correct": "Multiple"
+      },
+      {
+        "question": "نام فایل جاری در کدام بخش از پنجره ی Word دیده میشود؟",
+        "selected": "نوار ریبون",
+        "correct": "نوار عنوان"
+      },
+      {
+        "question": "کدام گزینه برای نشانه گذاری یک سند به کار میرود؟",
+        "selected": null,
+        "correct": "Bookmark"
+      },
+      {
+        "question": "اشکال هندسی پایه در کدام قسمت از ابزار Shape قرار دارند؟",
+        "selected": null,
+        "correct": "Basic Shapes"
+      },
+      {
+        "question": "برای تصادفی پخش شدن آهنگها از کدام گزینه استفاده میشود؟",
+        "selected": null,
+        "correct": "Shuffle"
+      },
+      {
+        "question": "کدام گزینه یک سطر به بالای سطر انتخاب شده اضافه می کند",
+        "selected": null,
+        "correct": "Insert Rows Above"
+      },
+      {
+        "question": "کدام گزینه سبب پیش فرض word است؟",
+        "selected": null,
+        "correct": "Normal"
+      },
+      {
+        "question": "برای درج پاورقی از کدام گزینه استفاده میشود؟",
+        "selected": null,
+        "correct": "Footnote"
+      },
+      {
+        "question": "کدام گزینه برای تعیین و تغییر رنگ خطوط جدول مناسب است؟",
+        "selected": null,
+        "correct": "Pen Color"
+      },
+      {
+        "question": "کدام گزینه جهت درج پاصفحه میباشد؟",
+        "selected": null,
+        "correct": "Footer"
+      },
+      {
+        "question": "کدام گزینه در حاشیه قرار می گیرد؟",
+        "selected": null,
+        "correct": "هر سه مورد (سرصفحه، پاصفحه، شماره صفحه)"
+      },
+      {
+        "question": "در کدام زبانه گزینه های مربوط به درج منابع و فهرست قرار دارد؟",
+        "selected": null,
+        "correct": "References"
+      }
+    ],
+    "date": "2026-12-27T08:24:47.702Z"
   }
 ]
