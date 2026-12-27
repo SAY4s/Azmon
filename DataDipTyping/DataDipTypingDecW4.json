@@ -11286,5 +11286,88 @@
       }
     ],
     "date": "2026-12-27T10:09:51.923Z"
+  },
+  {
+    "name": "شیدا سبحانی",
+    "nationalId": "4311885431",
+    "exam": "dip_typing",
+    "score": 10,
+    "total": 14,
+    "percent": 71,
+    "wrong": 4,
+    "unanswered": 0,
+    "answers": [
+      {
+        "question": "با انتخاب کدام گزینه فقط صفحه ای که در آن هستید چاپ می شود؟",
+        "selected": "Custom Print",
+        "correct": "Print Current Page"
+      },
+      {
+        "question": "برای حذف حروف قبل مکان نما از کدام گزینه استفاده میشود؟",
+        "selected": "Delete",
+        "correct": "Backspace"
+      },
+      {
+        "question": "در پنجره Zoom برای انتخاب صفحات چندگانه در یک نما به صورت مربعی، از کدام گزینه استفاده میشود؟",
+        "selected": "Many Pages",
+        "correct": "Many Pages"
+      },
+      {
+        "question": "برای ایجاد سبک از کدام گزینه باید استفاده کرد؟",
+        "selected": "Style",
+        "correct": "Style"
+      },
+      {
+        "question": "کدام روش برای غیر فعال کردن سر صفحه مناسب میباشد؟",
+        "selected": "همه موارد",
+        "correct": "همه موارد"
+      },
+      {
+        "question": "کدام فرمان برای رفتن به سطر یا صفحه ای دیگر از یک سند استفاده می شود",
+        "selected": "Go To",
+        "correct": "Go To"
+      },
+      {
+        "question": "کدام گزینه یک ستون در سمت چپ ستون جاری اضافه میکند؟",
+        "selected": "Insert Rows Below",
+        "correct": "Insert Column to the Left"
+      },
+      {
+        "question": "کدام گزینه سبب میشود متن به صورت کج و مورب نمایش داده شود؟",
+        "selected": "Italic",
+        "correct": "Italic"
+      },
+      {
+        "question": "برای شکستگی متن در اطراف یک تصویر از کدام گزینه استفاده می شود؟",
+        "selected": "Wrap Text",
+        "correct": "Wrap Text"
+      },
+      {
+        "question": "اشکال مربوط به طراحی فلوچارت در کدام قسمت وجود دارد؟",
+        "selected": "Flowchart",
+        "correct": "Flowchart"
+      },
+      {
+        "question": "در پنجره ی Font با انتخاب کدام گزینه حروف انگلیسی بزرگ نمایش داده میشوند و حرف اول از لحاظ گرافیکی بزرگتر میشود؟",
+        "selected": "Small Caps",
+        "correct": "Small Caps"
+      },
+      {
+        "question": "کدام گزینه جهت جستجو یک کلمه یا عبارت است؟",
+        "selected": "Select",
+        "correct": "Find"
+      },
+      {
+        "question": "کدام یک از روشهای زیر برای انتخاب کل جدول صحیح است؟",
+        "selected": "گزینه 2 و 3)",
+        "correct": "گزینه 2 و 3)"
+      },
+      {
+        "question": "برای تغییر زبان در یک سند از چه کلیدهایی استفاده می کنید ؟",
+        "selected": "Alt + Shift",
+        "correct": "Alt + Shift"
+      }
+    ],
+    "date": "2026-12-27T10:38:15.779Z"
   }
 ]
