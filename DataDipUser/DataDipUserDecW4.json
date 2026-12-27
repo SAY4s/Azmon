@@ -8962,5 +8962,88 @@
       }
     ],
     "date": "2026-12-27T02:27:00.159Z"
+  },
+  {
+    "name": "محمدسجاد اسدی",
+    "nationalId": "7280080332",
+    "exam": "dip_user",
+    "score": 3,
+    "total": 14,
+    "percent": 21,
+    "wrong": 11,
+    "unanswered": 0,
+    "answers": [
+      {
+        "question": "زمانی که اطلاعات پنجره بیشتر از یک صفحه باشد با استفاده از کدام نوار می توان اطلاعات درون پنجره را دید؟",
+        "selected": "Scroll Bar",
+        "correct": "Scroll Bar"
+      },
+      {
+        "question": "کدام حساب کاربری دارای اختیارات کامل بوده و میتواند اطلاعات سایر کاربران را مدیریت کند؟",
+        "selected": "Standard User",
+        "correct": "Administrator"
+      },
+      {
+        "question": "در کدام پوشه، تمام برنامه های موجود در آن، در زمان شروع به کار ویندوز به طور خودکار اجرا می شود؟",
+        "selected": "System32",
+        "correct": "Startup"
+      },
+      {
+        "question": "کدام برنامه مخرب نیاز به برنامه ی میزبان ندارد و بدون استفاده از یک برنامه ی حامل به تمامی سطوح سیستم رایانه ای خزیده و نفوذ میکنند؟",
+        "selected": "Trojan",
+        "correct": "Worm"
+      },
+      {
+        "question": "کلید میان بر برای ذخیره سازی یک سند کدام گزینه می باشد؟",
+        "selected": "Ctrl+S",
+        "correct": "Ctrl+S"
+      },
+      {
+        "question": "معمولا اولین حرفی که به درایوهای دیسک سخت اختصاص داده میشود چیست؟",
+        "selected": "D",
+        "correct": "C"
+      },
+      {
+        "question": "کلید میان بر گزینه Cut کدام گزینه است؟",
+        "selected": "Ctrl+Z",
+        "correct": "Ctrl+X"
+      },
+      {
+        "question": "کدام گزینه جهت فشرده سازی اطلاعات کاربرد دارد؟",
+        "selected": "Library",
+        "correct": "Compressed Folder"
+      },
+      {
+        "question": "کدام گزینه کادر محاورهی وضعیت اتصال سرعت نقل و انتقال داده ها را نمایش میدهد؟",
+        "selected": "Bytes",
+        "correct": "Speed"
+      },
+      {
+        "question": "کدام گزینه برای حذف یک کار از صف چاپ به کار میرود؟",
+        "selected": "Pause",
+        "correct": "Cancel"
+      },
+      {
+        "question": "شرکتی که وظیفه ی ارائه ی خدمات اینترنتی به کاربران را بر عهده دارد چه نامیده میشود؟",
+        "selected": "ISP",
+        "correct": "ISP"
+      },
+      {
+        "question": "کدام گزینه یک کلید تابعی است؟",
+        "selected": "Shift",
+        "correct": "F10"
+      },
+      {
+        "question": "به مجموعه دستورالعمل ها و عملیاتی که برروی داده صورت می گیرد تا نتیجه مورد نظرکاربر حاصل شود؟",
+        "selected": "Information",
+        "correct": "Process"
+      },
+      {
+        "question": "کدام یک از انواع ویروس های زیر از طریق صندوق پستی وارد سیستم میشوند؟",
+        "selected": "File virus",
+        "correct": "Email_virus"
+      }
+    ],
+    "date": "2026-12-27T07:03:47.015Z"
   }
 ]
