@@ -1907,5 +1907,88 @@
       }
     ],
     "date": "2026-12-26T21:08:14.820Z"
+  },
+  {
+    "name": "مریم فغانی",
+    "nationalId": "4324045828",
+    "exam": "dip_graphics",
+    "score": 3,
+    "total": 14,
+    "percent": 21,
+    "wrong": 11,
+    "unanswered": 0,
+    "answers": [
+      {
+        "question": "برای رسم شکل مارپیچ کدام ابزار استفاده می‌شود؟",
+        "selected": "Freehand",
+        "correct": "Spiral"
+      },
+      {
+        "question": "با استفاده از کدام گزینه می‌توان انتخاب‌های ذخیره‌شده را بازگرداند؟",
+        "selected": "Save Selection",
+        "correct": "Load Selection"
+      },
+      {
+        "question": "برای انتخاب همه‌ی تصویر از کدام کلید میان‌بر استفاده می‌شود؟",
+        "selected": "Ctrl + Shift + A",
+        "correct": "Ctrl + A"
+      },
+      {
+        "question": "در قسمت Orientation مربوط به پنجره‌ی چاپ کدام گزینه برای چاپ کاغذ به‌صورت ایستاده استفاده می‌شود؟",
+        "selected": "Fit to Page",
+        "correct": "Portrait"
+      },
+      {
+        "question": "با کدام گزینه می‌توان رنگ‌های پیکسل تصویر را در کورل برعکس کرد؟",
+        "selected": "Posterize",
+        "correct": "Invert"
+      },
+      {
+        "question": "برای نمایش تمام صفحه بدون منو نرم‌افزار فتوشاپ از کدام گزینه استفاده می‌شود؟",
+        "selected": "Standard Screen Mode",
+        "correct": "Full Screen Mode"
+      },
+      {
+        "question": "به ترکیب چند عکس یا تصویر مختلف چه می‌گویند؟",
+        "selected": "مونتاژ",
+        "correct": "کلاژ"
+      },
+      {
+        "question": "پسوند اصلی فایل‌های فتوشاپ چیست؟",
+        "selected": "BMP",
+        "correct": "PSD"
+      },
+      {
+        "question": "جهت مدیریت و سازمان‌دهی فرمت‌های مختلف تصویر، کدام نرم‌افزار مناسب است؟",
+        "selected": "CorelDRAW",
+        "correct": "ACDSee"
+      },
+      {
+        "question": "برای استوانه‌ای کردن تصویر در کورل از کدام گزینه استفاده می‌شود؟",
+        "selected": "Cylinder",
+        "correct": "Cylinder"
+      },
+      {
+        "question": "برای بازگرداندن آخرین انتخاب‌های خارج‌شده از حالت انتخاب، کدام دستور کاربرد دارد؟",
+        "selected": "Reselect",
+        "correct": "Reselect"
+      },
+      {
+        "question": "در جلوه‌ی ویژه‌ی Bevel And Emboss با انتخاب کدام حالت، برجستگی‌ها پرداخت سخت و خشن پیدا خواهند کرد؟",
+        "selected": "Chisel Soft",
+        "correct": "Chisel Hard"
+      },
+      {
+        "question": "برای حذف قسمت انتخاب‌شده از منوی Edit کدام گزینه را باید انتخاب کرد؟",
+        "selected": "Clear",
+        "correct": "Clear"
+      },
+      {
+        "question": "برای برقراری اتصال بین لایه‌ها از کدام گزینه استفاده می‌شود؟",
+        "selected": "Group Layers",
+        "correct": "Link Layers"
+      }
+    ],
+    "date": "2026-12-27T08:04:47.437Z"
   }
 ]
