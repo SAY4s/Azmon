@@ -1990,5 +1990,88 @@
       }
     ],
     "date": "2026-12-27T08:04:47.437Z"
+  },
+  {
+    "name": "صدیقه خوش کوماکلوانی",
+    "nationalId": "2660231461",
+    "exam": "dip_graphics",
+    "score": 0,
+    "total": 14,
+    "percent": 0,
+    "wrong": 0,
+    "unanswered": 14,
+    "answers": [
+      {
+        "question": "کدام ابزار برای حرکت دادن و جابه‌جا کردن قسمت انتخاب‌شده می‌باشد؟",
+        "selected": null,
+        "correct": "Move Tool"
+      },
+      {
+        "question": "در نرم‌افزار کورل برای ایجاد تصویربرداری به سبک خطوط هنری از کدام گزینه استفاده می‌شود؟",
+        "selected": null,
+        "correct": "Line Art"
+      },
+      {
+        "question": "ابزار Interactive Blend Tool در نرم‌افزار کورل برای چه کاری استفاده می‌شود؟",
+        "selected": null,
+        "correct": "برای مخلوط کردن دو شی"
+      },
+      {
+        "question": "با استفاده از کدام ابزار می‌توان ستونی به ارتفاع تصویر و پهنای یک پیکسل را انتخاب کرد؟",
+        "selected": null,
+        "correct": "Single Column Marquee Tool"
+      },
+      {
+        "question": "پوسترهای مربوط به قوانین رانندگی جز کدام نوع پوسترهاست؟",
+        "selected": null,
+        "correct": "پوستر آموزشی"
+      },
+      {
+        "question": "در هنگام کار با ابزارهای انتخاب، فعال کردن کدام گزینه سبب می‌شود انتخاب‌های جدید از محدوده انتخاب‌های قبلی کم شود؟",
+        "selected": null,
+        "correct": "Subtract from Selection"
+      },
+      {
+        "question": "ابعاد مجله و نشریه معمولاً در چه اندازه‌ای هستند؟",
+        "selected": null,
+        "correct": "رحلی"
+      },
+      {
+        "question": "برای ادغام لایه‌های نمایش داده‌شده از کدام گزینه استفاده می‌شود؟",
+        "selected": null,
+        "correct": "Merge Visible"
+      },
+      {
+        "question": "کدام ابزار باعث تیره‌تر شدن تصویر می‌شود؟",
+        "selected": null,
+        "correct": "Burn"
+      },
+      {
+        "question": "دسته‌بندی پالت‌ها برای انجام کارهای مختلف چه نام دارد؟",
+        "selected": null,
+        "correct": "Workspace"
+      },
+      {
+        "question": "برای تغییر نام آیکن از کدام کلید تابعی استفاده می‌شود؟",
+        "selected": null,
+        "correct": "F2"
+      },
+      {
+        "question": "برای رسم ستاره از کدام ابزار در نرم‌افزار کورل استفاده می‌شود؟",
+        "selected": null,
+        "correct": "Star"
+      },
+      {
+        "question": "برای برش قسمتی از شئ و حذف کردن بقیه‌ی قسمت‌ها از کدام ابزار در کورل استفاده می‌شود؟",
+        "selected": null,
+        "correct": "Crop Tool"
+      },
+      {
+        "question": "برای نمایش تمام صفحه بدون منو نرم‌افزار فتوشاپ از کدام گزینه استفاده می‌شود؟",
+        "selected": null,
+        "correct": "Full Screen Mode"
+      }
+    ],
+    "date": "2026-12-27T17:42:07.622Z"
   }
 ]
