@@ -13278,5 +13278,88 @@
       }
     ],
     "date": "2026-12-27T21:05:38.580Z"
+  },
+  {
+    "name": "مریم فغانی",
+    "nationalId": "4324045828",
+    "exam": "dip_typing",
+    "score": 12,
+    "total": 14,
+    "percent": 86,
+    "wrong": 2,
+    "unanswered": 0,
+    "answers": [
+      {
+        "question": "کدام گزینه برای ایجاد سبکهای عنوان استفاده می شود ؟",
+        "selected": "Title",
+        "correct": "Title"
+      },
+      {
+        "question": "برای تایپ سریع برآمدگیهای کوچک روی صفحه کلید بر روی کدام کلیدها قرار دارند؟",
+        "selected": "ث ، ی",
+        "correct": "ت ، ب"
+      },
+      {
+        "question": "برای درج یک نمودار یا Chart از کدام منو استفاده میکنیم؟",
+        "selected": "Insert",
+        "correct": "Insert"
+      },
+      {
+        "question": "انتخاب کدام گزینه سبب میشود تا متن از هر دو جهت عمودی و افقی در وسط سلول قرار گیرد؟",
+        "selected": "Align Center",
+        "correct": "Align Center"
+      },
+      {
+        "question": "جهت درج هاشور و الگو روی پس زمینه از کدام گزینه استفاده میشود؟",
+        "selected": "Pattern",
+        "correct": "Pattern"
+      },
+      {
+        "question": "کلید میانبر ۱.۵ برابر کردن فاصله ی بین خطوط پاراگراف چیست؟",
+        "selected": "Ctrl + 5",
+        "correct": "Ctrl + 5"
+      },
+      {
+        "question": "پسوند فایلهای ۲۰۱۹ Word چه میباشد؟",
+        "selected": "Docx",
+        "correct": "Docx"
+      },
+      {
+        "question": "برای چاپ پاکت نامه از کدام گزینه استفاده میشود؟",
+        "selected": "Envelopes",
+        "correct": "Envelopes"
+      },
+      {
+        "question": "کلید میان برگزینه New در Word چه می باشد؟",
+        "selected": "Ctrl + N",
+        "correct": "Ctrl + N"
+      },
+      {
+        "question": "برای ایجاد سرصفحه و پاصفحه ی مشترک برای تمام صفحه های سند کدام گزینه مناسب است؟",
+        "selected": "Header & Footer",
+        "correct": "Header & Footer"
+      },
+      {
+        "question": "جهت پاکسازی دیسک و حذف فایلهای اضافی و موقت از کدام گزینه استفاده میشود؟",
+        "selected": "Disk Defragmenter",
+        "correct": "Disk Cleanup"
+      },
+      {
+        "question": "برای رنگ کردن داخل یک شکل از کدام گزینه ی زبانه Drawing Tools استفاده میشود؟",
+        "selected": "Shape Fill",
+        "correct": "Shape Fill"
+      },
+      {
+        "question": "کدام یک از گزینه های زیر برای پیدا کردن افراد تکراری در داخل لیست گیرندگان به کار میرود؟",
+        "selected": "Find Duplicate",
+        "correct": "Find Duplicate"
+      },
+      {
+        "question": "با انتخاب کدام گزینه فقط صفحه ای که در آن هستید چاپ می شود؟",
+        "selected": "Print Current Page",
+        "correct": "Print Current Page"
+      }
+    ],
+    "date": "2026-12-27T21:08:32.688Z"
   }
 ]
