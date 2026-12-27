@@ -11203,5 +11203,88 @@
       }
     ],
     "date": "2026-12-27T09:47:05.011Z"
+  },
+  {
+    "name": "علی باقری",
+    "nationalId": "1534088830",
+    "exam": "dip_typing",
+    "score": 14,
+    "total": 14,
+    "percent": 100,
+    "wrong": 0,
+    "unanswered": 0,
+    "answers": [
+      {
+        "question": "با انتخاب کدام گزینه میتوان جهت کاغذ را به صورت خوابیده نمایش داد؟",
+        "selected": "Landscape",
+        "correct": "Landscape"
+      },
+      {
+        "question": "کلید میانبر جهت زیر خط دار کردن متن کدام گزینه است؟",
+        "selected": "Ctrl + U",
+        "correct": "Ctrl + U"
+      },
+      {
+        "question": "کلید میان بر Hyperlink کدام گزینه است؟",
+        "selected": "Ctrl +K",
+        "correct": "Ctrl +K"
+      },
+      {
+        "question": "برای تغییر جهت نمایش متن در خانه های جدول کدام گزینه کاربرد دارد؟",
+        "selected": "Text Direction",
+        "correct": "Text Direction"
+      },
+      {
+        "question": "با کدام گزینه یا ابزار می توان فاصله ی بین خطوط را تنظیم کرد؟",
+        "selected": "Line Spacing",
+        "correct": "Line Spacing"
+      },
+      {
+        "question": "کدام گزینه جهت درج یا ایجاد یک صفحه خالی کاربرد دارد؟",
+        "selected": "Blank Page",
+        "correct": "Blank Page"
+      },
+      {
+        "question": "در پنجره ی Font با انتخاب کدام گزینه حروف انگلیسی بزرگ نمایش داده میشوند و حرف اول از لحاظ گرافیکی بزرگتر میشود؟",
+        "selected": "Small Caps",
+        "correct": "Small Caps"
+      },
+      {
+        "question": "برای تبدیل حروف بزرگ به کوچک و بالعکس از کدام گزینه ی Change Case استفاده میکنیم؟",
+        "selected": "Toggle Case",
+        "correct": "Toggle Case"
+      },
+      {
+        "question": "کدام گزینه سبب بیشینه شدن پنجره ها میگردد؟",
+        "selected": "Maximize",
+        "correct": "Maximize"
+      },
+      {
+        "question": "کدام گزینه برای نشانه گذاری یک سند به کار میرود؟",
+        "selected": "Bookmark",
+        "correct": "Bookmark"
+      },
+      {
+        "question": "برای درج پاورقی از کدام گزینه استفاده میشود؟",
+        "selected": "Footnote",
+        "correct": "Footnote"
+      },
+      {
+        "question": "برای چسباندن همه اطلاعات موجود در حافظه موقت به نقطه ی جاری از کدام گزینه میتوان استفاده کرد؟",
+        "selected": "Paste All",
+        "correct": "Paste All"
+      },
+      {
+        "question": "برای هم ارتفاع کردن ستونهای انتخاب شده جدول از کدام گزینه استفاده میشود؟",
+        "selected": "Distribute Columns",
+        "correct": "Distribute Columns"
+      },
+      {
+        "question": "منظور از خط راهنما چیست؟",
+        "selected": "Leader",
+        "correct": "Leader"
+      }
+    ],
+    "date": "2026-12-27T10:09:51.923Z"
   }
 ]
