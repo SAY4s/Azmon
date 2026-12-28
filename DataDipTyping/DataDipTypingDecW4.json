@@ -19420,5 +19420,88 @@
       }
     ],
     "date": "2026-12-28T21:10:47.595Z"
+  },
+  {
+    "name": "فرشته زراعت کار",
+    "nationalId": "5099185177",
+    "exam": "dip_typing",
+    "score": 7,
+    "total": 14,
+    "percent": 50,
+    "wrong": 7,
+    "unanswered": 0,
+    "answers": [
+      {
+        "question": "با استفاده از کدام ابزار می توان قالب بندی یک متن را روی متن دیگر کپی کرد؟",
+        "selected": "Copy",
+        "correct": "Format Painter"
+      },
+      {
+        "question": "از کدام حالت نمایش برای طراحی صفحه وب در محیط Word استفاده میشود؟",
+        "selected": "Web Layout",
+        "correct": "Web Layout"
+      },
+      {
+        "question": "با فشردن کدام کلید محتویات جدول پاک میشود؟",
+        "selected": "Enter",
+        "correct": "Delete"
+      },
+      {
+        "question": "جهت تنظیم Tab از کدام گزینه می توان استفاده نمود؟",
+        "selected": "Set",
+        "correct": "Set"
+      },
+      {
+        "question": "با استفاده از کدام گزینه می توان سطری را که مکان نما در آن قرار دارد انتخاب نمود؟",
+        "selected": "Select Column",
+        "correct": "Select Row"
+      },
+      {
+        "question": "انتخاب کدام گزینه سبب نادیده گرفتن خطاهای یک کلمه در سند می شود؟",
+        "selected": "Add to Dictionary",
+        "correct": "Ignore All"
+      },
+      {
+        "question": "کلید میان بر گزینه ی Redo چیست؟",
+        "selected": "Ctrl + R",
+        "correct": "Ctrl + Y"
+      },
+      {
+        "question": "کدام دسته از Shape شامل اشکال شبیه به ابر یا اشکال راهنما است؟",
+        "selected": "Callouts",
+        "correct": "Callouts"
+      },
+      {
+        "question": "برای تایپ سریع برآمدگیهای کوچک روی صفحه کلید بر روی کدام کلیدها قرار دارند؟",
+        "selected": "ت ، ب",
+        "correct": "ت ، ب"
+      },
+      {
+        "question": "بهترین تعریف برای ادغام پستی چیست؟",
+        "selected": "ادغام کردن دو سند و تبدیل به یک سند",
+        "correct": "ادغام کردن دو سند و تبدیل به یک سند"
+      },
+      {
+        "question": "کلید میانبر پنجره ی Font جهت تنظیمات قالب بندی کدام گزینه است؟",
+        "selected": "Ctrl + F",
+        "correct": "Ctrl + D"
+      },
+      {
+        "question": "اگر در هنگام حذف یک سل در جدول بخواهیم سطر شامل شونده آن خانه را حذف کنیم چه گزینه ای باید انتخاب شود؟",
+        "selected": "Delete entire column",
+        "correct": "Delete entire row"
+      },
+      {
+        "question": "برای شماره گذاری صفحه ها در زبانه Insert از کدام ابزار استفاده می شود؟",
+        "selected": "Page Number",
+        "correct": "Page Number"
+      },
+      {
+        "question": "با انتخاب کدام گزینه میتوان جهت کاغذ را به صورت خوابیده نمایش داد؟",
+        "selected": "Landscape",
+        "correct": "Landscape"
+      }
+    ],
+    "date": "2026-12-28T21:21:08.597Z"
   }
 ]
