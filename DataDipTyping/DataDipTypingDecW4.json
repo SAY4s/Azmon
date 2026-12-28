@@ -18922,5 +18922,88 @@
       }
     ],
     "date": "2026-12-28T20:19:00.723Z"
+  },
+  {
+    "name": "مبینا شاهباز",
+    "nationalId": "0200761821",
+    "exam": "dip_typing",
+    "score": 7,
+    "total": 14,
+    "percent": 50,
+    "wrong": 7,
+    "unanswered": 0,
+    "answers": [
+      {
+        "question": "با انتخاب کدام گزینه تمام حروف لاتین به صورت کوچک نمایش داده میشود؟",
+        "selected": "Uppercase",
+        "correct": "Lowercase"
+      },
+      {
+        "question": "کدام گزینه جهت جستجو یک کلمه یا عبارت است؟",
+        "selected": "Replace",
+        "correct": "Find"
+      },
+      {
+        "question": "از کدام حالت نمایش برای طراحی صفحه وب در محیط Word استفاده میشود؟",
+        "selected": "Web Layout",
+        "correct": "Web Layout"
+      },
+      {
+        "question": "نوع خط چین تب در کدام قسمت مشخص میشود؟",
+        "selected": "Tab Stop Position",
+        "correct": "Leader"
+      },
+      {
+        "question": "برای ایجاد پیوند بین فایلها و آدرسهای اینترنتی از کدام گزینه می توان استفاده نمود؟",
+        "selected": "Footnote",
+        "correct": "Hyperlink"
+      },
+      {
+        "question": "کدام سبک زیر جز تقسیم بندی Style در Word به حساب می آید؟",
+        "selected": "گزینه 1 و 2 (Heading و Title)",
+        "correct": "گزینه 1 و 2 (Heading و Title)"
+      },
+      {
+        "question": "کدام مورد برای تبدیل جدول به متن و برعکس میباشد؟",
+        "selected": "Formula",
+        "correct": "Convert to text"
+      },
+      {
+        "question": "از کدام منوي IE براي انجام تنظیمات استفاده میشود؟",
+        "selected": "Tools",
+        "correct": "Tools"
+      },
+      {
+        "question": "با نگه داشتن کدام کلید و دابل کلیک کردن در خانه خالی کل جدول انتخاب می شود؟",
+        "selected": "Alt",
+        "correct": "Alt"
+      },
+      {
+        "question": "نوع چاپگر انتخابی در کدام گزینه از کادر Print دیده میشود؟",
+        "selected": "Copies",
+        "correct": "type"
+      },
+      {
+        "question": "کاربرد Firstline در تورفتگی چیست ؟",
+        "selected": "تورفتگی همه خطوط",
+        "correct": "تورفتگی خط اول پارگراف"
+      },
+      {
+        "question": "از کدام گزینه برای تعیین نحوه ی نمایش و قالب بندی شماره ها استفاده میشود؟",
+        "selected": "Number Format",
+        "correct": "Number Format"
+      },
+      {
+        "question": "برای اصلاح گرامر و املاء از کدام گزینه استفاده میشود؟",
+        "selected": "Spelling & Grammar",
+        "correct": "Spelling & Grammar"
+      },
+      {
+        "question": "برای ذخیره ی یک فایل به صورت الگو کدام گزینه را باید از قسمت Save as Type انتخاب کنیم؟",
+        "selected": "Word Template",
+        "correct": "Word Template"
+      }
+    ],
+    "date": "2026-12-28T20:24:25.151Z"
   }
 ]
