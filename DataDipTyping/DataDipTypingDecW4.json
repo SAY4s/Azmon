@@ -15602,5 +15602,88 @@
       }
     ],
     "date": "2026-12-28T11:23:58.458Z"
+  },
+  {
+    "name": "علیرضا بابائی",
+    "nationalId": "4322231438",
+    "exam": "dip_typing",
+    "score": 14,
+    "total": 14,
+    "percent": 100,
+    "wrong": 0,
+    "unanswered": 0,
+    "answers": [
+      {
+        "question": "برای چسباندن همه اطلاعات موجود در حافظه موقت به نقطه ی جاری از کدام گزینه میتوان استفاده کرد؟",
+        "selected": "Paste All",
+        "correct": "Paste All"
+      },
+      {
+        "question": "کدام یک از برنامه های زیر جزء واژه پردازها محسوب میشود؟",
+        "selected": "Word",
+        "correct": "Word"
+      },
+      {
+        "question": "برای ایجاد پیوند بین فایلها و آدرسهای اینترنتی از کدام گزینه می توان استفاده نمود؟",
+        "selected": "Hyperlink",
+        "correct": "Hyperlink"
+      },
+      {
+        "question": "جهت اضافه کردن یک سلول و انتقال سلولهای دیگر به سمت چپ کدام گزینه کاربرد دارد؟",
+        "selected": "Shift Cells Left",
+        "correct": "Shift Cells Left"
+      },
+      {
+        "question": "برای تغییر متن Word Art کدام گزینه صحیح است؟",
+        "selected": "کلیک راست روی متن -- Edit Text",
+        "correct": "کلیک راست روی متن -- Edit Text"
+      },
+      {
+        "question": "اگر زیر واژه ای که به لاتین نوشته شده است، خط موج دار قرمز کشیده شود به چه معناست؟",
+        "selected": "غلط املایی دارد",
+        "correct": "غلط املایی دارد"
+      },
+      {
+        "question": "برای ذخیره یک فایل با نام دیگر و یا در مسیر دیگر کدام گزینه مناسب است؟",
+        "selected": "Save As",
+        "correct": "Save As"
+      },
+      {
+        "question": "کدام گزینه برای حذف یک کار از صف چاپ به کار میرود؟",
+        "selected": "Cancel",
+        "correct": "Cancel"
+      },
+      {
+        "question": "با انتخاب کدام گزینه فقط صفحه ای که در آن هستید چاپ می شود؟",
+        "selected": "Print Current Page",
+        "correct": "Print Current Page"
+      },
+      {
+        "question": "کدام یک از روشهای زیر برای انتخاب کل جدول صحیح است؟",
+        "selected": "گزینه 2 و 3)",
+        "correct": "گزینه 2 و 3)"
+      },
+      {
+        "question": "بهترین تعریف برای ادغام پستی چیست؟",
+        "selected": "ادغام کردن دو سند و تبدیل به یک سند",
+        "correct": "ادغام کردن دو سند و تبدیل به یک سند"
+      },
+      {
+        "question": "برای اعمال تورفتگی به سطرهای دوم به بعد یک پاراگراف کدام گزینه مناسب است؟",
+        "selected": "Hanging Indent",
+        "correct": "Hanging Indent"
+      },
+      {
+        "question": "برای تغییر یک تصویر در ابزار Picture از کدام گزینه ی منوی کلیک راست باید استفاده کرد؟",
+        "selected": "Change Picture",
+        "correct": "Change Picture"
+      },
+      {
+        "question": "از کدام منوي IE براي انجام تنظیمات استفاده میشود؟",
+        "selected": "Tools",
+        "correct": "Tools"
+      }
+    ],
+    "date": "2026-12-28T11:28:25.849Z"
   }
 ]
