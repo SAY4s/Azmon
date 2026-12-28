@@ -15187,5 +15187,88 @@
       }
     ],
     "date": "2026-12-28T10:24:47.928Z"
+  },
+  {
+    "name": "زهرا غیاثوند",
+    "nationalId": "4324541124",
+    "exam": "dip_typing",
+    "score": 6,
+    "total": 14,
+    "percent": 43,
+    "wrong": 8,
+    "unanswered": 0,
+    "answers": [
+      {
+        "question": "کدام گزینه سبب میشود تا یک خانه به جدول اضافه شود و بقیه ی خانه ها به پایین حرکت کنند؟",
+        "selected": "Shift Cells Right",
+        "correct": "Shift Cells Down"
+      },
+      {
+        "question": "کلید میانبر جهت اریب یا کج کردن متن کدام گزینه است؟",
+        "selected": "Ctrl + B",
+        "correct": "Ctrl + I"
+      },
+      {
+        "question": "با انتخاب کدام گزینه نوار Ribbon حداقل یا مینیمم می شود ؟",
+        "selected": "New Tab",
+        "correct": "Minimize Ribbon"
+      },
+      {
+        "question": "کدام ابزار برای علامت گذاری پاراگرافها به صورت خودکار استفاده میشود؟",
+        "selected": "Bullets",
+        "correct": "Bullets"
+      },
+      {
+        "question": "با استفاده از کدام جلوه میتوان به متن انعکاس داد؟",
+        "selected": "Reflection",
+        "correct": "Reflection"
+      },
+      {
+        "question": "برای ایجاد شماره صفحه در محل مکان نما ، از کدام گزینه استفاده می شود؟",
+        "selected": "Current Position",
+        "correct": "Current Position"
+      },
+      {
+        "question": "کلید میان بر گزینه ی Spelling & Grammar کدام گزینه است؟",
+        "selected": "F7",
+        "correct": "F7"
+      },
+      {
+        "question": "پسوند فایلهای الگو در نرم افزار Word2019 چیست؟",
+        "selected": "Doc",
+        "correct": "Dotx"
+      },
+      {
+        "question": "کلید میان بر ذخیره سازی یک فایل کدام گزینه است؟",
+        "selected": "Ctrl + P",
+        "correct": "Ctrl + S"
+      },
+      {
+        "question": "در کدام نما می توان شکستگی صفحه را مشاهده کرد؟",
+        "selected": "Draft",
+        "correct": "Print Layout"
+      },
+      {
+        "question": "انتخاب کدام گزینه سبب ضخیم شدن متن میشود؟",
+        "selected": "Bold",
+        "correct": "Bold"
+      },
+      {
+        "question": "برای درج شماره صفحه از کدام گزینه می توان استفاده کرد؟",
+        "selected": "Header",
+        "correct": "Page Number"
+      },
+      {
+        "question": "کدام گزینه جهت انتخاب یک ستون از جدول است؟",
+        "selected": "Select Column",
+        "correct": "Select Column"
+      },
+      {
+        "question": "در صورتی که بخواهیم فاصله بین سطرهای یک پاراگراف را سه برابر کنیم،کدام گزینه را از Line Spacing انتخاب میکنیم؟",
+        "selected": "Double",
+        "correct": "Multiple"
+      }
+    ],
+    "date": "2026-12-28T10:32:39.030Z"
   }
 ]
