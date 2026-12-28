@@ -16847,5 +16847,88 @@
       }
     ],
     "date": "2026-12-28T14:58:02.426Z"
+  },
+  {
+    "name": "مهدی خشکبارفروشها",
+    "nationalId": "4320794567",
+    "exam": "dip_typing",
+    "score": 13,
+    "total": 14,
+    "percent": 93,
+    "wrong": 1,
+    "unanswered": 0,
+    "answers": [
+      {
+        "question": "از کدام دکمه جهت اعمال Tab استفاده میشود؟",
+        "selected": "Set",
+        "correct": "Set"
+      },
+      {
+        "question": "برای چسباندن همه اطلاعات موجود در حافظه موقت به نقطه ی جاری از کدام گزینه میتوان استفاده کرد؟",
+        "selected": "Paste All",
+        "correct": "Paste All"
+      },
+      {
+        "question": "کدام گزینه جهت انتخاب یک ستون از جدول است؟",
+        "selected": "Select Column",
+        "correct": "Select Column"
+      },
+      {
+        "question": "انتخاب کدام گزینه سبب میشود کلمه ی خطادار به فرهنگ لغات اضافه شود؟",
+        "selected": "Add to Dictionary",
+        "correct": "Add to Dictionary"
+      },
+      {
+        "question": "در پنجره ی Font با انتخاب کدام گزینه حروف انگلیسی بزرگ نمایش داده میشوند و حرف اول از لحاظ گرافیکی بزرگتر میشود؟",
+        "selected": "Small Caps",
+        "correct": "Small Caps"
+      },
+      {
+        "question": "اگر بخواهیم کاغذ چاپ به صورت افقی و خوابیده باشد کدام گزینه باید در نظر گرفته شود؟",
+        "selected": "Landscape",
+        "correct": "Landscape"
+      },
+      {
+        "question": "برای قرار دادن شماره صفحه در حاشیه های کاغذ یا اطراف آن کدام گزینه کاربرد دارد؟",
+        "selected": "Bottom of Page",
+        "correct": "Page Margins"
+      },
+      {
+        "question": "برای تغییر زبان در یک سند از چه کلیدهایی استفاده می کنید ؟",
+        "selected": "Alt + Shift",
+        "correct": "Alt + Shift"
+      },
+      {
+        "question": "کدام گزینه سبب میشود متن به صورت کج و مورب نمایش داده شود؟",
+        "selected": "Italic",
+        "correct": "Italic"
+      },
+      {
+        "question": "کلید میانبر ۱.۵ برابر کردن فاصله ی بین خطوط پاراگراف چیست؟",
+        "selected": "Ctrl + 5",
+        "correct": "Ctrl + 5"
+      },
+      {
+        "question": "جهت حذف Watermark کدام گزینه کاربرد دارد؟",
+        "selected": "Remove Watermark",
+        "correct": "Remove Watermark"
+      },
+      {
+        "question": "کلید میان بر گزینه ی Word Count کدام مورد است؟",
+        "selected": "Ctrl + Shift + G",
+        "correct": "Ctrl + Shift + G"
+      },
+      {
+        "question": "با فشردن کدام دکمه میتوان به ابتدای سطر جاری منتقل شد؟",
+        "selected": "Home",
+        "correct": "Home"
+      },
+      {
+        "question": "با فشردن کدام کلید محتویات جدول پاک میشود؟",
+        "selected": "Delete",
+        "correct": "Delete"
+      }
+    ],
+    "date": "2026-12-28T15:08:53.118Z"
   }
 ]
