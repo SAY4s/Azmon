@@ -2073,5 +2073,88 @@
       }
     ],
     "date": "2026-12-27T17:42:07.622Z"
+  },
+  {
+    "name": "رضا نصری",
+    "nationalId": "4320793099",
+    "exam": "dip_graphics",
+    "score": 8,
+    "total": 14,
+    "percent": 57,
+    "wrong": 6,
+    "unanswered": 0,
+    "answers": [
+      {
+        "question": "کدام ابزار به ابزار چشم قرمز معروف است؟",
+        "selected": "Red Eye Tool",
+        "correct": "Red Eye Tool"
+      },
+      {
+        "question": "برای تغییر نام آیکن از کدام کلید تابعی استفاده می‌شود؟",
+        "selected": "F5",
+        "correct": "F2"
+      },
+      {
+        "question": "در کدام حالت کورل تصویر نقشه بیتی وارد شده را بهتر ردیابی می‌کند؟",
+        "selected": "کیفیت بالاتر",
+        "correct": "کیفیت بالاتر"
+      },
+      {
+        "question": "جامع‌ترین مدل رنگی کدام گزینه می‌باشد؟",
+        "selected": "CMYK",
+        "correct": "LAB"
+      },
+      {
+        "question": "کدام ابزار به ابزارهای تیغه برش‌زنی معروف هستند؟",
+        "selected": "Slice Tool",
+        "correct": "Slice Tool"
+      },
+      {
+        "question": "برای طراحی گراف، ماتریس یا جدول در نرم‌افزار کورل از کدام کلید میان‌بر استفاده می‌شود؟",
+        "selected": "D",
+        "correct": "D"
+      },
+      {
+        "question": "با استفاده از کدام گزینه می‌توان تصویر را بزرگ‌تر کرد؟",
+        "selected": "Zoom In",
+        "correct": "Zoom In"
+      },
+      {
+        "question": "برای نمایش تمام صفحه بدون منو نرم‌افزار فتوشاپ از کدام گزینه استفاده می‌شود؟",
+        "selected": "Full Screen Mode",
+        "correct": "Full Screen Mode"
+      },
+      {
+        "question": "برای بستن تمامی فایل‌های باز شده در نرم‌افزار فتوشاپ از کدام کلید میان‌بر می‌توان استفاده کرد؟",
+        "selected": "Ctrl + Shift + W",
+        "correct": "Alt + Ctrl + W"
+      },
+      {
+        "question": "برای تنظیم دستی رنگ و نور تصویر از کدام گزینه می‌توان استفاده کرد؟",
+        "selected": "Color Balance",
+        "correct": "Color Balance"
+      },
+      {
+        "question": "هنگام کلیک بر روی شکل لایه، با نگه‌داشتن کدام کلید متن درون لایه به‌صورت پیکسلی انتخاب می‌شود؟",
+        "selected": "Alt",
+        "correct": "Ctrl"
+      },
+      {
+        "question": "با استفاده از کدام ابزار می‌توان ستونی به ارتفاع تصویر و پهنای یک پیکسل را انتخاب کرد؟",
+        "selected": "Single Column Marquee Tool",
+        "correct": "Single Column Marquee Tool"
+      },
+      {
+        "question": "در هنگام کار با ابزارهای انتخاب، فعال کردن کدام گزینه سبب می‌شود انتخاب‌های جدید از محدوده انتخاب‌های قبلی کم شود؟",
+        "selected": "New Selection",
+        "correct": "Subtract from Selection"
+      },
+      {
+        "question": "در پنجره‌ی Layer Style کدام زبانه جهت ایجاد برجستگی بیرونی است؟",
+        "selected": "Satin",
+        "correct": "Outer Glow"
+      }
+    ],
+    "date": "2026-12-28T18:30:04.104Z"
   }
 ]
