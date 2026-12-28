@@ -15104,5 +15104,88 @@
       }
     ],
     "date": "2026-12-28T09:53:58.971Z"
+  },
+  {
+    "name": "زهرا غیاثوند",
+    "nationalId": "4324541124",
+    "exam": "dip_typing",
+    "score": 4,
+    "total": 14,
+    "percent": 29,
+    "wrong": 9,
+    "unanswered": 1,
+    "answers": [
+      {
+        "question": "کلید میان بر گزینه ی Spelling & Grammar کدام گزینه است؟",
+        "selected": "F5",
+        "correct": "F7"
+      },
+      {
+        "question": "کدام ابزار سبب پاک شدن فرمت انتخاب شده برای متن میشود؟",
+        "selected": "Normal Style",
+        "correct": "Clear Formating"
+      },
+      {
+        "question": "برای حذف تمام Tabها از کدام دکمه استفاده می شود؟",
+        "selected": "Clear",
+        "correct": "Clear All"
+      },
+      {
+        "question": "جهت چاپ پاکت نامه از کدام گزینه استفاده می شود؟",
+        "selected": "Letters",
+        "correct": "Envelopes"
+      },
+      {
+        "question": "کلید میانبر پنجره ی Font جهت تنظیمات قالب بندی کدام گزینه است؟",
+        "selected": "Ctrl + D",
+        "correct": "Ctrl + D"
+      },
+      {
+        "question": "کدام گزینه جهت درج متن های هنری کاربرد دارد؟",
+        "selected": "Word Art",
+        "correct": "Word Art"
+      },
+      {
+        "question": "کدام مورد برای تبدیل جدول به متن و برعکس میباشد؟",
+        "selected": "Formula",
+        "correct": "Convert to text"
+      },
+      {
+        "question": "کدام گزینه سبب بیشینه شدن پنجره ها میگردد؟",
+        "selected": "Minimize",
+        "correct": "Maximize"
+      },
+      {
+        "question": "برای چاپ صفحات فرد از کدام گزینه در کادر Print استفاده میشود؟",
+        "selected": "All Pages",
+        "correct": "Odd Page"
+      },
+      {
+        "question": "کلید میان بر گزینه ی Select All برای انتخاب، کدام گزینه است؟",
+        "selected": "Ctrl + A",
+        "correct": "Ctrl + A"
+      },
+      {
+        "question": "در کادر محاوره ای Border and Shading چه عملی را نمی توان انجام داد؟",
+        "selected": "تعیین رنگ متن داخل جدول",
+        "correct": "تعیین رنگ متن داخل جدول"
+      },
+      {
+        "question": "با استفاده از کدام جلوه میتوان به متن انعکاس داد؟",
+        "selected": "Glow",
+        "correct": "Reflection"
+      },
+      {
+        "question": "برای ایجاد کادر دور صفحه کدام تب از پنجره Border And Shading را انتخاب می کنیم ؟",
+        "selected": "Border",
+        "correct": "Page Border"
+      },
+      {
+        "question": "کدام گزینه سبب قرینه عمودی شکل می شود؟",
+        "selected": null,
+        "correct": "Flip Vertical"
+      }
+    ],
+    "date": "2026-12-28T10:24:47.928Z"
   }
 ]
