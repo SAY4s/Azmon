@@ -2156,5 +2156,88 @@
       }
     ],
     "date": "2026-12-28T18:30:04.104Z"
+  },
+  {
+    "name": "سعیده قبادی",
+    "nationalId": "5800015872",
+    "exam": "dip_graphics",
+    "score": 0,
+    "total": 14,
+    "percent": 0,
+    "wrong": 0,
+    "unanswered": 14,
+    "answers": [
+      {
+        "question": "برای چیدن رنگ تصویر و انتخاب آن به‌عنوان رنگ پیش‌فرض از کدام ابزار استفاده می‌شود؟",
+        "selected": null,
+        "correct": "Eyedropper Tool"
+      },
+      {
+        "question": "برای اجرای آخرین فیلتر اعمال‌شده از کدام کلید میان‌بر استفاده می‌شود؟",
+        "selected": null,
+        "correct": "Ctrl + F"
+      },
+      {
+        "question": "از کدام مد رنگ برای ایجاد تصاویر تلویزیون و صفحه نمایش استفاده می‌شود؟",
+        "selected": null,
+        "correct": "RGB"
+      },
+      {
+        "question": "در پنجره‌ی Gallery Filter کدام دسته فیلترهای هنری هستند و کار شبیه‌سازی نقاشی را انجام می‌دهند؟",
+        "selected": null,
+        "correct": "Artistic"
+      },
+      {
+        "question": "با استفاده از کدام ابزار می‌توان الگوهای از پیش طراحی‌شده را روی یک تصویر مانند یک مُهر انداخت؟",
+        "selected": null,
+        "correct": "Pattern Stamp"
+      },
+      {
+        "question": "جهت ادغام لایه‌های انتخاب‌شده کدام گزینه کاربرد دارد؟",
+        "selected": null,
+        "correct": "Merge Layers"
+      },
+      {
+        "question": "پسوند اصلی فایل‌های فتوشاپ چیست؟",
+        "selected": null,
+        "correct": "PSD"
+      },
+      {
+        "question": "برنامه فتوشاپ با کدام نمونه‌های رنگی سازگاری دارد؟",
+        "selected": null,
+        "correct": "همه موارد"
+      },
+      {
+        "question": "برای تصحیح لبه‌های انتخاب‌شده کدام گزینه کاربرد دارد؟",
+        "selected": null,
+        "correct": "Refine Edge"
+      },
+      {
+        "question": "با استفاده از کدام ابزار می‌توان تغییرات ایجادشده روی تصویر را به حالت قبل برگرداند؟",
+        "selected": null,
+        "correct": "History Brush"
+      },
+      {
+        "question": "برای استوانه‌ای کردن تصویر در کورل از کدام گزینه استفاده می‌شود؟",
+        "selected": null,
+        "correct": "Cylinder"
+      },
+      {
+        "question": "در کدام حالت کورل تصویر نقشه بیتی وارد شده را بهتر ردیابی می‌کند؟",
+        "selected": null,
+        "correct": "کیفیت بالاتر"
+      },
+      {
+        "question": "برای ترسیم بیضی از کدام ابزار می‌توان استفاده کرد؟",
+        "selected": null,
+        "correct": "Ellipse"
+      },
+      {
+        "question": "برای تغییر نام آیکن از کدام کلید تابعی استفاده می‌شود؟",
+        "selected": null,
+        "correct": "F2"
+      }
+    ],
+    "date": "2026-12-28T18:42:25.560Z"
   }
 ]
