@@ -15436,5 +15436,88 @@
       }
     ],
     "date": "2026-12-28T11:11:42.799Z"
+  },
+  {
+    "name": "مهدی خشکبارفروشها",
+    "nationalId": "4320794567",
+    "exam": "dip_typing",
+    "score": 11,
+    "total": 14,
+    "percent": 79,
+    "wrong": 3,
+    "unanswered": 0,
+    "answers": [
+      {
+        "question": "با استفاده از کدام گزینه می توان سطری را که مکان نما در آن قرار دارد انتخاب نمود؟",
+        "selected": "Select Column",
+        "correct": "Select Row"
+      },
+      {
+        "question": "برای حذف حروف قبل مکان نما از کدام گزینه استفاده میشود؟",
+        "selected": "Delete",
+        "correct": "Backspace"
+      },
+      {
+        "question": "برای تغییر یک تصویر در ابزار Picture از کدام گزینه ی منوی کلیک راست باید استفاده کرد؟",
+        "selected": "Change Picture",
+        "correct": "Change Picture"
+      },
+      {
+        "question": "با کلیک بر روی کدام ابزار متن به صورت اندیس بالا نوشته میشود؟",
+        "selected": "Superscript",
+        "correct": "Superscript"
+      },
+      {
+        "question": "با استفاده از کدام گزینه میتوان برای یک Symbol کلید میانبر ایجاد کرد؟",
+        "selected": "Shortcut Key",
+        "correct": "Shortcut Key"
+      },
+      {
+        "question": "برای درج ستون یا ستونها در سمت چپ ستون جاری در یک جدول از کدام گزینه استفاده میشود؟",
+        "selected": "Insert Left",
+        "correct": "Insert Left"
+      },
+      {
+        "question": "با فشردن کدام کلید محتویات جدول پاک میشود؟",
+        "selected": "Delete",
+        "correct": "Delete"
+      },
+      {
+        "question": "کدام فرمان برای رفتن به سطر یا صفحه ای دیگر از یک سند استفاده می شود",
+        "selected": "Go To",
+        "correct": "Go To"
+      },
+      {
+        "question": "با کلیک بر روی کدام گزینه متن در بالا و سمت راست خانه در جدول قرار میگیرد؟",
+        "selected": "Align Top Right",
+        "correct": "Align Top Right"
+      },
+      {
+        "question": "با استفاده از کدام گزینه می توان اشکال را به صورت افقی قرینه کرد؟",
+        "selected": "Flip Horizontal",
+        "correct": "Flip Horizontal"
+      },
+      {
+        "question": "کلید میانبر جهت اریب یا کج کردن متن کدام گزینه است؟",
+        "selected": "Ctrl + I",
+        "correct": "Ctrl + I"
+      },
+      {
+        "question": "برای چاپ رکورد جاری در یک ترکیب پستی کدام گزینه انتخاب می شود؟",
+        "selected": "Current Record",
+        "correct": "Current Record"
+      },
+      {
+        "question": "کدام مورد برای تبدیل جدول به متن و برعکس میباشد؟",
+        "selected": "Convert to text",
+        "correct": "Convert to text"
+      },
+      {
+        "question": "کدام گزینه جهت درج متن های هنری کاربرد دارد؟",
+        "selected": "Text Effects",
+        "correct": "Word Art"
+      }
+    ],
+    "date": "2026-12-28T11:18:32.916Z"
   }
 ]
