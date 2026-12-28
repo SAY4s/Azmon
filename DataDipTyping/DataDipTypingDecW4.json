@@ -17262,5 +17262,88 @@
       }
     ],
     "date": "2026-12-28T16:27:37.702Z"
+  },
+  {
+    "name": "علی باقری",
+    "nationalId": "1534088830",
+    "exam": "dip_typing",
+    "score": 7,
+    "total": 14,
+    "percent": 50,
+    "wrong": 7,
+    "unanswered": 0,
+    "answers": [
+      {
+        "question": "منظور از خط راهنما چیست؟",
+        "selected": "Leader",
+        "correct": "Leader"
+      },
+      {
+        "question": "برای ایجاد سرصفحه و پاصفحه ی مشترک برای تمام صفحه های سند کدام گزینه مناسب است؟",
+        "selected": "Footnote",
+        "correct": "Header & Footer"
+      },
+      {
+        "question": "کدام دسته از Shape شامل اشکال شبیه به ابر یا اشکال راهنما است؟",
+        "selected": "Callouts",
+        "correct": "Callouts"
+      },
+      {
+        "question": "با انتخاب کدام گزینه فقط صفحه ای که در آن هستید چاپ می شود؟",
+        "selected": "Print Selection",
+        "correct": "Print Current Page"
+      },
+      {
+        "question": "برای تغییر متن Word Art کدام گزینه صحیح است؟",
+        "selected": "کلیک راست روی متن -- Edit Text",
+        "correct": "کلیک راست روی متن -- Edit Text"
+      },
+      {
+        "question": "کدام دستور در Run برای اجرای برنامه ی ماشین حساب استفاده میشود؟",
+        "selected": "Calc",
+        "correct": "Calc"
+      },
+      {
+        "question": "با کلیک بر روی کدام گزینه متن در بالا و سمت راست خانه در جدول قرار میگیرد؟",
+        "selected": "Align Top Left",
+        "correct": "Align Top Right"
+      },
+      {
+        "question": "انتخاب کدام گزینه سبب ضخیم شدن متن میشود؟",
+        "selected": "Bold",
+        "correct": "Bold"
+      },
+      {
+        "question": "برای درج یک نمودار یا Chart از کدام منو استفاده میکنیم؟",
+        "selected": "Insert",
+        "correct": "Insert"
+      },
+      {
+        "question": "از کدام حالت نمایش برای طراحی صفحه وب در محیط Word استفاده میشود؟",
+        "selected": "Web Layout",
+        "correct": "Web Layout"
+      },
+      {
+        "question": "پسوند فایلهای الگو در نرم افزار Word2019 چیست؟",
+        "selected": "Tem",
+        "correct": "Dotx"
+      },
+      {
+        "question": "کدام نوع تب ، تب میله ای نام دارد؟",
+        "selected": "Center",
+        "correct": "Bar"
+      },
+      {
+        "question": "برای رمزگذاری فایل در هنگام ذخیره سازی کدام گزینه باید انتخاب شود؟",
+        "selected": "Security Options",
+        "correct": "General Option"
+      },
+      {
+        "question": "اشکال هندسی پایه در کدام قسمت از ابزار Shape قرار دارند؟",
+        "selected": "Block Arrows",
+        "correct": "Basic Shapes"
+      }
+    ],
+    "date": "2026-12-28T16:28:22.222Z"
   }
 ]
