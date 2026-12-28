@@ -19005,5 +19005,88 @@
       }
     ],
     "date": "2026-12-28T20:24:25.151Z"
+  },
+  {
+    "name": "مبینا شاهباز",
+    "nationalId": "0200761821",
+    "exam": "dip_typing",
+    "score": 5,
+    "total": 14,
+    "percent": 36,
+    "wrong": 9,
+    "unanswered": 0,
+    "answers": [
+      {
+        "question": "با استفاده از کدام ابزار می توان قالب بندی یک متن را روی متن دیگر کپی کرد؟",
+        "selected": "Copy",
+        "correct": "Format Painter"
+      },
+      {
+        "question": "برای تغییر رنگ پس زمینه ی خانه های جدول از کدام گزینه استفاده میشود؟",
+        "selected": "Borders",
+        "correct": "Shading"
+      },
+      {
+        "question": "با انتخاب کدام گزینه میتوان یک طیف رنگی را روی پس زمینه صفحه قرار داد؟",
+        "selected": "Texture",
+        "correct": "Gradient"
+      },
+      {
+        "question": "با استفاده از کدام گزینه میتوان عمل جایگزینی را به صورت یکجا بر روی کلیه ی كلمات متن انجام داد؟",
+        "selected": "Replace All",
+        "correct": "Replace All"
+      },
+      {
+        "question": "کدام گزینه برای تعیین و تغییر رنگ خطوط جدول مناسب است؟",
+        "selected": "Pen Color",
+        "correct": "Pen Color"
+      },
+      {
+        "question": "کلید میانبر عمل Paste کدام است؟",
+        "selected": "Ctrl + V",
+        "correct": "Ctrl + V"
+      },
+      {
+        "question": "با استفاده از کدام قابلیت میتوان عبارتها را به صورت خلاصه تایپ کرد و تکمیل آن را به برنامه ی Word سپرد؟",
+        "selected": "Auto Format",
+        "correct": "Auto Correct"
+      },
+      {
+        "question": "نام فایل جاری در کدام بخش از پنجره ی Word دیده میشود؟",
+        "selected": "نوار وضعیت",
+        "correct": "نوار عنوان"
+      },
+      {
+        "question": "کدام گزینه از کاربردهای Tab نمیباشد؟",
+        "selected": "شماره بندی",
+        "correct": "شماره بندی"
+      },
+      {
+        "question": "انتخاب کدام گزینه در منوی View سبب نمایش خطوط شبکه در صفحه می شود؟",
+        "selected": "Thumbnails",
+        "correct": "Gridlines"
+      },
+      {
+        "question": "کلید میان بر گزینه ی Redo چیست؟",
+        "selected": "Ctrl + U",
+        "correct": "Ctrl + Y"
+      },
+      {
+        "question": "کدام گزینه برای نشانه گذاری یک سند به کار میرود؟",
+        "selected": "Footnote",
+        "correct": "Bookmark"
+      },
+      {
+        "question": "از کدام گزینه برای تعیین نحوه ی نمایش و قالب بندی شماره ها استفاده میشود؟",
+        "selected": "Number Format",
+        "correct": "Number Format"
+      },
+      {
+        "question": "برای ایجاد شیرازه جهت سیمی یا صحافی کردن صفحات باید ......... را تنظیم کنیم",
+        "selected": "Border",
+        "correct": "Gutter"
+      }
+    ],
+    "date": "2026-12-28T20:28:08.770Z"
   }
 ]
