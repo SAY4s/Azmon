@@ -17760,5 +17760,88 @@
       }
     ],
     "date": "2026-12-28T16:57:26.463Z"
+  },
+  {
+    "name": "فرشته زراعت کار",
+    "nationalId": "5099185177",
+    "exam": "dip_typing",
+    "score": 8,
+    "total": 14,
+    "percent": 57,
+    "wrong": 6,
+    "unanswered": 0,
+    "answers": [
+      {
+        "question": "برای درج پاورقی از کدام گزینه استفاده میشود؟",
+        "selected": "Footnote",
+        "correct": "Footnote"
+      },
+      {
+        "question": "برای تایپ سریع برآمدگیهای کوچک روی صفحه کلید بر روی کدام کلیدها قرار دارند؟",
+        "selected": "F,J",
+        "correct": "F,J"
+      },
+      {
+        "question": "سبک1 Heading برای ................مورد استفاده قرار می گیرد.",
+        "selected": "عنوان ابتدای متن",
+        "correct": "عنوان ابتدای متن"
+      },
+      {
+        "question": "با انتخاب کدام گزینه متن در وسط و چپ خانه جدول قرار می گیرد؟",
+        "selected": "Align Left",
+        "correct": "Align Center Left"
+      },
+      {
+        "question": "برای ذخیره یک فایل با نام دیگر و یا در مسیر دیگر کدام گزینه مناسب است؟",
+        "selected": "Save As",
+        "correct": "Save As"
+      },
+      {
+        "question": "کدام نوع تب ، تب میله ای نام دارد؟",
+        "selected": "Bar",
+        "correct": "Bar"
+      },
+      {
+        "question": "جهت تعیین فاصله ی بین خطوط به صورت دقیق با یک عدد از کدام گزینه استفاده می شود؟",
+        "selected": "Single",
+        "correct": "Exactly"
+      },
+      {
+        "question": "برای چاپ صفحات زوج از کدام گزینه در کادر Print استفاده میشود؟",
+        "selected": "Even Page",
+        "correct": "Even Page"
+      },
+      {
+        "question": "برای چاپ رکورد جاری در یک ترکیب پستی کدام گزینه انتخاب می شود؟",
+        "selected": "Current Record",
+        "correct": "Current Record"
+      },
+      {
+        "question": "انتخاب کدام گزینه سبب ادغام خانه های جدول میشود؟",
+        "selected": "Distribute",
+        "correct": "Merge"
+      },
+      {
+        "question": "کدام کلید برای درج یک سطر جدید در انتهای جدول مناسب است؟",
+        "selected": "Enter",
+        "correct": "Tab"
+      },
+      {
+        "question": "تفاوت حاشیه و تورفتگی چیست؟",
+        "selected": "تورفتگی برای پاراگراف خاصی است ولی حاشیه برای کل صفحه است.",
+        "correct": "تورفتگی برای پاراگراف خاصی است ولی حاشیه برای کل صفحه است."
+      },
+      {
+        "question": "کلید میان بر مخفی کردن نوار ریبون Ribbon کدام گزینه است؟",
+        "selected": "Shift+F1",
+        "correct": "CTRL+F1"
+      },
+      {
+        "question": "برای درج سطر یا سطرها در پایین سطر جاری کدام گزینه کاربرد دارد؟",
+        "selected": "Insert Rows Above",
+        "correct": "Insert Rows Below"
+      }
+    ],
+    "date": "2026-12-28T17:11:45.692Z"
   }
 ]
