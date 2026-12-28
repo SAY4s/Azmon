@@ -16100,5 +16100,88 @@
       }
     ],
     "date": "2026-12-28T13:33:37.300Z"
+  },
+  {
+    "name": "مهدی خشکبارفروشها",
+    "nationalId": "4320794567",
+    "exam": "dip_typing",
+    "score": 9,
+    "total": 14,
+    "percent": 64,
+    "wrong": 5,
+    "unanswered": 0,
+    "answers": [
+      {
+        "question": "با انتخاب کدام گزینه متن در وسط و چپ خانه جدول قرار می گیرد؟",
+        "selected": "Align Top Left",
+        "correct": "Align Center Left"
+      },
+      {
+        "question": "کدام نوع تب ، تب میله ای نام دارد؟",
+        "selected": "Bar",
+        "correct": "Bar"
+      },
+      {
+        "question": "کلید میان برگزینه New در Word چه می باشد؟",
+        "selected": "Ctrl + P",
+        "correct": "Ctrl + N"
+      },
+      {
+        "question": "کدام سبک زیر جز تقسیم بندی Style در Word به حساب می آید؟",
+        "selected": "گزینه 1 و 2 (Heading و Title)",
+        "correct": "گزینه 1 و 2 (Heading و Title)"
+      },
+      {
+        "question": "با فشردن کدام کلید محتویات جدول پاک میشود؟",
+        "selected": "Delete",
+        "correct": "Delete"
+      },
+      {
+        "question": "کلید میان بر گزینه ی Redo چیست؟",
+        "selected": "Ctrl + R",
+        "correct": "Ctrl + Y"
+      },
+      {
+        "question": "پسوند فایلهای الگو در نرم افزار Word2019 چیست؟",
+        "selected": "Docx",
+        "correct": "Dotx"
+      },
+      {
+        "question": "کدام گزینه جهت درج کادر متنی میباشد؟",
+        "selected": "WordArt",
+        "correct": "Textbox"
+      },
+      {
+        "question": "کدام گزینه سبب پیش فرض word است؟",
+        "selected": "Normal",
+        "correct": "Normal"
+      },
+      {
+        "question": "برای شماره گذاری صفحه ها در زبانه Insert از کدام ابزار استفاده می شود؟",
+        "selected": "Page Number",
+        "correct": "Page Number"
+      },
+      {
+        "question": "برای فقط خواندنی کردن یک فایل کدام گزینه کاربرد دارد؟",
+        "selected": "Read only",
+        "correct": "Read only"
+      },
+      {
+        "question": "کدام یک از Ribbonهای زیر برای درج گزینه ها در Word استفاده می شود؟",
+        "selected": "Insert",
+        "correct": "Insert"
+      },
+      {
+        "question": "با انتخاب کدام گزینه نوار Ribbon حداقل یا مینیمم می شود ؟",
+        "selected": "Minimize Ribbon",
+        "correct": "Minimize Ribbon"
+      },
+      {
+        "question": "برای تغییر یک تصویر در ابزار Picture از کدام گزینه ی منوی کلیک راست باید استفاده کرد؟",
+        "selected": "Change Picture",
+        "correct": "Change Picture"
+      }
+    ],
+    "date": "2026-12-28T13:37:52.149Z"
   }
 ]
