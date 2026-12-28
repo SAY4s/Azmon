@@ -14108,5 +14108,88 @@
       }
     ],
     "date": "2026-12-28T05:47:06.835Z"
+  },
+  {
+    "name": "مهدی خشکبارفروشها",
+    "nationalId": "4320794567",
+    "exam": "dip_typing",
+    "score": 10,
+    "total": 14,
+    "percent": 71,
+    "wrong": 4,
+    "unanswered": 0,
+    "answers": [
+      {
+        "question": "برای ذخیره یک فایل با نام دیگر و یا در مسیر دیگر کدام گزینه مناسب است؟",
+        "selected": "Save As",
+        "correct": "Save As"
+      },
+      {
+        "question": "کدام گزینه سبب قرینه عمودی شکل می شود؟",
+        "selected": "Flip Vertical",
+        "correct": "Flip Vertical"
+      },
+      {
+        "question": "با انتخاب کدام گزینه نوار Ribbon حداقل یا مینیمم می شود ؟",
+        "selected": "Minimize Ribbon",
+        "correct": "Minimize Ribbon"
+      },
+      {
+        "question": "با استفاده از کدام قابلیت میتوان عبارتها را به صورت خلاصه تایپ کرد و تکمیل آن را به برنامه ی Word سپرد؟",
+        "selected": "Auto Format",
+        "correct": "Auto Correct"
+      },
+      {
+        "question": "کلید میان بر گزینه ی Spelling & Grammar کدام گزینه است؟",
+        "selected": "Ctrl+F7",
+        "correct": "F7"
+      },
+      {
+        "question": "کلید میانبر جهت اریب یا کج کردن متن کدام گزینه است؟",
+        "selected": "Ctrl + I",
+        "correct": "Ctrl + I"
+      },
+      {
+        "question": "کدام یک از قابلیت های زیر در Word وجود دارد؟",
+        "selected": "همه موارد (تایپ، جدول، رسم شکل، فرمول نویسی)",
+        "correct": "همه موارد (تایپ، جدول، رسم شکل، فرمول نویسی)"
+      },
+      {
+        "question": "کدام گزینه جهت درج کادر متنی میباشد؟",
+        "selected": "WordArt",
+        "correct": "Textbox"
+      },
+      {
+        "question": "کدام کادر محل قرار گرفتن آدرس گیرنده اصلي است؟",
+        "selected": "To",
+        "correct": "To"
+      },
+      {
+        "question": "اگر بخواهیم کاغذ چاپ به صورت افقی و خوابیده باشد کدام گزینه باید در نظر گرفته شود؟",
+        "selected": "Landscape",
+        "correct": "Landscape"
+      },
+      {
+        "question": "با انتخاب کدام گزینه میتوان جهت کاغذ را به صورت خوابیده نمایش داد؟",
+        "selected": "Landscape",
+        "correct": "Landscape"
+      },
+      {
+        "question": "پسوند فایلهای ۲۰۱۹ Word چه میباشد؟",
+        "selected": "Docx",
+        "correct": "Docx"
+      },
+      {
+        "question": "کدام منو جهت لایه بندی و قالب بندی جدول کاربرد دارد؟",
+        "selected": "Insert",
+        "correct": "Layout"
+      },
+      {
+        "question": "در پنجره ی Font با انتخاب کدام گزینه حروف انگلیسی بزرگ نمایش داده میشوند و حرف اول از لحاظ گرافیکی بزرگتر میشود؟",
+        "selected": "Small Caps",
+        "correct": "Small Caps"
+      }
+    ],
+    "date": "2026-12-28T05:49:22.617Z"
   }
 ]
