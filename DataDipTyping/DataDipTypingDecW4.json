@@ -14772,5 +14772,88 @@
       }
     ],
     "date": "2026-12-28T09:19:37.849Z"
+  },
+  {
+    "name": "رویا کشاورز",
+    "nationalId": "4310013317",
+    "exam": "dip_typing",
+    "score": 14,
+    "total": 14,
+    "percent": 100,
+    "wrong": 0,
+    "unanswered": 0,
+    "answers": [
+      {
+        "question": "کدام گزینه برای تعیین و تغییر رنگ خطوط جدول مناسب است؟",
+        "selected": "Pen Color",
+        "correct": "Pen Color"
+      },
+      {
+        "question": "کلید میانبر جهت اریب یا کج کردن متن کدام گزینه است؟",
+        "selected": "Ctrl + I",
+        "correct": "Ctrl + I"
+      },
+      {
+        "question": "آیکن در گوشه پایین جدول چه عملی انجام میدهد؟",
+        "selected": "گزینه ۱ و ۲",
+        "correct": "گزینه ۱ و ۲"
+      },
+      {
+        "question": "برای ایجاد شیرازه جهت سیمی یا صحافی کردن صفحات باید ......... را تنظیم کنیم",
+        "selected": "Gutter",
+        "correct": "Gutter"
+      },
+      {
+        "question": "نوع خط چین تب در کدام قسمت مشخص میشود؟",
+        "selected": "Leader",
+        "correct": "Leader"
+      },
+      {
+        "question": "برای چاپ رکورد جاری در یک ترکیب پستی کدام گزینه انتخاب می شود؟",
+        "selected": "Current Record",
+        "correct": "Current Record"
+      },
+      {
+        "question": "از کدام گزینه برای تعیین نحوه ی نمایش و قالب بندی شماره ها استفاده میشود؟",
+        "selected": "Number Format",
+        "correct": "Number Format"
+      },
+      {
+        "question": "از کدام گزینه برای باز کردن یک فایل از قبل ذخیره شده استفاده میشود؟",
+        "selected": "Open",
+        "correct": "Open"
+      },
+      {
+        "question": "جهت ایجاد سند جدید در گزینه New کدام زیرگزینه را باید انتخاب کرد؟",
+        "selected": "Blank Document",
+        "correct": "Blank Document"
+      },
+      {
+        "question": "جهت چاپ پاکت نامه از کدام گزینه استفاده می شود؟",
+        "selected": "Envelopes",
+        "correct": "Envelopes"
+      },
+      {
+        "question": "Insert Symbol برای چه کاری کاربرد دارد؟",
+        "selected": "درج علائم ویژه",
+        "correct": "درج علائم ویژه"
+      },
+      {
+        "question": "برای درج یک نمودار یا Chart از کدام منو استفاده میکنیم؟",
+        "selected": "Insert",
+        "correct": "Insert"
+      },
+      {
+        "question": "کدام گزینه جهت درج کادر متنی میباشد؟",
+        "selected": "Textbox",
+        "correct": "Textbox"
+      },
+      {
+        "question": "در ترسیم ،اشکال کدام قسمت مربوط به اشاره گرهای بلوکی است؟",
+        "selected": "Block Arrows",
+        "correct": "Block Arrows"
+      }
+    ],
+    "date": "2026-12-28T09:24:07.735Z"
   }
 ]
