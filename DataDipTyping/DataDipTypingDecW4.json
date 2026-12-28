@@ -18175,5 +18175,88 @@
       }
     ],
     "date": "2026-12-28T17:27:25.906Z"
+  },
+  {
+    "name": "علیرضا بابائی",
+    "nationalId": "4322231438",
+    "exam": "dip_typing",
+    "score": 10,
+    "total": 14,
+    "percent": 71,
+    "wrong": 4,
+    "unanswered": 0,
+    "answers": [
+      {
+        "question": "در کدام گزینه میتوان تعداد سری های چاپ سند را تعیین کرد؟",
+        "selected": "Collated",
+        "correct": "Copies"
+      },
+      {
+        "question": "کدام روش برای غیر فعال کردن سر صفحه مناسب میباشد؟",
+        "selected": "همه موارد",
+        "correct": "همه موارد"
+      },
+      {
+        "question": "با کلیک بر روی کدام گزینه متن در بالا و سمت راست خانه در جدول قرار میگیرد؟",
+        "selected": "Align Top Right",
+        "correct": "Align Top Right"
+      },
+      {
+        "question": "برای حذف تمام Tabها از کدام دکمه استفاده می شود؟",
+        "selected": "Delete",
+        "correct": "Clear All"
+      },
+      {
+        "question": "با انتخاب کدام گزینه فقط صفحه ای که در آن هستید چاپ می شود؟",
+        "selected": "Custom Print",
+        "correct": "Print Current Page"
+      },
+      {
+        "question": "برای داشتن انتخاب ،آزاد کدام کلید را هنگام انتخاب باید پایین نگه داشت؟",
+        "selected": "Alt",
+        "correct": "Alt"
+      },
+      {
+        "question": "کلید میان بر گزینه ی Select All برای انتخاب، کدام گزینه است؟",
+        "selected": "Ctrl + A",
+        "correct": "Ctrl + A"
+      },
+      {
+        "question": "کلید میانبر جهت وسط چین کردن پاراگراف کدام گزینه است؟",
+        "selected": "Ctrl + E",
+        "correct": "Ctrl + E"
+      },
+      {
+        "question": "کدام گزینه سبب میشود متن به صورت کج و مورب نمایش داده شود؟",
+        "selected": "Italic",
+        "correct": "Italic"
+      },
+      {
+        "question": "کدام نوع تب ، تب میله ای نام دارد؟",
+        "selected": "Bar",
+        "correct": "Bar"
+      },
+      {
+        "question": "برای ایجاد سبکهای عادی از کدام گزینه باید استفاده کرد؟",
+        "selected": "Normal",
+        "correct": "Normal"
+      },
+      {
+        "question": "کلید میان بر گزینه ی Word Count کدام مورد است؟",
+        "selected": "F7",
+        "correct": "Ctrl + Shift + G"
+      },
+      {
+        "question": "Insert Symbol برای چه کاری کاربرد دارد؟",
+        "selected": "درج علائم ویژه",
+        "correct": "درج علائم ویژه"
+      },
+      {
+        "question": "کدام کلید مکان نما را به صفحه قبل یا صفحات بالایی منتقل میکند؟",
+        "selected": "Page Up",
+        "correct": "Page Up"
+      }
+    ],
+    "date": "2026-12-28T17:41:33.723Z"
   }
 ]
