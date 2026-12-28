@@ -18258,5 +18258,88 @@
       }
     ],
     "date": "2026-12-28T17:41:33.723Z"
+  },
+  {
+    "name": "فرشته زراعت کار",
+    "nationalId": "5099185177",
+    "exam": "dip_typing",
+    "score": 13,
+    "total": 14,
+    "percent": 93,
+    "wrong": 1,
+    "unanswered": 0,
+    "answers": [
+      {
+        "question": "کدام گزینه جهت درج کادر متنی میباشد؟",
+        "selected": "Textbox",
+        "correct": "Textbox"
+      },
+      {
+        "question": "کدام گزینه سبب میشود تا یک خانه به جدول اضافه شود و بقیه ی خانه ها به پایین حرکت کنند؟",
+        "selected": "Shift Cells Down",
+        "correct": "Shift Cells Down"
+      },
+      {
+        "question": "کدام گزینه از کاربردهای Tab نمیباشد؟",
+        "selected": "شماره بندی",
+        "correct": "شماره بندی"
+      },
+      {
+        "question": "انتخاب کدام گزینه در منوی View سبب نمایش خطوط شبکه در صفحه می شود؟",
+        "selected": "Gridlines",
+        "correct": "Gridlines"
+      },
+      {
+        "question": "برای تنظیم تضاد رنگ تصویر از کدام ابزار استفاده میشود؟",
+        "selected": "Contrast",
+        "correct": "Contrast"
+      },
+      {
+        "question": "برای چاپ صفحات فرد از کدام گزینه در کادر Print استفاده میشود؟",
+        "selected": "Odd Page",
+        "correct": "Odd Page"
+      },
+      {
+        "question": "کلید میان بر گزینه ی Redo چیست؟",
+        "selected": "Ctrl + Y",
+        "correct": "Ctrl + Y"
+      },
+      {
+        "question": "با انتخاب کدام گزینه از قسمت Section Breaks ، بخش جدید در صفحه های فرد تولید میشود؟",
+        "selected": "Odd Page",
+        "correct": "Odd Page"
+      },
+      {
+        "question": "برای تغییر یک تصویر در ابزار Picture از کدام گزینه ی منوی کلیک راست باید استفاده کرد؟",
+        "selected": "Change Picture",
+        "correct": "Change Picture"
+      },
+      {
+        "question": "کدام دستور ستونها را حذف می کند؟",
+        "selected": "Delete Columns",
+        "correct": "Delete Columns"
+      },
+      {
+        "question": "برای درج شماره صفحه از کدام گزینه می توان استفاده کرد؟",
+        "selected": "Page Number",
+        "correct": "Page Number"
+      },
+      {
+        "question": "برای ایجاد سبک از کدام گزینه باید استفاده کرد؟",
+        "selected": "Style",
+        "correct": "Style"
+      },
+      {
+        "question": "کلید میان بر Hyperlink کدام گزینه است؟",
+        "selected": "Ctrl +L",
+        "correct": "Ctrl +K"
+      },
+      {
+        "question": "تفاوت حاشیه و تورفتگی چیست؟",
+        "selected": "تورفتگی برای پاراگراف خاصی است ولی حاشیه برای کل صفحه است.",
+        "correct": "تورفتگی برای پاراگراف خاصی است ولی حاشیه برای کل صفحه است."
+      }
+    ],
+    "date": "2026-12-28T17:41:35.119Z"
   }
 ]
