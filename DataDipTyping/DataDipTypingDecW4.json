@@ -20997,5 +20997,88 @@
       }
     ],
     "date": "2026-12-29T11:34:19.974Z"
+  },
+  {
+    "name": "مهدی خشکبارفروشها",
+    "nationalId": "4320794567",
+    "exam": "dip_typing",
+    "score": 14,
+    "total": 14,
+    "percent": 100,
+    "wrong": 0,
+    "unanswered": 0,
+    "answers": [
+      {
+        "question": "کاربرد Firstline در تورفتگی چیست ؟",
+        "selected": "تورفتگی خط اول پارگراف",
+        "correct": "تورفتگی خط اول پارگراف"
+      },
+      {
+        "question": "کدام ابزار سبب پاک شدن فرمت انتخاب شده برای متن میشود؟",
+        "selected": "Clear Formating",
+        "correct": "Clear Formating"
+      },
+      {
+        "question": "اگر زیر واژه ای که به لاتین نوشته شده است، خط موج دار قرمز کشیده شود به چه معناست؟",
+        "selected": "غلط املایی دارد",
+        "correct": "غلط املایی دارد"
+      },
+      {
+        "question": "در کادر محاوره ای Border and Shading چه عملی را نمی توان انجام داد؟",
+        "selected": "تعیین رنگ متن داخل جدول",
+        "correct": "تعیین رنگ متن داخل جدول"
+      },
+      {
+        "question": "برای از بین بردن رنگ زمینه کدام گزینه مناسب است؟",
+        "selected": "No Color",
+        "correct": "No Color"
+      },
+      {
+        "question": "برای چپ چین کردن پاراگراف از کدام ابزار می توان استفاده کرد؟",
+        "selected": "Align Left",
+        "correct": "Align Left"
+      },
+      {
+        "question": "آیکن در گوشه پایین جدول چه عملی انجام میدهد؟",
+        "selected": "گزینه ۱ و ۲",
+        "correct": "گزینه ۱ و ۲"
+      },
+      {
+        "question": "برای ایجاد فاصله خالی به اندازه یک کاراکتر در ،متن کدام کلید مناسب است؟",
+        "selected": "Space",
+        "correct": "Space"
+      },
+      {
+        "question": "با استفاده از کدام گزینه میتوان اشکال را گروه بندی کرد؟",
+        "selected": "Group",
+        "correct": "Group"
+      },
+      {
+        "question": "با استفاده از کدام جلوه میتوان به متن انعکاس داد؟",
+        "selected": "Reflection",
+        "correct": "Reflection"
+      },
+      {
+        "question": "تب TAB مربوط به اعداد کدام گزینه است؟",
+        "selected": "Decimal",
+        "correct": "Decimal"
+      },
+      {
+        "question": "برای درج سطر یا سطرها در پایین سطر جاری کدام گزینه کاربرد دارد؟",
+        "selected": "Insert Rows Below",
+        "correct": "Insert Rows Below"
+      },
+      {
+        "question": "با کلیک بر روی کدام ابزار متن به صورت اندیس بالا نوشته میشود؟",
+        "selected": "Superscript",
+        "correct": "Superscript"
+      },
+      {
+        "question": "با انتخاب کدام گزینه میتوان متن را به صورت اندیس پایین نمایش داد؟",
+        "selected": "Subscript",
+        "correct": "Subscript"
+      }
+    ],
+    "date": "2026-12-29T12:37:55.242Z"
   }
 ]
