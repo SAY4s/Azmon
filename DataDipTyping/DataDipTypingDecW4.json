@@ -24068,5 +24068,88 @@
       }
     ],
     "date": "2026-12-29T17:01:58.967Z"
+  },
+  {
+    "name": "زهرا الیاسی",
+    "nationalId": "0314322019",
+    "exam": "dip_typing",
+    "score": 10,
+    "total": 14,
+    "percent": 71,
+    "wrong": 4,
+    "unanswered": 0,
+    "answers": [
+      {
+        "question": "برای رنگ کردن داخل یک شکل از کدام گزینه ی زبانه Drawing Tools استفاده میشود؟",
+        "selected": "Shape Effects",
+        "correct": "Shape Fill"
+      },
+      {
+        "question": "کلید میانبر پنجره ی Font جهت تنظیمات قالب بندی کدام گزینه است؟",
+        "selected": "Ctrl + F",
+        "correct": "Ctrl + D"
+      },
+      {
+        "question": "اگر بخواهیم کاغذ چاپ به صورت افقی و خوابیده باشد کدام گزینه باید در نظر گرفته شود؟",
+        "selected": "Landscape",
+        "correct": "Landscape"
+      },
+      {
+        "question": "اگر بخواهیم هنگام طراحی ،شکل دایره رسم ،کنیم کدام کلید را باید نگه داریم؟",
+        "selected": "Shift",
+        "correct": "Shift"
+      },
+      {
+        "question": "برای قرار دادن شماره صفحه در حاشیه های کاغذ یا اطراف آن کدام گزینه کاربرد دارد؟",
+        "selected": "Page Margins",
+        "correct": "Page Margins"
+      },
+      {
+        "question": "با استفاده از کدام قابلیت میتوان عبارتها را به صورت خلاصه تایپ کرد و تکمیل آن را به برنامه ی Word سپرد؟",
+        "selected": "Auto Correct",
+        "correct": "Auto Correct"
+      },
+      {
+        "question": "کدام سبک زیر جز تقسیم بندی Style در Word به حساب می آید؟",
+        "selected": "گزینه 1 و 2 (Heading و Title)",
+        "correct": "گزینه 1 و 2 (Heading و Title)"
+      },
+      {
+        "question": "برای چاپ رکورد جاری در یک ترکیب پستی کدام گزینه انتخاب می شود؟",
+        "selected": "Current Record",
+        "correct": "Current Record"
+      },
+      {
+        "question": "جهت تعیین فاصله ی بین خطوط به صورت دقیق با یک عدد از کدام گزینه استفاده می شود؟",
+        "selected": "Single",
+        "correct": "Exactly"
+      },
+      {
+        "question": "کدام منو جهت لایه بندی و قالب بندی جدول کاربرد دارد؟",
+        "selected": "Design",
+        "correct": "Layout"
+      },
+      {
+        "question": "برای ایجاد پیوند بین فایلها و آدرسهای اینترنتی از کدام گزینه می توان استفاده نمود؟",
+        "selected": "Hyperlink",
+        "correct": "Hyperlink"
+      },
+      {
+        "question": "برای چسباندن همه اطلاعات موجود در حافظه موقت به نقطه ی جاری از کدام گزینه میتوان استفاده کرد؟",
+        "selected": "Paste All",
+        "correct": "Paste All"
+      },
+      {
+        "question": "برای حذف حروف قبل مکان نما از کدام گزینه استفاده میشود؟",
+        "selected": "Backspace",
+        "correct": "Backspace"
+      },
+      {
+        "question": "کدام گزینه سبب قرینه عمودی شکل می شود؟",
+        "selected": "Flip Vertical",
+        "correct": "Flip Vertical"
+      }
+    ],
+    "date": "2026-12-29T17:04:54.216Z"
   }
 ]
