@@ -22574,5 +22574,88 @@
       }
     ],
     "date": "2026-12-29T16:18:53.774Z"
+  },
+  {
+    "name": "زهرا الیاسی",
+    "nationalId": "0314322019",
+    "exam": "dip_typing",
+    "score": 9,
+    "total": 14,
+    "percent": 64,
+    "wrong": 5,
+    "unanswered": 0,
+    "answers": [
+      {
+        "question": "اندازه ی پیش فرض Tab چند سانتی متر میباشد؟",
+        "selected": "1.5",
+        "correct": "1.27"
+      },
+      {
+        "question": "اگر زیر واژه ای که به لاتین نوشته شده است، خط موج دار قرمز کشیده شود به چه معناست؟",
+        "selected": "غلط املایی دارد",
+        "correct": "غلط املایی دارد"
+      },
+      {
+        "question": "کدام یک از گزینه های زیر برای پیدا کردن افراد تکراری در داخل لیست گیرندگان به کار میرود؟",
+        "selected": "Find Duplicate",
+        "correct": "Find Duplicate"
+      },
+      {
+        "question": "برای ایجاد یک پس زمینه محو شده بر روی صفحات از کدام دستور استفاده میشود؟",
+        "selected": "Watermark",
+        "correct": "Watermark"
+      },
+      {
+        "question": "کدام دسته از Shape شامل اشکال شبیه به ابر یا اشکال راهنما است؟",
+        "selected": "Callouts",
+        "correct": "Callouts"
+      },
+      {
+        "question": "برای اصلاح گرامر و املاء از کدام گزینه استفاده میشود؟",
+        "selected": "Spelling & Grammar",
+        "correct": "Spelling & Grammar"
+      },
+      {
+        "question": "کدام دستور در Run برای اجرای برنامه ی ماشین حساب استفاده میشود؟",
+        "selected": "Calc",
+        "correct": "Calc"
+      },
+      {
+        "question": "انتخاب کدام گزینه سبب میشود کلمه ی خطادار به فرهنگ لغات اضافه شود؟",
+        "selected": "Change",
+        "correct": "Add to Dictionary"
+      },
+      {
+        "question": "کلید میان بر مخفی کردن نوار ریبون Ribbon کدام گزینه است؟",
+        "selected": "CTRL+F1",
+        "correct": "CTRL+F1"
+      },
+      {
+        "question": "برای ایجاد شیرازه جهت سیمی یا صحافی کردن صفحات باید ......... را تنظیم کنیم",
+        "selected": "Margin",
+        "correct": "Gutter"
+      },
+      {
+        "question": "با کلیک بر روی کدام گزینه متن در بالا و سمت راست خانه در جدول قرار میگیرد؟",
+        "selected": "Align Bottom Right",
+        "correct": "Align Top Right"
+      },
+      {
+        "question": "با انتخاب کدام گزینه از قسمت Section Breaks ، بخش جدید در صفحه های فرد تولید میشود؟",
+        "selected": "Odd Page",
+        "correct": "Odd Page"
+      },
+      {
+        "question": "با استفاده از کدام گزینه میتوان برای یک Symbol کلید میانبر ایجاد کرد؟",
+        "selected": "Shortcut Key",
+        "correct": "Shortcut Key"
+      },
+      {
+        "question": "کدام کلید برای لغو عملیات کاربرد دارد؟",
+        "selected": "Enter",
+        "correct": "Esc"
+      }
+    ],
+    "date": "2026-12-29T16:22:15.981Z"
   }
 ]
