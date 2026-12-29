@@ -23321,5 +23321,88 @@
       }
     ],
     "date": "2026-12-29T16:41:57.542Z"
+  },
+  {
+    "name": "زهرا الیاسی",
+    "nationalId": "0314322019",
+    "exam": "dip_typing",
+    "score": 8,
+    "total": 14,
+    "percent": 57,
+    "wrong": 6,
+    "unanswered": 0,
+    "answers": [
+      {
+        "question": "در هنگام درج جدول با استفاده از کدام گزینه میتوان مقدار ثابتی را برای عرض ستونهای جدول در نظر گرفت؟",
+        "selected": "Fixed Column Width",
+        "correct": "Fixed Column Width"
+      },
+      {
+        "question": "برای چسباندن همه اطلاعات موجود در حافظه موقت به نقطه ی جاری از کدام گزینه میتوان استفاده کرد؟",
+        "selected": "Paste All",
+        "correct": "Paste All"
+      },
+      {
+        "question": "اشکال هندسی پایه در کدام قسمت از ابزار Shape قرار دارند؟",
+        "selected": "Basic Shapes",
+        "correct": "Basic Shapes"
+      },
+      {
+        "question": "بعد از رسم جدول کدام زبانه ها به Ribbon اضافه میشوند؟",
+        "selected": "Insert -- Design",
+        "correct": "Layout -- Design"
+      },
+      {
+        "question": "کدام گزینه یک ستون در سمت چپ ستون جاری اضافه میکند؟",
+        "selected": "Insert Column to the Left",
+        "correct": "Insert Column to the Left"
+      },
+      {
+        "question": "با استفاده از کدام گزینه می توان یک صفحه ی جدید با طرح خاص ایجاد کرد ؟",
+        "selected": "Blank Page",
+        "correct": "Cover Page"
+      },
+      {
+        "question": "کدام یک از گزینه های زیر برای پیدا کردن افراد تکراری در داخل لیست گیرندگان به کار میرود؟",
+        "selected": "Advanced Find",
+        "correct": "Find Duplicate"
+      },
+      {
+        "question": "کدام گزینه جهت کاغذ را عمودی و ایستاده تنظیم می کند؟",
+        "selected": "A4",
+        "correct": "Portrait"
+      },
+      {
+        "question": "پسوند فایلهای ۲۰۱۹ Word چه میباشد؟",
+        "selected": "Doc",
+        "correct": "Docx"
+      },
+      {
+        "question": "اشکال مربوط به طراحی فلوچارت در کدام قسمت وجود دارد؟",
+        "selected": "Flowchart",
+        "correct": "Flowchart"
+      },
+      {
+        "question": "برای حذف حروف قبل مکان نما از کدام گزینه استفاده میشود؟",
+        "selected": "Backspace",
+        "correct": "Backspace"
+      },
+      {
+        "question": "با کدام گزینه یا ابزار می توان فاصله ی بین خطوط را تنظیم کرد؟",
+        "selected": "Line Spacing",
+        "correct": "Line Spacing"
+      },
+      {
+        "question": "برای تغییر رنگ و ضخامت خطوط اطراف شکل در منوی Format از کدام گزینه استفاده می شود؟",
+        "selected": "Shape Fill",
+        "correct": "Shape Outline"
+      },
+      {
+        "question": "کدام مورد برای تبدیل جدول به متن و برعکس میباشد؟",
+        "selected": "Convert to text",
+        "correct": "Convert to text"
+      }
+    ],
+    "date": "2026-12-29T16:42:27.219Z"
   }
 ]
