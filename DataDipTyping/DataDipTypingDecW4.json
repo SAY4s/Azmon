@@ -25230,5 +25230,88 @@
       }
     ],
     "date": "2026-12-29T18:23:41.464Z"
+  },
+  {
+    "name": "محبوبه فلاح خرمرودی",
+    "nationalId": "5170027664",
+    "exam": "dip_typing",
+    "score": 14,
+    "total": 14,
+    "percent": 100,
+    "wrong": 0,
+    "unanswered": 0,
+    "answers": [
+      {
+        "question": "برای تنظیم تضاد رنگ تصویر از کدام ابزار استفاده میشود؟",
+        "selected": "Contrast",
+        "correct": "Contrast"
+      },
+      {
+        "question": "با استفاده از کدام گزینه می توان سطری را که مکان نما در آن قرار دارد انتخاب نمود؟",
+        "selected": "Select Row",
+        "correct": "Select Row"
+      },
+      {
+        "question": "برای ایجاد شماره صفحه در محل مکان نما ، از کدام گزینه استفاده می شود؟",
+        "selected": "Current Position",
+        "correct": "Current Position"
+      },
+      {
+        "question": "کدام یک از برنامه های زیر جزء واژه پردازها محسوب میشود؟",
+        "selected": "Word",
+        "correct": "Word"
+      },
+      {
+        "question": "برای تغییر رنگ و ضخامت خطوط اطراف شکل در منوی Format از کدام گزینه استفاده می شود؟",
+        "selected": "Shape Outline",
+        "correct": "Shape Outline"
+      },
+      {
+        "question": "با انتخاب کدام گزینه میتوان جهت کاغذ را به صورت خوابیده نمایش داد؟",
+        "selected": "Landscape",
+        "correct": "Landscape"
+      },
+      {
+        "question": "کلید میانبر جهت اریب یا کج کردن متن کدام گزینه است؟",
+        "selected": "Ctrl + I",
+        "correct": "Ctrl + I"
+      },
+      {
+        "question": "انتخاب کدام گزینه سبب میشود تا متن از هر دو جهت عمودی و افقی در وسط سلول قرار گیرد؟",
+        "selected": "Align Center",
+        "correct": "Align Center"
+      },
+      {
+        "question": "برای ایجاد سبکهای عادی از کدام گزینه باید استفاده کرد؟",
+        "selected": "Normal",
+        "correct": "Normal"
+      },
+      {
+        "question": "جهت چاپ پاکت نامه از کدام گزینه استفاده می شود؟",
+        "selected": "Envelopes",
+        "correct": "Envelopes"
+      },
+      {
+        "question": "برای درج یک نمودار یا Chart از کدام منو استفاده میکنیم؟",
+        "selected": "Insert",
+        "correct": "Insert"
+      },
+      {
+        "question": "برای شکستگی متن در اطراف یک تصویر از کدام گزینه استفاده می شود؟",
+        "selected": "Wrap Text",
+        "correct": "Wrap Text"
+      },
+      {
+        "question": "با فشردن کدام دکمه میتوان به ابتدای سطر جاری منتقل شد؟",
+        "selected": "Home",
+        "correct": "Home"
+      },
+      {
+        "question": "برای تایپ سریع برآمدگیهای کوچک روی صفحه کلید بر روی کدام کلیدها قرار دارند؟",
+        "selected": "F,J",
+        "correct": "F,J"
+      }
+    ],
+    "date": "2026-12-29T19:09:44.832Z"
   }
 ]
