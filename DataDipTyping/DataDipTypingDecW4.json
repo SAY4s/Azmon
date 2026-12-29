@@ -22408,5 +22408,88 @@
       }
     ],
     "date": "2026-12-29T16:18:03.076Z"
+  },
+  {
+    "name": "زهرا الیاسی",
+    "nationalId": "0314322019",
+    "exam": "dip_typing",
+    "score": 7,
+    "total": 14,
+    "percent": 50,
+    "wrong": 7,
+    "unanswered": 0,
+    "answers": [
+      {
+        "question": "برای تنظیم تورفتگی در word میتوان ..............",
+        "selected": "همه موارد",
+        "correct": "همه موارد"
+      },
+      {
+        "question": "برای درج شماره صفحه از کدام گزینه می توان استفاده کرد؟",
+        "selected": "Page Number",
+        "correct": "Page Number"
+      },
+      {
+        "question": "کدام گزینه برای نشانه گذاری یک سند به کار میرود؟",
+        "selected": "Bookmark",
+        "correct": "Bookmark"
+      },
+      {
+        "question": "با استفاده از کدام گزینه می توان سطری را که مکان نما در آن قرار دارد انتخاب نمود؟",
+        "selected": "Select Column",
+        "correct": "Select Row"
+      },
+      {
+        "question": "کدام دستور برای تقسیم کردن یک سلول به چند سلول مناسب است؟",
+        "selected": "دستور Distribute Rows",
+        "correct": "دستور Split Cells"
+      },
+      {
+        "question": "کلید میانبر ۱.۵ برابر کردن فاصله ی بین خطوط پاراگراف چیست؟",
+        "selected": "Ctrl + 1",
+        "correct": "Ctrl + 5"
+      },
+      {
+        "question": "با فشردن کدام دکمه مکان نما به انتهای سطر منتقل میشود؟",
+        "selected": "End",
+        "correct": "End"
+      },
+      {
+        "question": "کاربرد Firstline در تورفتگی چیست ؟",
+        "selected": "تورفتگی همه خطوط",
+        "correct": "تورفتگی خط اول پارگراف"
+      },
+      {
+        "question": "جهت ایجاد سند جدید در گزینه New کدام زیرگزینه را باید انتخاب کرد؟",
+        "selected": "Template",
+        "correct": "Blank Document"
+      },
+      {
+        "question": "برای ایجاد پیوند بین فایلها و آدرسهای اینترنتی از کدام گزینه می توان استفاده نمود؟",
+        "selected": "Hyperlink",
+        "correct": "Hyperlink"
+      },
+      {
+        "question": "با کدام گزینه میتوان متن های روزنامه ای ایجاد کرد؟",
+        "selected": "Text Box",
+        "correct": "Column"
+      },
+      {
+        "question": "جهت حذف Watermark کدام گزینه کاربرد دارد؟",
+        "selected": "Remove Watermark",
+        "correct": "Remove Watermark"
+      },
+      {
+        "question": "از کدام گزینه برای باز کردن یک فایل از قبل ذخیره شده استفاده میشود؟",
+        "selected": "Open",
+        "correct": "Open"
+      },
+      {
+        "question": "اگر در هنگام حذف یک سل در جدول بخواهیم سطر شامل شونده آن خانه را حذف کنیم چه گزینه ای باید انتخاب شود؟",
+        "selected": "Delete entire column",
+        "correct": "Delete entire row"
+      }
+    ],
+    "date": "2026-12-29T16:18:44.362Z"
   }
 ]
