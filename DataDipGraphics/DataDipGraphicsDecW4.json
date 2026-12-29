@@ -2405,5 +2405,88 @@
       }
     ],
     "date": "2026-12-28T20:32:31.763Z"
+  },
+  {
+    "name": "سعیده قبادی",
+    "nationalId": "5800015872",
+    "exam": "dip_graphics",
+    "score": 0,
+    "total": 14,
+    "percent": 0,
+    "wrong": 0,
+    "unanswered": 14,
+    "answers": [
+      {
+        "question": "به میزان روشنایی دو نقطه‌ی مختلف نسبت به هم در تصویر چه می‌گویند؟",
+        "selected": null,
+        "correct": "کنتراست"
+      },
+      {
+        "question": "برای برش قسمتی از شئ و حذف کردن بقیه‌ی قسمت‌ها از کدام ابزار در کورل استفاده می‌شود؟",
+        "selected": null,
+        "correct": "Crop Tool"
+      },
+      {
+        "question": "برای ایجاد سایه‌ی بیرونی بر روی لایه از کدام گزینه استفاده می‌شود؟",
+        "selected": null,
+        "correct": "Drop Shadow"
+      },
+      {
+        "question": "در هنگام کار با ابزارهای انتخاب، فعال کردن کدام گزینه سبب می‌شود انتخاب‌های جدید از محدوده انتخاب‌های قبلی کم شود؟",
+        "selected": null,
+        "correct": "Subtract from Selection"
+      },
+      {
+        "question": "در پنجره‌ی Selective Color کدام نوار رنگ ارغوانی را افزایش یا کاهش می‌دهد؟",
+        "selected": null,
+        "correct": "Magenta"
+      },
+      {
+        "question": "با فشردن کدام کلید نوار منو در یک پنجره نمایش داده می‌شود؟",
+        "selected": null,
+        "correct": "Alt"
+      },
+      {
+        "question": "پنجره‌ی جلوه‌های ویژه لایه چه نام دارد؟",
+        "selected": null,
+        "correct": "Layer Style"
+      },
+      {
+        "question": "کدام ابزار به ابزار ترمیم معروف است؟",
+        "selected": null,
+        "correct": "Healing Brush"
+      },
+      {
+        "question": "تصاویر سیاه و سفید به‌طور خودکار در نرم‌افزار فتوشاپ با کدام مد رنگ تعریف می‌شوند؟",
+        "selected": null,
+        "correct": "Grayscale"
+      },
+      {
+        "question": "با استفاده از کدام گزینه شکل‌های ترسیم‌شده با یکدیگر ترکیب می‌شوند؟",
+        "selected": null,
+        "correct": "Combine Shape"
+      },
+      {
+        "question": "برای نمایش تمام صفحه بدون منو نرم‌افزار فتوشاپ از کدام گزینه استفاده می‌شود؟",
+        "selected": null,
+        "correct": "Full Screen Mode"
+      },
+      {
+        "question": "به فضای خارجی که امکان نصب آگهی در آن باشد چه می‌گویند؟",
+        "selected": null,
+        "correct": "همه موارد"
+      },
+      {
+        "question": "کدام ابزار پیکسل‌های قسمت انتخاب‌شده را به محل ترمیم آورده و با وضعیت منطقه جدید تطبیق داده و ترکیب می‌کند (وصله‌پینه می‌کند)؟",
+        "selected": null,
+        "correct": "Patch Tool"
+      },
+      {
+        "question": "برای حذف قسمت انتخاب‌شده از منوی Edit کدام گزینه را باید انتخاب کرد؟",
+        "selected": null,
+        "correct": "Clear"
+      }
+    ],
+    "date": "2026-12-29T08:30:13.004Z"
   }
 ]
