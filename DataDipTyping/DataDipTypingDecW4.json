@@ -21329,5 +21329,88 @@
       }
     ],
     "date": "2026-12-29T13:03:25.164Z"
+  },
+  {
+    "name": "مریم فغانی",
+    "nationalId": "4324045828",
+    "exam": "dip_typing",
+    "score": 5,
+    "total": 14,
+    "percent": 36,
+    "wrong": 9,
+    "unanswered": 0,
+    "answers": [
+      {
+        "question": "از کدام گزینه برای تعیین نحوه ی نمایش و قالب بندی شماره ها استفاده میشود؟",
+        "selected": "Page Number",
+        "correct": "Number Format"
+      },
+      {
+        "question": "برای ایجاد یک پس زمینه محو شده بر روی صفحات از کدام دستور استفاده میشود؟",
+        "selected": "Page Color",
+        "correct": "Watermark"
+      },
+      {
+        "question": "برای تعیین فاصله ی معمولی بین خطوط از کدام گزینه استفاده میشود؟",
+        "selected": "Single",
+        "correct": "Single"
+      },
+      {
+        "question": "از کدام حالت نمایش برای طراحی صفحه وب در محیط Word استفاده میشود؟",
+        "selected": "Web Layout",
+        "correct": "Web Layout"
+      },
+      {
+        "question": "در نمای Print Layout. ........سند به همان صورتی که چاپ می شود به نمایش در می آید.",
+        "selected": "صحیح",
+        "correct": "صحیح"
+      },
+      {
+        "question": "بهترین تعریف برای ادغام پستی چیست؟",
+        "selected": "ایجاد برچسب",
+        "correct": "ادغام کردن دو سند و تبدیل به یک سند"
+      },
+      {
+        "question": "برای چسباندن همه اطلاعات موجود در حافظه موقت به نقطه ی جاری از کدام گزینه میتوان استفاده کرد؟",
+        "selected": "Keep Source Formatting",
+        "correct": "Paste All"
+      },
+      {
+        "question": "برای ایجاد سرصفحه و پاصفحه ی مشترک برای تمام صفحه های سند کدام گزینه مناسب است؟",
+        "selected": "Page Number",
+        "correct": "Header & Footer"
+      },
+      {
+        "question": "کدام نوع تب TAB ، داده ها را از سمت راست تراز می کند؟",
+        "selected": "Left",
+        "correct": "Right"
+      },
+      {
+        "question": "جهت تعیین فاصله ی بین خطوط به صورت دقیق با یک عدد از کدام گزینه استفاده می شود؟",
+        "selected": "Exactly",
+        "correct": "Exactly"
+      },
+      {
+        "question": "برای ذخیره یک فایل با نام دیگر و یا در مسیر دیگر کدام گزینه مناسب است؟",
+        "selected": "Save and Send",
+        "correct": "Save As"
+      },
+      {
+        "question": "برای شکستگی متن در اطراف یک تصویر از کدام گزینه استفاده می شود؟",
+        "selected": "Align",
+        "correct": "Wrap Text"
+      },
+      {
+        "question": "کلید میان بر Hyperlink کدام گزینه است؟",
+        "selected": "Ctrl +L",
+        "correct": "Ctrl +K"
+      },
+      {
+        "question": "با استفاده از کدام کلیدها میتوان در خانه های جدول به سمت عقب برگشت؟",
+        "selected": "Shift + Tab",
+        "correct": "Shift + Tab"
+      }
+    ],
+    "date": "2026-12-29T13:05:07.371Z"
   }
 ]
