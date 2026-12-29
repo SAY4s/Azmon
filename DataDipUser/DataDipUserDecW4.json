@@ -12780,5 +12780,88 @@
       }
     ],
     "date": "2026-12-29T09:32:54.237Z"
+  },
+  {
+    "name": "رضا نصری",
+    "nationalId": "4320793099",
+    "exam": "dip_user",
+    "score": 8,
+    "total": 14,
+    "percent": 57,
+    "wrong": 6,
+    "unanswered": 0,
+    "answers": [
+      {
+        "question": "پسوند فایل های Word pad کدام گزینه می باشد؟",
+        "selected": ".docx",
+        "correct": ".rtf"
+      },
+      {
+        "question": "کلید میان بر جهت تغییر نام آیکن ها کدام گزینه می باشد؟",
+        "selected": "F5",
+        "correct": "F2"
+      },
+      {
+        "question": "کدام گزینه یکی از انواع حافظه های اصلی است؟",
+        "selected": "RAM",
+        "correct": "RAM"
+      },
+      {
+        "question": "کلید میان بر paste کدام گزینه می باشد؟",
+        "selected": "Ctrl+ P",
+        "correct": "Ctrl+ V"
+      },
+      {
+        "question": "به بارگزاری فایل برروی اینترنت چه گویند؟",
+        "selected": "Upload",
+        "correct": "Upload"
+      },
+      {
+        "question": "در برنامه ی Player Media Windows کدام دکمه جهت فعال یا غیرفعال کردن حالت تکرار است؟",
+        "selected": "Stop",
+        "correct": "Repeat"
+      },
+      {
+        "question": "گزینه Open each folder in the same window در پنجره Folder Options چه عملی را انجام می دهد؟",
+        "selected": "هر پوشه را در پنجره فعلی باز میکند",
+        "correct": "هر پوشه را در پنجره فعلی باز میکند"
+      },
+      {
+        "question": "در زمان جستجو از کدام گزینه برای جستجوی فایلهایی که در یک بازهی زمانی معین تغییرداده شدهاند، استفاده میشود؟",
+        "selected": "Date Modified",
+        "correct": "Date Modified"
+      },
+      {
+        "question": "جهت لغو فرمان و بستن کادرهای محاورهای از کدام کلید میتوان استفاده کرد؟",
+        "selected": "Space",
+        "correct": "Esc"
+      },
+      {
+        "question": "کدام نوار ابزار، امکان تغییر زبان را به کار میدهد؟",
+        "selected": "Language Bar",
+        "correct": "Language Bar"
+      },
+      {
+        "question": "در برنامه Notepad کدام منو برای انجام کارهای ویرایشی برروی متن می باشد؟",
+        "selected": "File",
+        "correct": "Edit"
+      },
+      {
+        "question": "کاربر مدیر یا اصلی برنامه چه نام دارد؟",
+        "selected": "Administrator",
+        "correct": "Administrator"
+      },
+      {
+        "question": "کدام گزینه صحیح نیست؟",
+        "selected": "پس از تغییر تصویر کاربر،برای مشاهده آن باید رایانه را راه اندازی مجدد کنید",
+        "correct": "پس از تغییر تصویر کاربر،برای مشاهده آن باید رایانه را راه اندازی مجدد کنید"
+      },
+      {
+        "question": "کدام یک از موارد زیر برای نام یک پوشه مجاز است؟",
+        "selected": "pbn.exe",
+        "correct": "pbn.exe"
+      }
+    ],
+    "date": "2026-12-29T09:34:47.608Z"
   }
 ]
