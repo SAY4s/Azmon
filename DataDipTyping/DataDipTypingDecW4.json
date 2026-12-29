@@ -23155,5 +23155,88 @@
       }
     ],
     "date": "2026-12-29T16:39:17.382Z"
+  },
+  {
+    "name": "محبوبه فلاح خرمرودی",
+    "nationalId": "5170027664",
+    "exam": "dip_typing",
+    "score": 14,
+    "total": 14,
+    "percent": 100,
+    "wrong": 0,
+    "unanswered": 0,
+    "answers": [
+      {
+        "question": "برای قرار دادن شماره صفحه در حاشیه های کاغذ یا اطراف آن کدام گزینه کاربرد دارد؟",
+        "selected": "Page Margins",
+        "correct": "Page Margins"
+      },
+      {
+        "question": "کلید میانبر جهت زیر خط دار کردن متن کدام گزینه است؟",
+        "selected": "Ctrl + U",
+        "correct": "Ctrl + U"
+      },
+      {
+        "question": "کدام نوع تب ، تب میله ای نام دارد؟",
+        "selected": "Bar",
+        "correct": "Bar"
+      },
+      {
+        "question": "اندازه ی پیش فرض Tab چند سانتی متر میباشد؟",
+        "selected": "1.27",
+        "correct": "1.27"
+      },
+      {
+        "question": "انتخاب کدام گزینه سبب ضخیم شدن متن میشود؟",
+        "selected": "Bold",
+        "correct": "Bold"
+      },
+      {
+        "question": "برای ایجاد شماره صفحه در محل مکان نما ، از کدام گزینه استفاده می شود؟",
+        "selected": "Current Position",
+        "correct": "Current Position"
+      },
+      {
+        "question": "برای فقط خواندنی کردن یک فایل از کدام گزینه استفاده می شود؟",
+        "selected": "Read Only",
+        "correct": "Read Only"
+      },
+      {
+        "question": "کلید میان بر جهت وسط چین کردن پاراگراف کدام گزینه است؟",
+        "selected": "Ctrl+E",
+        "correct": "Ctrl+E"
+      },
+      {
+        "question": "برای تعیین فاصله ی معمولی بین خطوط از کدام گزینه استفاده میشود؟",
+        "selected": "Single",
+        "correct": "Single"
+      },
+      {
+        "question": "کدام دستور برای تقسیم کردن یک سلول به چند سلول مناسب است؟",
+        "selected": "دستور Split Cells",
+        "correct": "دستور Split Cells"
+      },
+      {
+        "question": "برای شکستگی متن در اطراف یک تصویر از کدام گزینه استفاده می شود؟",
+        "selected": "Wrap Text",
+        "correct": "Wrap Text"
+      },
+      {
+        "question": "برای ایجاد سرصفحه و پاصفحه ی مشترک برای تمام صفحه های سند کدام گزینه مناسب است؟",
+        "selected": "Header & Footer",
+        "correct": "Header & Footer"
+      },
+      {
+        "question": "برای تبدیل حروف بزرگ به کوچک و بالعکس از کدام گزینه ی Change Case استفاده میکنیم؟",
+        "selected": "Toggle Case",
+        "correct": "Toggle Case"
+      },
+      {
+        "question": "کدام دسته از Shape شامل اشکال شبیه به ابر یا اشکال راهنما است؟",
+        "selected": "Callouts",
+        "correct": "Callouts"
+      }
+    ],
+    "date": "2026-12-29T16:38:09.815Z"
   }
 ]
