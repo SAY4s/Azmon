@@ -22906,5 +22906,88 @@
       }
     ],
     "date": "2026-12-29T16:31:42.081Z"
+  },
+  {
+    "name": "زهرا الیاسی",
+    "nationalId": "0314322019",
+    "exam": "dip_typing",
+    "score": 9,
+    "total": 14,
+    "percent": 64,
+    "wrong": 5,
+    "unanswered": 0,
+    "answers": [
+      {
+        "question": "کدام مورد برای تبدیل جدول به متن و برعکس میباشد؟",
+        "selected": "Convert to text",
+        "correct": "Convert to text"
+      },
+      {
+        "question": "نام فایل جاری در کدام بخش از پنجره ی Word دیده میشود؟",
+        "selected": "نوار عنوان",
+        "correct": "نوار عنوان"
+      },
+      {
+        "question": "برای لغو آخرین عمل از کدام فرمان استفاده میکنیم؟",
+        "selected": "Redo",
+        "correct": "Undo"
+      },
+      {
+        "question": "اگر بخواهیم هنگام طراحی ،شکل دایره رسم ،کنیم کدام کلید را باید نگه داریم؟",
+        "selected": "Shift",
+        "correct": "Shift"
+      },
+      {
+        "question": "کلید میان بر گزینه ی Select All برای انتخاب، کدام گزینه است؟",
+        "selected": "Ctrl + A",
+        "correct": "Ctrl + A"
+      },
+      {
+        "question": "برای نمایش اطلاعات سند به صورت پیش نویس از کدام گزینه استفاده میشود؟",
+        "selected": "Outline",
+        "correct": "Draft"
+      },
+      {
+        "question": "برای تعیین فاصله ی معمولی بین خطوط از کدام گزینه استفاده میشود؟",
+        "selected": "Single",
+        "correct": "Single"
+      },
+      {
+        "question": "با انتخاب کدام گزینه میتوان یک طیف رنگی را روی پس زمینه صفحه قرار داد؟",
+        "selected": "Gradient",
+        "correct": "Gradient"
+      },
+      {
+        "question": "در هنگام درج جدول با استفاده از کدام گزینه میتوان مقدار ثابتی را برای عرض ستونهای جدول در نظر گرفت؟",
+        "selected": "AutoFit to Contents",
+        "correct": "Fixed Column Width"
+      },
+      {
+        "question": "برای درج ستون یا ستونها در سمت چپ ستون جاری در یک جدول از کدام گزینه استفاده میشود؟",
+        "selected": "Insert Left",
+        "correct": "Insert Left"
+      },
+      {
+        "question": "در ترسیم ،اشکال کدام قسمت مربوط به اشاره گرهای بلوکی است؟",
+        "selected": "Block Arrows",
+        "correct": "Block Arrows"
+      },
+      {
+        "question": "برای تقسیم یک جدول به دو جدول از کدام گزینه استفاده میشود؟",
+        "selected": "Distribute Rows",
+        "correct": "Split Table"
+      },
+      {
+        "question": "با استفاده از کدام گزینه می توان سطری را که مکان نما در آن قرار دارد انتخاب نمود؟",
+        "selected": "Select Column",
+        "correct": "Select Row"
+      },
+      {
+        "question": "برای تغییر زبان در یک سند از چه کلیدهایی استفاده می کنید ؟",
+        "selected": "Alt + Shift",
+        "correct": "Alt + Shift"
+      }
+    ],
+    "date": "2026-12-29T16:34:01.349Z"
   }
 ]
