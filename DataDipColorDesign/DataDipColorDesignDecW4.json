@@ -16515,5 +16515,88 @@
       }
     ],
     "date": "2026-12-29T17:17:46.011Z"
+  },
+  {
+    "name": "شیدا سبحانی",
+    "nationalId": "4311885431",
+    "exam": "dip_typing",
+    "score": 1,
+    "total": 14,
+    "percent": 7,
+    "wrong": 0,
+    "unanswered": 13,
+    "answers": [
+      {
+        "question": "کدام گزینه در حاشیه قرار می گیرد؟",
+        "selected": "هر سه مورد (سرصفحه، پاصفحه، شماره صفحه)",
+        "correct": "هر سه مورد (سرصفحه، پاصفحه، شماره صفحه)"
+      },
+      {
+        "question": "برای نمایش اطلاعات سند به صورت پیش نویس از کدام گزینه استفاده میشود؟",
+        "selected": null,
+        "correct": "Draft"
+      },
+      {
+        "question": "با استفاده از کدام جلوه میتوان به متن انعکاس داد؟",
+        "selected": null,
+        "correct": "Reflection"
+      },
+      {
+        "question": "برای تراز کردن متن از دو طرف کدام گزینه کاربرد دارد؟",
+        "selected": null,
+        "correct": "Justify"
+      },
+      {
+        "question": "کدام گزینه سبب بیشینه شدن پنجره ها میگردد؟",
+        "selected": null,
+        "correct": "Maximize"
+      },
+      {
+        "question": "با فشردن کدام دکمه میتوان به ابتدای سطر جاری منتقل شد؟",
+        "selected": null,
+        "correct": "Home"
+      },
+      {
+        "question": "کلید میان بر گزینه ی Spelling & Grammar کدام گزینه است؟",
+        "selected": null,
+        "correct": "F7"
+      },
+      {
+        "question": "با کلیک بر روی کدام ابزار متن به صورت اندیس بالا نوشته میشود؟",
+        "selected": null,
+        "correct": "Superscript"
+      },
+      {
+        "question": "برای چاپ صفحات فرد از کدام گزینه در کادر Print استفاده میشود؟",
+        "selected": null,
+        "correct": "Odd Page"
+      },
+      {
+        "question": "با استفاده از کدام گزینه می توان اشکال را به صورت افقی قرینه کرد؟",
+        "selected": null,
+        "correct": "Flip Horizontal"
+      },
+      {
+        "question": "کلید میان بر مخفی کردن نوار ریبون Ribbon کدام گزینه است؟",
+        "selected": null,
+        "correct": "CTRL+F1"
+      },
+      {
+        "question": "بعد از رسم جدول کدام زبانه ها به Ribbon اضافه میشوند؟",
+        "selected": null,
+        "correct": "Layout -- Design"
+      },
+      {
+        "question": "برای چسباندن همه اطلاعات موجود در حافظه موقت به نقطه ی جاری از کدام گزینه میتوان استفاده کرد؟",
+        "selected": null,
+        "correct": "Paste All"
+      },
+      {
+        "question": "کدام دستور برای تقسیم کردن یک سلول به چند سلول مناسب است؟",
+        "selected": null,
+        "correct": "دستور Split Cells"
+      }
+    ],
+    "date": "2026-12-29T17:19:44.475Z"
   }
 ]
