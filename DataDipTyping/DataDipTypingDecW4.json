@@ -24649,5 +24649,88 @@
       }
     ],
     "date": "2026-12-29T17:18:22.891Z"
+  },
+  {
+    "name": "زهرا الیاسی",
+    "nationalId": "0314322019",
+    "exam": "dip_typing",
+    "score": 9,
+    "total": 14,
+    "percent": 64,
+    "wrong": 5,
+    "unanswered": 0,
+    "answers": [
+      {
+        "question": "انتخاب کدام گزینه سبب ضخیم شدن متن میشود؟",
+        "selected": "Bold",
+        "correct": "Bold"
+      },
+      {
+        "question": "کدام سبک زیر جز تقسیم بندی Style در Word به حساب می آید؟",
+        "selected": "گزینه 1 و 2 (Heading و Title)",
+        "correct": "گزینه 1 و 2 (Heading و Title)"
+      },
+      {
+        "question": "با انتخاب کدام گزینه فقط صفحه ای که در آن هستید چاپ می شود؟",
+        "selected": "Print Current Page",
+        "correct": "Print Current Page"
+      },
+      {
+        "question": "کدام نوع تب TAB ، داده ها را از سمت راست تراز می کند؟",
+        "selected": "Center",
+        "correct": "Right"
+      },
+      {
+        "question": "کدام ابزار برای علامت گذاری پاراگرافها به صورت خودکار استفاده میشود؟",
+        "selected": "Bullets",
+        "correct": "Bullets"
+      },
+      {
+        "question": "آیکن در گوشه پایین جدول چه عملی انجام میدهد؟",
+        "selected": "گزینه ۱ و ۲",
+        "correct": "گزینه ۱ و ۲"
+      },
+      {
+        "question": "کدام گزینه سبب میشود متن به صورت کج و مورب نمایش داده شود؟",
+        "selected": "Strikethrough",
+        "correct": "Italic"
+      },
+      {
+        "question": "برای توپر یا ضخیم کردن ،قلم کدام کلید میانبر مناسب است؟",
+        "selected": "Ctrl + B",
+        "correct": "Ctrl + B"
+      },
+      {
+        "question": "کدام کادر محل قرار گرفتن آدرس گیرنده اصلي است؟",
+        "selected": "To",
+        "correct": "To"
+      },
+      {
+        "question": "در پنجره ی Font با انتخاب کدام گزینه حروف انگلیسی بزرگ نمایش داده میشوند و حرف اول از لحاظ گرافیکی بزرگتر میشود؟",
+        "selected": "Title Case",
+        "correct": "Small Caps"
+      },
+      {
+        "question": "کدام گزینه سبب قرینه عمودی شکل می شود؟",
+        "selected": "Flip Vertical",
+        "correct": "Flip Vertical"
+      },
+      {
+        "question": "انتخاب کدام گزینه سبب میشود کلمه ی خطادار به فرهنگ لغات اضافه شود؟",
+        "selected": "Change",
+        "correct": "Add to Dictionary"
+      },
+      {
+        "question": "تب TAB مربوط به اعداد کدام گزینه است؟",
+        "selected": "Center",
+        "correct": "Decimal"
+      },
+      {
+        "question": "نام فایل جاری در کدام بخش از پنجره ی Word دیده میشود؟",
+        "selected": "نوار عنوان",
+        "correct": "نوار عنوان"
+      }
+    ],
+    "date": "2026-12-29T17:20:35.614Z"
   }
 ]
