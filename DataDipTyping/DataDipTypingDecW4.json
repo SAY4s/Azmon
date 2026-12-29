@@ -20167,5 +20167,88 @@
       }
     ],
     "date": "2026-12-29T05:42:46.498Z"
+  },
+  {
+    "name": "رویا کشاورز",
+    "nationalId": "4310013317",
+    "exam": "dip_typing",
+    "score": 9,
+    "total": 14,
+    "percent": 64,
+    "wrong": 5,
+    "unanswered": 0,
+    "answers": [
+      {
+        "question": "در پنجره Zoom برای انتخاب صفحات چندگانه در یک نما به صورت مربعی، از کدام گزینه استفاده میشود؟",
+        "selected": "Many Pages",
+        "correct": "Many Pages"
+      },
+      {
+        "question": "با استفاده از کدام گزینه می توان اشکال را به صورت افقی قرینه کرد؟",
+        "selected": "Flip Horizontal",
+        "correct": "Flip Horizontal"
+      },
+      {
+        "question": "با فشردن کدام دکمه مکان نما به انتهای سطر منتقل میشود؟",
+        "selected": "Home",
+        "correct": "End"
+      },
+      {
+        "question": "در نمای Print Layout. ........سند به همان صورتی که چاپ می شود به نمایش در می آید.",
+        "selected": "صحیح",
+        "correct": "صحیح"
+      },
+      {
+        "question": "کدام گزینه سبب قرینه عمودی شکل می شود؟",
+        "selected": "Flip Horizontal",
+        "correct": "Flip Vertical"
+      },
+      {
+        "question": "برای هم ارتفاع کردن ستونهای انتخاب شده جدول از کدام گزینه استفاده میشود؟",
+        "selected": "Distribute Columns",
+        "correct": "Distribute Columns"
+      },
+      {
+        "question": "کدام مورد برای تبدیل جدول به متن و برعکس میباشد؟",
+        "selected": "Split Table",
+        "correct": "Convert to text"
+      },
+      {
+        "question": "اگر زیر واژه ای که به لاتین نوشته شده است، خط موج دار قرمز کشیده شود به چه معناست؟",
+        "selected": "غلط املایی دارد",
+        "correct": "غلط املایی دارد"
+      },
+      {
+        "question": "کلید میان بر گزینه ی Select All برای انتخاب، کدام گزینه است؟",
+        "selected": "Ctrl + A",
+        "correct": "Ctrl + A"
+      },
+      {
+        "question": "کدام نوع تب TAB ، داده ها را از سمت راست تراز می کند؟",
+        "selected": "Right",
+        "correct": "Right"
+      },
+      {
+        "question": "برای شکستگی متن در اطراف یک تصویر از کدام گزینه استفاده می شود؟",
+        "selected": "Wrap Text",
+        "correct": "Wrap Text"
+      },
+      {
+        "question": "انتخاب کدام گزینه سبب نادیده گرفتن خطاهای یک کلمه در سند می شود؟",
+        "selected": "Add to Dictionary",
+        "correct": "Ignore All"
+      },
+      {
+        "question": "برای نمایش اطلاعات سند به صورت پیش نویس از کدام گزینه استفاده میشود؟",
+        "selected": "Outline",
+        "correct": "Draft"
+      },
+      {
+        "question": "برای درج ستون یا ستونها در سمت چپ ستون جاری در یک جدول از کدام گزینه استفاده میشود؟",
+        "selected": "Insert Left",
+        "correct": "Insert Left"
+      }
+    ],
+    "date": "2026-12-29T08:08:44.122Z"
   }
 ]
