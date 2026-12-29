@@ -16100,5 +16100,88 @@
       }
     ],
     "date": "2026-12-29T15:21:42.085Z"
+  },
+  {
+    "name": "فاطمه اسدی",
+    "nationalId": "4310409814",
+    "exam": "dip_typing",
+    "score": 0,
+    "total": 14,
+    "percent": 0,
+    "wrong": 0,
+    "unanswered": 14,
+    "answers": [
+      {
+        "question": "برای چاپ صفحات زوج از کدام گزینه در کادر Print استفاده میشود؟",
+        "selected": null,
+        "correct": "Even Page"
+      },
+      {
+        "question": "با فشردن کدام کلید محتویات جدول پاک میشود؟",
+        "selected": null,
+        "correct": "Delete"
+      },
+      {
+        "question": "در پنجره Zoom برای انتخاب صفحات چندگانه در یک نما به صورت مربعی، از کدام گزینه استفاده میشود؟",
+        "selected": null,
+        "correct": "Many Pages"
+      },
+      {
+        "question": "با استفاده از کدام گزینه می توان سطری را که مکان نما در آن قرار دارد انتخاب نمود؟",
+        "selected": null,
+        "correct": "Select Row"
+      },
+      {
+        "question": "کدام گزینه یک سطر به بالای سطر انتخاب شده اضافه می کند",
+        "selected": null,
+        "correct": "Insert Rows Above"
+      },
+      {
+        "question": "با فشردن کدام کلیدها می توان به اولین صفحه فایل یا سند رفت؟",
+        "selected": null,
+        "correct": "Ctrl + Home"
+      },
+      {
+        "question": "کدام دستور در Run برای اجرای برنامه ی ماشین حساب استفاده میشود؟",
+        "selected": null,
+        "correct": "Calc"
+      },
+      {
+        "question": "برای درج شماره صفحه از کدام گزینه می توان استفاده کرد؟",
+        "selected": null,
+        "correct": "Page Number"
+      },
+      {
+        "question": "مفهوم کلمه ی Distribute Rows کدام گزینه است؟",
+        "selected": null,
+        "correct": "یکسان سازی ارتفاع سطرها"
+      },
+      {
+        "question": "برای ایجاد یک سند جدید در Word از کدام گزینه استفاده میکنید؟",
+        "selected": null,
+        "correct": "New"
+      },
+      {
+        "question": "در هنگام درج جدول با استفاده از کدام گزینه میتوان مقدار ثابتی را برای عرض ستونهای جدول در نظر گرفت؟",
+        "selected": null,
+        "correct": "Fixed Column Width"
+      },
+      {
+        "question": "برای درج یک نمودار یا Chart از کدام منو استفاده میکنیم؟",
+        "selected": null,
+        "correct": "Insert"
+      },
+      {
+        "question": "از کدام دکمه جهت اعمال Tab استفاده میشود؟",
+        "selected": null,
+        "correct": "Set"
+      },
+      {
+        "question": "برای تصادفی پخش شدن آهنگها از کدام گزینه استفاده میشود؟",
+        "selected": null,
+        "correct": "Shuffle"
+      }
+    ],
+    "date": "2026-12-29T15:22:34.725Z"
   }
 ]
