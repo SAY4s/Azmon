@@ -20582,5 +20582,88 @@
       }
     ],
     "date": "2026-12-29T09:44:44.673Z"
+  },
+  {
+    "name": "مهدی خشکبارفروشها",
+    "nationalId": "4320794567",
+    "exam": "dip_typing",
+    "score": 10,
+    "total": 14,
+    "percent": 71,
+    "wrong": 4,
+    "unanswered": 0,
+    "answers": [
+      {
+        "question": "جهت اضافه کردن یک سلول و انتقال سلولهای دیگر به سمت چپ کدام گزینه کاربرد دارد؟",
+        "selected": "Shift Cells Left",
+        "correct": "Shift Cells Left"
+      },
+      {
+        "question": "در کادر محاوره ای Border and Shading چه عملی را نمی توان انجام داد؟",
+        "selected": "تعیین رنگ متن داخل جدول",
+        "correct": "تعیین رنگ متن داخل جدول"
+      },
+      {
+        "question": "برای تراز کردن متن از دو طرف کدام گزینه کاربرد دارد؟",
+        "selected": "Justify",
+        "correct": "Justify"
+      },
+      {
+        "question": "در کدام گزینه میتوان تعداد سری های چاپ سند را تعیین کرد؟",
+        "selected": "Copies",
+        "correct": "Copies"
+      },
+      {
+        "question": "دستورات کاربردی و مهم Word در کدام منو قرار دارد؟",
+        "selected": "File",
+        "correct": "File"
+      },
+      {
+        "question": "پسوند فایلهای الگو در نرم افزار Word2019 چیست؟",
+        "selected": "Docx",
+        "correct": "Dotx"
+      },
+      {
+        "question": "برای جایگزینی یکی از موارد یافت شده در سند کدام گزینه مناسب است؟",
+        "selected": "Replace",
+        "correct": "Replace"
+      },
+      {
+        "question": "کدام مورد برای تبدیل جدول به متن و برعکس میباشد؟",
+        "selected": "Split Table",
+        "correct": "Convert to text"
+      },
+      {
+        "question": "با انتخاب کدام گزینه فقط صفحه ای که در آن هستید چاپ می شود؟",
+        "selected": "Custom Print",
+        "correct": "Print Current Page"
+      },
+      {
+        "question": "برای ایجاد فاصله خالی به اندازه یک کاراکتر در ،متن کدام کلید مناسب است؟",
+        "selected": "Space",
+        "correct": "Space"
+      },
+      {
+        "question": "اگر زیر واژه ای که به لاتین نوشته شده است، خط موج دار قرمز کشیده شود به چه معناست؟",
+        "selected": "غلط املایی دارد",
+        "correct": "غلط املایی دارد"
+      },
+      {
+        "question": "کدام گزینه برای ایجاد سبکهای عنوان استفاده می شود ؟",
+        "selected": "Heading",
+        "correct": "Title"
+      },
+      {
+        "question": "کدام گزینه جهت درج متن های هنری کاربرد دارد؟",
+        "selected": "Word Art",
+        "correct": "Word Art"
+      },
+      {
+        "question": "کدام کادر محل قرار گرفتن آدرس گیرنده اصلي است؟",
+        "selected": "To",
+        "correct": "To"
+      }
+    ],
+    "date": "2026-12-29T09:57:25.252Z"
   }
 ]
