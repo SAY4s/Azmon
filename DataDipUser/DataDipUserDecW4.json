@@ -12863,5 +12863,88 @@
       }
     ],
     "date": "2026-12-29T09:34:47.608Z"
+  },
+  {
+    "name": "هانیه موسوی",
+    "nationalId": "4311497539",
+    "exam": "dip_user",
+    "score": 9,
+    "total": 14,
+    "percent": 64,
+    "wrong": 5,
+    "unanswered": 0,
+    "answers": [
+      {
+        "question": "کدام گزینه صحیح نیست؟",
+        "selected": "پس از تغییر تصویر کاربر،برای مشاهده آن باید رایانه را راه اندازی مجدد کنید",
+        "correct": "پس از تغییر تصویر کاربر،برای مشاهده آن باید رایانه را راه اندازی مجدد کنید"
+      },
+      {
+        "question": "کدام گزینه از عوامل تأثیرگذار برسرعت کامپیوتر است؟",
+        "selected": "گزینه 1 و 2",
+        "correct": "گزینه 1 و 2"
+      },
+      {
+        "question": "صفحات وب با چه پسوند هایی ذخیره می شوند؟",
+        "selected": ".php",
+        "correct": ".htm"
+      },
+      {
+        "question": "زمانی که یک پنجره بیشینه میگردد با استفاده از کدام گزینه میتوان آن را به حالت اولیه برگرداند؟",
+        "selected": "Restore",
+        "correct": "Restore"
+      },
+      {
+        "question": "کدام گزینه پنجره ها را به صورت افقی یا کاشی افقی مرتب می کند؟",
+        "selected": "Show Windows Side by Side",
+        "correct": "Show Windows Stacked"
+      },
+      {
+        "question": "مسیر پوشه جاری در کدام نوار در پنجره ها نمایش داده میشود؟",
+        "selected": "Menu Bar",
+        "correct": "Address Bar"
+      },
+      {
+        "question": "کدام یک از ویروس های زیر با کپی زدن از خود تولیدمثل کرده و در سیستم پخش میشوند؟",
+        "selected": "Worm",
+        "correct": "Worm"
+      },
+      {
+        "question": "کدام گزینه جز دستگاه های قابل حمل محسوب نمیشود؟",
+        "selected": "دیسک منطقی",
+        "correct": "دیسک منطقی"
+      },
+      {
+        "question": "کدام کادر محل قرارگرفتن آدرس گیرنده اصلی است؟",
+        "selected": "Bcc",
+        "correct": "To"
+      },
+      {
+        "question": "کدام یک از موارد زیر برای نام یک پوشه مجاز است؟",
+        "selected": "pbn.exe",
+        "correct": "pbn.exe"
+      },
+      {
+        "question": "به دوبار سریع و پشت سرهم کلیک با دکمه سمت چپ ماوس، ........ میگویند",
+        "selected": "Double Click",
+        "correct": "Double Click"
+      },
+      {
+        "question": "کدام گزینه جهت فشرده سازی اطلاعات کاربرد دارد؟",
+        "selected": "Compressed Folder",
+        "correct": "Compressed Folder"
+      },
+      {
+        "question": "گزینه Open each folder in the same window در پنجره Folder Options چه عملی را انجام می دهد؟",
+        "selected": "پوشه ها را به صورت درختی نمایش میدهد",
+        "correct": "هر پوشه را در پنجره فعلی باز میکند"
+      },
+      {
+        "question": "کدام یک از ویروس های زیر با کپی زدن از خود تولیدمثل کرده و در سیستم پخش میشوند؟",
+        "selected": "Worm",
+        "correct": "Worm"
+      }
+    ],
+    "date": "2026-12-29T10:04:16.507Z"
   }
 ]
