@@ -23487,5 +23487,88 @@
       }
     ],
     "date": "2026-12-29T16:44:47.711Z"
+  },
+  {
+    "name": "زهرا الیاسی",
+    "nationalId": "0314322019",
+    "exam": "dip_typing",
+    "score": 12,
+    "total": 14,
+    "percent": 86,
+    "wrong": 2,
+    "unanswered": 0,
+    "answers": [
+      {
+        "question": "کدام دسته از Shape شامل اشکال شبیه به ابر یا اشکال راهنما است؟",
+        "selected": "Callouts",
+        "correct": "Callouts"
+      },
+      {
+        "question": "کلید میان بر گزینه ی Redo چیست؟",
+        "selected": "Ctrl + Y",
+        "correct": "Ctrl + Y"
+      },
+      {
+        "question": "اگر زیر واژه ای که به لاتین نوشته شده است، خط موج دار قرمز کشیده شود به چه معناست؟",
+        "selected": "غلط املایی دارد",
+        "correct": "غلط املایی دارد"
+      },
+      {
+        "question": "کدام گزینه سبب حذف خانه جاری شده و باقی خانه ها را به سمت راست حرکت می دهد",
+        "selected": "Shift Cells Right",
+        "correct": "Shift Cells Right"
+      },
+      {
+        "question": "کلید میانبر جهت وسط چین کردن پاراگراف کدام گزینه است؟",
+        "selected": "Ctrl + L",
+        "correct": "Ctrl + E"
+      },
+      {
+        "question": "نوع خط چین تب در کدام قسمت مشخص میشود؟",
+        "selected": "Tab Stop Position",
+        "correct": "Leader"
+      },
+      {
+        "question": "با استفاده از کدام کلیدها میتوان در خانه های جدول به سمت عقب برگشت؟",
+        "selected": "Shift + Tab",
+        "correct": "Shift + Tab"
+      },
+      {
+        "question": "کلید میانبر عمل Paste کدام است؟",
+        "selected": "Ctrl + V",
+        "correct": "Ctrl + V"
+      },
+      {
+        "question": "کدام گزینه سبب میشود تا یک خانه به جدول اضافه شود و بقیه ی خانه ها به پایین حرکت کنند؟",
+        "selected": "Shift Cells Down",
+        "correct": "Shift Cells Down"
+      },
+      {
+        "question": "برای تغییر زبان در یک سند از چه کلیدهایی استفاده می کنید ؟",
+        "selected": "Alt + Shift",
+        "correct": "Alt + Shift"
+      },
+      {
+        "question": "اگر بخواهیم صفحات ۲ و ۳ و ۴ از یک سند چاپ ،شوند از کدام عملگر استفاده میکنیم؟",
+        "selected": ",",
+        "correct": ","
+      },
+      {
+        "question": "جهت پاکسازی دیسک و حذف فایلهای اضافی و موقت از کدام گزینه استفاده میشود؟",
+        "selected": "Disk Cleanup",
+        "correct": "Disk Cleanup"
+      },
+      {
+        "question": "برای چاپ رکورد جاری در یک ترکیب پستی کدام گزینه انتخاب می شود؟",
+        "selected": "Current Record",
+        "correct": "Current Record"
+      },
+      {
+        "question": "کلید میان بر مخفی کردن نوار ریبون Ribbon کدام گزینه است؟",
+        "selected": "CTRL+F1",
+        "correct": "CTRL+F1"
+      }
+    ],
+    "date": "2026-12-29T16:46:55.466Z"
   }
 ]
