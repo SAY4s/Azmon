@@ -22989,5 +22989,88 @@
       }
     ],
     "date": "2026-12-29T16:34:01.349Z"
+  },
+  {
+    "name": "زهرا الیاسی",
+    "nationalId": "0314322019",
+    "exam": "dip_typing",
+    "score": 10,
+    "total": 14,
+    "percent": 71,
+    "wrong": 4,
+    "unanswered": 0,
+    "answers": [
+      {
+        "question": "برای حذف حروف قبل مکان نما از کدام گزینه استفاده میشود؟",
+        "selected": "Backspace",
+        "correct": "Backspace"
+      },
+      {
+        "question": "برای تصادفی پخش شدن آهنگها از کدام گزینه استفاده میشود؟",
+        "selected": "Shuffle",
+        "correct": "Shuffle"
+      },
+      {
+        "question": "کدام دسته از Shape شامل اشکال شبیه به ابر یا اشکال راهنما است؟",
+        "selected": "Callouts",
+        "correct": "Callouts"
+      },
+      {
+        "question": "جهت تنظیم Tab از کدام گزینه می توان استفاده نمود؟",
+        "selected": "Set",
+        "correct": "Set"
+      },
+      {
+        "question": "دستورات کاربردی و مهم Word در کدام منو قرار دارد؟",
+        "selected": "File",
+        "correct": "File"
+      },
+      {
+        "question": "از کدام منوي IE براي انجام تنظیمات استفاده میشود؟",
+        "selected": "View",
+        "correct": "Tools"
+      },
+      {
+        "question": "کدام دستور برای تقسیم کردن یک سلول به چند سلول مناسب است؟",
+        "selected": "دستور Split Cells",
+        "correct": "دستور Split Cells"
+      },
+      {
+        "question": "برای شکستگی متن در اطراف یک تصویر از کدام گزینه استفاده می شود؟",
+        "selected": "Wrap Text",
+        "correct": "Wrap Text"
+      },
+      {
+        "question": "با کدام گزینه میتوان متن های روزنامه ای ایجاد کرد؟",
+        "selected": "Column",
+        "correct": "Column"
+      },
+      {
+        "question": "برای چاپ پاکت نامه از کدام گزینه استفاده میشود؟",
+        "selected": "Labels",
+        "correct": "Envelopes"
+      },
+      {
+        "question": "کدام گزینه جهت چرخش اشکال کاربرد دارد؟",
+        "selected": "Rotate",
+        "correct": "Rotate"
+      },
+      {
+        "question": "برای درج پاورقی از کدام گزینه استفاده میشود؟",
+        "selected": "Footnote",
+        "correct": "Footnote"
+      },
+      {
+        "question": "با انتخاب کدام گزینه تمام حروف لاتین به صورت کوچک نمایش داده میشود؟",
+        "selected": "Title Case",
+        "correct": "Lowercase"
+      },
+      {
+        "question": "نوع خط چین تب در کدام قسمت مشخص میشود؟",
+        "selected": "Tab Stop Position",
+        "correct": "Leader"
+      }
+    ],
+    "date": "2026-12-29T16:36:37.938Z"
   }
 ]
