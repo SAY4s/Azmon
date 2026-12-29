@@ -17843,5 +17843,88 @@
       }
     ],
     "date": "2026-12-29T19:28:39.093Z"
+  },
+  {
+    "name": "میناسادات حسینی روزبهانی",
+    "nationalId": "7280077145",
+    "exam": "dip_typing",
+    "score": 1,
+    "total": 14,
+    "percent": 7,
+    "wrong": 0,
+    "unanswered": 13,
+    "answers": [
+      {
+        "question": "از کدام گزینه برای تعیین نحوه ی نمایش و قالب بندی شماره ها استفاده میشود؟",
+        "selected": "Number Format",
+        "correct": "Number Format"
+      },
+      {
+        "question": "کلید میان برگزینه New در Word چه می باشد؟",
+        "selected": null,
+        "correct": "Ctrl + N"
+      },
+      {
+        "question": "کدام ابزار برای علامت گذاری پاراگرافها به صورت خودکار استفاده میشود؟",
+        "selected": null,
+        "correct": "Bullets"
+      },
+      {
+        "question": "کدام یک از برنامه های زیر جزء واژه پردازها محسوب میشود؟",
+        "selected": null,
+        "correct": "Word"
+      },
+      {
+        "question": "با فشردن کدام کلید محتویات جدول پاک میشود؟",
+        "selected": null,
+        "correct": "Delete"
+      },
+      {
+        "question": "کلید میان بر گزینه ی Word Count کدام مورد است؟",
+        "selected": null,
+        "correct": "Ctrl + Shift + G"
+      },
+      {
+        "question": "کدام گزینه برای حذف یک کار از صف چاپ به کار میرود؟",
+        "selected": null,
+        "correct": "Cancel"
+      },
+      {
+        "question": "برای چاپ صفحات فرد از کدام گزینه در کادر Print استفاده میشود؟",
+        "selected": null,
+        "correct": "Odd Page"
+      },
+      {
+        "question": "برای درج سطر یا سطرها در پایین سطر جاری کدام گزینه کاربرد دارد؟",
+        "selected": null,
+        "correct": "Insert Rows Below"
+      },
+      {
+        "question": "با کلیک بر روی کدام ابزار متن به صورت اندیس بالا نوشته میشود؟",
+        "selected": null,
+        "correct": "Superscript"
+      },
+      {
+        "question": "اگر زیر واژه ای که به لاتین نوشته شده است، خط موج دار قرمز کشیده شود به چه معناست؟",
+        "selected": null,
+        "correct": "غلط املایی دارد"
+      },
+      {
+        "question": "کدام کلید برای لغو عملیات کاربرد دارد؟",
+        "selected": null,
+        "correct": "Esc"
+      },
+      {
+        "question": "کدام کلید مکان نما را به صفحه قبل یا صفحات بالایی منتقل میکند؟",
+        "selected": null,
+        "correct": "Page Up"
+      },
+      {
+        "question": "برای چپ چین کردن پاراگراف از کدام ابزار می توان استفاده کرد؟",
+        "selected": null,
+        "correct": "Align Left"
+      }
+    ],
+    "date": "2026-12-29T19:30:19.611Z"
   }
 ]
