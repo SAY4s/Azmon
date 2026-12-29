@@ -22325,5 +22325,88 @@
       }
     ],
     "date": "2026-12-29T16:14:45.185Z"
+  },
+  {
+    "name": "محمدرضا ابراهیمی",
+    "nationalId": "4312325626",
+    "exam": "dip_typing",
+    "score": 6,
+    "total": 14,
+    "percent": 43,
+    "wrong": 8,
+    "unanswered": 0,
+    "answers": [
+      {
+        "question": "کاربرد گزینه ی Check Grammar در پنجره ی Spelling & Grammar چیست؟",
+        "selected": "چک کردن لغتها از نظر غلط دستوری",
+        "correct": "چک کردن لغتها از نظر غلط دستوری"
+      },
+      {
+        "question": "منظور از خط راهنما چیست؟",
+        "selected": "Leader",
+        "correct": "Leader"
+      },
+      {
+        "question": "با نگه داشتن کدام کلید و دابل کلیک کردن در خانه خالی کل جدول انتخاب می شود؟",
+        "selected": "Space",
+        "correct": "Alt"
+      },
+      {
+        "question": "با انتخاب کدام گزینه میتوان جهت کاغذ را به صورت خوابیده نمایش داد؟",
+        "selected": "Portrait",
+        "correct": "Landscape"
+      },
+      {
+        "question": "کدام دسته از Shape شامل اشکال شبیه به ابر یا اشکال راهنما است؟",
+        "selected": "Block Arrows",
+        "correct": "Callouts"
+      },
+      {
+        "question": "اگر بخواهیم کاغذ چاپ به صورت افقی و خوابیده باشد کدام گزینه باید در نظر گرفته شود؟",
+        "selected": "Landscape",
+        "correct": "Landscape"
+      },
+      {
+        "question": "برای درج شماره صفحه از کدام گزینه می توان استفاده کرد؟",
+        "selected": "Page Number",
+        "correct": "Page Number"
+      },
+      {
+        "question": "برای ایجاد فاصله خالی به اندازه یک کاراکتر در ،متن کدام کلید مناسب است؟",
+        "selected": "Enter",
+        "correct": "Space"
+      },
+      {
+        "question": "برای چپ چین کردن پاراگراف از کدام ابزار می توان استفاده کرد؟",
+        "selected": "Justify",
+        "correct": "Align Left"
+      },
+      {
+        "question": "نوع خط چین تب در کدام قسمت مشخص میشود؟",
+        "selected": "Default Tab Stops",
+        "correct": "Leader"
+      },
+      {
+        "question": "Insert Symbol برای چه کاری کاربرد دارد؟",
+        "selected": "درج نمودار",
+        "correct": "درج علائم ویژه"
+      },
+      {
+        "question": "با انتخاب کدام گزینه تمام حروف لاتین به صورت کوچک نمایش داده میشود؟",
+        "selected": "Lowercase",
+        "correct": "Lowercase"
+      },
+      {
+        "question": "در ترسیم ،اشکال کدام قسمت مربوط به اشاره گرهای بلوکی است؟",
+        "selected": "Block Arrows",
+        "correct": "Block Arrows"
+      },
+      {
+        "question": "برای جایگزینی یکی از موارد یافت شده در سند کدام گزینه مناسب است؟",
+        "selected": "Go To",
+        "correct": "Replace"
+      }
+    ],
+    "date": "2026-12-29T16:18:03.076Z"
   }
 ]
