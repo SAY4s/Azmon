@@ -25147,5 +25147,88 @@
       }
     ],
     "date": "2026-12-29T18:20:27.003Z"
+  },
+  {
+    "name": "زهرا غیاثوند",
+    "nationalId": "4324541124",
+    "exam": "dip_typing",
+    "score": 5,
+    "total": 14,
+    "percent": 36,
+    "wrong": 7,
+    "unanswered": 2,
+    "answers": [
+      {
+        "question": "برای هم ارتفاع کردن ستونهای انتخاب شده جدول از کدام گزینه استفاده میشود؟",
+        "selected": "Distribute Columns",
+        "correct": "Distribute Columns"
+      },
+      {
+        "question": "برای فقط خواندنی کردن یک فایل کدام گزینه کاربرد دارد؟",
+        "selected": "Read only",
+        "correct": "Read only"
+      },
+      {
+        "question": "کدام گزینه جهت انتخاب یک ستون از جدول است؟",
+        "selected": "Select Cell",
+        "correct": "Select Column"
+      },
+      {
+        "question": "برای قرار دادن شماره صفحه در حاشیه های کاغذ یا اطراف آن کدام گزینه کاربرد دارد؟",
+        "selected": "Top of Page",
+        "correct": "Page Margins"
+      },
+      {
+        "question": "کدام گزینه در حاشیه قرار می گیرد؟",
+        "selected": "هر سه مورد (سرصفحه، پاصفحه، شماره صفحه)",
+        "correct": "هر سه مورد (سرصفحه، پاصفحه، شماره صفحه)"
+      },
+      {
+        "question": "کدام گزینه یک سطر به بالای سطر انتخاب شده اضافه می کند",
+        "selected": "Insert Rows Below",
+        "correct": "Insert Rows Above"
+      },
+      {
+        "question": "برای ایجاد یک پس زمینه محو شده بر روی صفحات از کدام دستور استفاده میشود؟",
+        "selected": "Watermark",
+        "correct": "Watermark"
+      },
+      {
+        "question": "کدام یک از Ribbonهای زیر برای درج گزینه ها در Word استفاده می شود؟",
+        "selected": "Home",
+        "correct": "Insert"
+      },
+      {
+        "question": "کدام گزینه یک ستون در سمت چپ ستون جاری اضافه میکند؟",
+        "selected": "Insert Column to the Left",
+        "correct": "Insert Column to the Left"
+      },
+      {
+        "question": "برای ایجاد فاصله خالی به اندازه یک کاراکتر در ،متن کدام کلید مناسب است؟",
+        "selected": "Shift",
+        "correct": "Space"
+      },
+      {
+        "question": "با انتخاب کدام گزینه می توان برای صفحه ی اول سرصفحه یا پاصفحه متفاوت ایجاد کرد؟",
+        "selected": "Show Document Text",
+        "correct": "Different First Page"
+      },
+      {
+        "question": "برای شکستگی متن در اطراف یک تصویر از کدام گزینه استفاده می شود؟",
+        "selected": "Align",
+        "correct": "Wrap Text"
+      },
+      {
+        "question": "جهت درج هاشور و الگو روی پس زمینه از کدام گزینه استفاده میشود؟",
+        "selected": null,
+        "correct": "Pattern"
+      },
+      {
+        "question": "جهت ایجاد سند جدید در گزینه New کدام زیرگزینه را باید انتخاب کرد؟",
+        "selected": null,
+        "correct": "Blank Document"
+      }
+    ],
+    "date": "2026-12-29T18:23:41.464Z"
   }
 ]
