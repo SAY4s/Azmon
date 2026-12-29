@@ -2571,5 +2571,88 @@
       }
     ],
     "date": "2026-12-29T11:34:32.093Z"
+  },
+  {
+    "name": "محبوبه فلاح خرمرودی",
+    "nationalId": "5170027664",
+    "exam": "dip_graphics",
+    "score": 0,
+    "total": 14,
+    "percent": 0,
+    "wrong": 0,
+    "unanswered": 14,
+    "answers": [
+      {
+        "question": "حداقل اندازه‌ی کارت گرافیک مورد نیاز برای کارهای گرافیکی چقدر می‌باشد؟",
+        "selected": null,
+        "correct": "512 مگابایت"
+      },
+      {
+        "question": "با انتخاب کدام گزینه می‌توان شکل مستطیل را فقط به‌صورت مربع ترسیم کرد؟",
+        "selected": null,
+        "correct": "Square"
+      },
+      {
+        "question": "ابزار Interactive Blend Tool در نرم‌افزار کورل برای چه کاری استفاده می‌شود؟",
+        "selected": null,
+        "correct": "برای مخلوط کردن دو شی"
+      },
+      {
+        "question": "کدام ابزار برای حرکت دادن و جابه‌جا کردن قسمت انتخاب‌شده می‌باشد؟",
+        "selected": null,
+        "correct": "Move Tool"
+      },
+      {
+        "question": "با استفاده از کدام گزینه در پنجره‌ی Image Size می‌توان وضوح تصویر را تغییر داد؟",
+        "selected": null,
+        "correct": "Resolution"
+      },
+      {
+        "question": "ابعاد مجله و نشریه معمولاً در چه اندازه‌ای هستند؟",
+        "selected": null,
+        "correct": "رحلی"
+      },
+      {
+        "question": "پسوند فایل‌های کورل چه می‌باشد؟",
+        "selected": null,
+        "correct": "CDR"
+      },
+      {
+        "question": "در نرم‌افزار کورل برای ایجاد تصویربرداری به سبک خطوط هنری از کدام گزینه استفاده می‌شود؟",
+        "selected": null,
+        "correct": "Line Art"
+      },
+      {
+        "question": "در نرم‌افزار کورل کدام گزینه عمل تبدیل تصویر پیکسلی به برداری را سریع انجام می‌دهد؟",
+        "selected": null,
+        "correct": "Quick Trace"
+      },
+      {
+        "question": "انتخاب کدام گزینه لایه ماسک را روی تصویر اصلی اعمال می‌کند؟",
+        "selected": null,
+        "correct": "Apply Mask"
+      },
+      {
+        "question": "برای تبدیل اشکال توپر به گرافیک از کدام گزینه می‌توان استفاده کرد؟",
+        "selected": null,
+        "correct": "Fill Content"
+      },
+      {
+        "question": "برای تصحیح لبه‌های انتخاب‌شده کدام گزینه کاربرد دارد؟",
+        "selected": null,
+        "correct": "Refine Edge"
+      },
+      {
+        "question": "برای بستن تمامی فایل‌های باز شده در نرم‌افزار فتوشاپ از کدام کلید میان‌بر می‌توان استفاده کرد؟",
+        "selected": null,
+        "correct": "Alt + Ctrl + W"
+      },
+      {
+        "question": "برای تنظیم خودکار کنتراست از کدام دستور استفاده می‌شود؟",
+        "selected": null,
+        "correct": "Auto Contrast"
+      }
+    ],
+    "date": "2026-12-29T16:07:00.780Z"
   }
 ]
