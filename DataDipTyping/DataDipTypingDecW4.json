@@ -24400,5 +24400,88 @@
       }
     ],
     "date": "2026-12-29T17:11:02.216Z"
+  },
+  {
+    "name": "زهرا الیاسی",
+    "nationalId": "0314322019",
+    "exam": "dip_typing",
+    "score": 10,
+    "total": 14,
+    "percent": 71,
+    "wrong": 4,
+    "unanswered": 0,
+    "answers": [
+      {
+        "question": "با انتخاب کدام گزینه فقط صفحه ای که در آن هستید چاپ می شود؟",
+        "selected": "Print Current Page",
+        "correct": "Print Current Page"
+      },
+      {
+        "question": "کلید میانبر ۱.۵ برابر کردن فاصله ی بین خطوط پاراگراف چیست؟",
+        "selected": "Ctrl + 5",
+        "correct": "Ctrl + 5"
+      },
+      {
+        "question": "برای ایجاد پیوند بین فایلها و آدرسهای اینترنتی از کدام گزینه می توان استفاده نمود؟",
+        "selected": "Hyperlink",
+        "correct": "Hyperlink"
+      },
+      {
+        "question": "کدام گزینه یک سطر به بالای سطر انتخاب شده اضافه می کند",
+        "selected": "Insert Column to the Right",
+        "correct": "Insert Rows Above"
+      },
+      {
+        "question": "برای هم ارتفاع کردن ستونهای انتخاب شده جدول از کدام گزینه استفاده میشود؟",
+        "selected": "Distribute Columns",
+        "correct": "Distribute Columns"
+      },
+      {
+        "question": "کدام سبک زیر جز تقسیم بندی Style در Word به حساب می آید؟",
+        "selected": "گزینه 1 و 2 (Heading و Title)",
+        "correct": "گزینه 1 و 2 (Heading و Title)"
+      },
+      {
+        "question": "اگر در هنگام حذف یک سل در جدول بخواهیم سطر شامل شونده آن خانه را حذف کنیم چه گزینه ای باید انتخاب شود؟",
+        "selected": "Delete entire row",
+        "correct": "Delete entire row"
+      },
+      {
+        "question": "کدام گزینه برای نشانه گذاری یک سند به کار میرود؟",
+        "selected": "Bookmark",
+        "correct": "Bookmark"
+      },
+      {
+        "question": "با استفاده از کدام جلوه میتوان به متن انعکاس داد؟",
+        "selected": "Reflection",
+        "correct": "Reflection"
+      },
+      {
+        "question": "در نمای Print Layout. ........سند به همان صورتی که چاپ می شود به نمایش در می آید.",
+        "selected": "غلط",
+        "correct": "صحیح"
+      },
+      {
+        "question": "با استفاده از کدام قابلیت میتوان عبارتها را به صورت خلاصه تایپ کرد و تکمیل آن را به برنامه ی Word سپرد؟",
+        "selected": "Auto Format",
+        "correct": "Auto Correct"
+      },
+      {
+        "question": "از کدام گزینه برای باز کردن یک فایل از قبل ذخیره شده استفاده میشود؟",
+        "selected": "Open",
+        "correct": "Open"
+      },
+      {
+        "question": "در پنجره ی Font با انتخاب کدام گزینه حروف انگلیسی بزرگ نمایش داده میشوند و حرف اول از لحاظ گرافیکی بزرگتر میشود؟",
+        "selected": "Small Caps",
+        "correct": "Small Caps"
+      },
+      {
+        "question": "جهت تنظیم Tab از کدام گزینه می توان استفاده نمود؟",
+        "selected": "Leader",
+        "correct": "Set"
+      }
+    ],
+    "date": "2026-12-29T17:13:59.767Z"
   }
 ]
