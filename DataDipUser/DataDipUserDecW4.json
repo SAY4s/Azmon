@@ -14191,5 +14191,88 @@
       }
     ],
     "date": "2026-12-29T17:37:11.535Z"
+  },
+  {
+    "name": "بهنام خلیلی",
+    "nationalId": "4321500141",
+    "exam": "dip_user",
+    "score": 9,
+    "total": 14,
+    "percent": 64,
+    "wrong": 5,
+    "unanswered": 0,
+    "answers": [
+      {
+        "question": "نشانه و سمبلهای روی میزکار چه نام دارند؟",
+        "selected": "Icon",
+        "correct": "Icon"
+      },
+      {
+        "question": "وجود علامت پیکان کوچک کنار یک آیکن، نشانه چیست؟",
+        "selected": "آیکن میانبر",
+        "correct": "آیکن میانبر"
+      },
+      {
+        "question": "جهت حذف کاراکترهای قبل از مکان نما از کدام کلید استفاده میشود؟",
+        "selected": "Delete",
+        "correct": "Backspace"
+      },
+      {
+        "question": "کدام یک از ویروس های زیر با کپی زدن از خود تولیدمثل کرده و در سیستم پخش میشوند؟",
+        "selected": "Worm",
+        "correct": "Worm"
+      },
+      {
+        "question": "به دوبار سریع و پشت سرهم کلیک با دکمه سمت چپ ماوس، ........ میگویند",
+        "selected": "Double Click",
+        "correct": "Double Click"
+      },
+      {
+        "question": "کدام گزینه برای تنظیم تعداد پیکسل، جهت نمایش وضوح مانیتور است؟",
+        "selected": "Color depth",
+        "correct": "Resolution"
+      },
+      {
+        "question": "گزینه Open each folder in the same window در پنجره Folder Options چه عملی را انجام می دهد؟",
+        "selected": "هر پوشه را در پنجره جدید باز میکند",
+        "correct": "هر پوشه را در پنجره فعلی باز میکند"
+      },
+      {
+        "question": "گزینه Open each folder in the same window در پنجره Folder Options چه عملی را انجام می دهد؟",
+        "selected": "هر پوشه را در پنجره جدید باز میکند",
+        "correct": "هر پوشه را در پنجره فعلی باز میکند"
+      },
+      {
+        "question": "در پنجره ی Format کدام گزینه برای ایجاد برچسب درایو انتخاب می شود؟",
+        "selected": "Quick Format",
+        "correct": "Volume label"
+      },
+      {
+        "question": "در برنامه ی Player Media Windows کدام دکمه جهت فعال یا غیرفعال کردن حالت تکرار است؟",
+        "selected": "Repeat",
+        "correct": "Repeat"
+      },
+      {
+        "question": "کدام گزینه درباره Taskbar نادرست است؟",
+        "selected": "لیست برنامه های نصب شده روی ویندوز را نمایش میدهد",
+        "correct": "لیست برنامه های نصب شده روی ویندوز را نمایش میدهد"
+      },
+      {
+        "question": "کدام گزینه جهت بیشینه کردن پنجره ها است؟",
+        "selected": "Maximize",
+        "correct": "Maximize"
+      },
+      {
+        "question": "تمامی برنامه های قابل اجرا و نصب شده ی ویندوز و کاربر داخل کدام قسمت منوی Start است؟",
+        "selected": "All Programs",
+        "correct": "All Programs"
+      },
+      {
+        "question": "در زمان جستجو از کدام گزینه برای جستجوی فایلهایی که در یک بازهی زمانی معین تغییرداده شدهاند، استفاده میشود؟",
+        "selected": "Date Modified",
+        "correct": "Date Modified"
+      }
+    ],
+    "date": "2026-12-29T19:28:10.020Z"
   }
 ]
