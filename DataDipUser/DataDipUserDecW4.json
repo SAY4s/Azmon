@@ -14523,5 +14523,88 @@
       }
     ],
     "date": "2026-12-29T19:41:34.281Z"
+  },
+  {
+    "name": "بهنام خلیلی",
+    "nationalId": "4321500141",
+    "exam": "dip_user",
+    "score": 11,
+    "total": 14,
+    "percent": 79,
+    "wrong": 3,
+    "unanswered": 0,
+    "answers": [
+      {
+        "question": "کدام گزینه یکی از راه های تشخیص آلودگی سیستم است؟",
+        "selected": "همه موارد",
+        "correct": "همه موارد"
+      },
+      {
+        "question": "در زمان جستجو از کدام گزینه برای جستجوی فایلهایی که در یک بازهی زمانی معین تغییرداده شدهاند، استفاده میشود؟",
+        "selected": "Date Modified",
+        "correct": "Date Modified"
+      },
+      {
+        "question": "کدام نوار ابزار، امکان تغییر زبان را به کار میدهد؟",
+        "selected": "Language Bar",
+        "correct": "Language Bar"
+      },
+      {
+        "question": "کدام گزینه تصویر پسزمینه را میکشد تا کل میزکار را بپوشاند و کل تصویر دیده میشود؟",
+        "selected": "Stretch",
+        "correct": "Stretch"
+      },
+      {
+        "question": "در برنامه ی Notepad تیک داشتن کدام گزینه سبب می شود با رسیدن متن به انتهای پنجره متن از ناحیه مورد نظر شکسته شود و به خط بعد منتقل شود؟",
+        "selected": "Word Wrap",
+        "correct": "Word Wrap"
+      },
+      {
+        "question": "کدام گزینه برای حذف یک کار از صف چاپ به کار میرود؟",
+        "selected": "Cancel",
+        "correct": "Cancel"
+      },
+      {
+        "question": "کدام گزینه صحیح نیست؟",
+        "selected": "پس از تغییر تصویر کاربر،برای مشاهده آن باید رایانه را راه اندازی مجدد کنید",
+        "correct": "پس از تغییر تصویر کاربر،برای مشاهده آن باید رایانه را راه اندازی مجدد کنید"
+      },
+      {
+        "question": "کدام دستور در Run برای اجرای ماشین حساب استفاده می شود؟",
+        "selected": "Calculator",
+        "correct": "Calc"
+      },
+      {
+        "question": "جهت پاکسازی دیسک و حذف فایل های اضافی و موقت از کدام گزینه استفاده می شود؟",
+        "selected": "Disk cleanup",
+        "correct": "Disk cleanup"
+      },
+      {
+        "question": "کدام گزینه جز دستگاه های قابل حمل محسوب نمیشود؟",
+        "selected": "دیسک منطقی",
+        "correct": "دیسک منطقی"
+      },
+      {
+        "question": "کدام گزینه جهت تنظیم محافظ صفحه نمایش کاربرد دارد؟",
+        "selected": "Desktop Background",
+        "correct": "Screen Saver"
+      },
+      {
+        "question": "کلید میان بر برای چاپ یک فایل چیست؟",
+        "selected": "Ctrl+ P",
+        "correct": "Ctrl+ P"
+      },
+      {
+        "question": "نشانه و سمبلهای روی میزکار چه نام دارند؟",
+        "selected": "Icon",
+        "correct": "Icon"
+      },
+      {
+        "question": "کدام گزینه به پوشه نامه های فرستاده شده اشاره دارد؟",
+        "selected": "Inbox",
+        "correct": "Sent"
+      }
+    ],
+    "date": "2026-12-29T19:46:53.102Z"
   }
 ]
