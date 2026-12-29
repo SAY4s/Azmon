@@ -2654,5 +2654,88 @@
       }
     ],
     "date": "2026-12-29T16:07:00.780Z"
+  },
+  {
+    "name": "امیرحسین امامقلی",
+    "nationalId": "4311596911",
+    "exam": "dip_graphics",
+    "score": 0,
+    "total": 14,
+    "percent": 0,
+    "wrong": 0,
+    "unanswered": 14,
+    "answers": [
+      {
+        "question": "برای ترسیم بیضی از کدام ابزار می‌توان استفاده کرد؟",
+        "selected": null,
+        "correct": "Ellipse"
+      },
+      {
+        "question": "برای بازگرداندن آخرین انتخاب‌های خارج‌شده از حالت انتخاب، کدام دستور کاربرد دارد؟",
+        "selected": null,
+        "correct": "Reselect"
+      },
+      {
+        "question": "با استفاده از کدام ابزار می‌توان الگوهای از پیش طراحی‌شده را روی یک تصویر مانند یک مُهر انداخت؟",
+        "selected": null,
+        "correct": "Pattern Stamp"
+      },
+      {
+        "question": "برای ادغام لایه‌های نمایش داده‌شده از کدام گزینه استفاده می‌شود؟",
+        "selected": null,
+        "correct": "Merge Visible"
+      },
+      {
+        "question": "برای تعیین اندازه‌ی بین دو نقطه و نمایش آن روی صفحه در کورل از کدام گزینه استفاده می‌شود؟",
+        "selected": null,
+        "correct": "Dimension Tool"
+      },
+      {
+        "question": "کدام ابزار به ابزار ترمیم معروف است؟",
+        "selected": null,
+        "correct": "Healing Brush"
+      },
+      {
+        "question": "تعریف تیتر چیست؟",
+        "selected": null,
+        "correct": "هدایت‌کننده یا نشان‌دهنده‌ی ادامه‌ی مطلب ارائه‌شده در مجله یا کتاب"
+      },
+      {
+        "question": "برای استوانه‌ای کردن تصویر در کورل از کدام گزینه استفاده می‌شود؟",
+        "selected": null,
+        "correct": "Cylinder"
+      },
+      {
+        "question": "برای نمایش تمام صفحه بدون منو نرم‌افزار فتوشاپ از کدام گزینه استفاده می‌شود؟",
+        "selected": null,
+        "correct": "Full Screen Mode"
+      },
+      {
+        "question": "برای معکوس کردن فضای انتخاب از کدام گزینه استفاده می‌کنند؟",
+        "selected": null,
+        "correct": "Inverse"
+      },
+      {
+        "question": "پسوند فایل‌های کورل چه می‌باشد؟",
+        "selected": null,
+        "correct": "CDR"
+      },
+      {
+        "question": "در هنگام کار با ابزارهای انتخاب، فعال کردن کدام گزینه سبب می‌شود انتخاب‌های جدید از محدوده انتخاب‌های قبلی کم شود؟",
+        "selected": null,
+        "correct": "Subtract from Selection"
+      },
+      {
+        "question": "جهت مدیریت و سازمان‌دهی فرمت‌های مختلف تصویر، کدام نرم‌افزار مناسب است؟",
+        "selected": null,
+        "correct": "ACDSee"
+      },
+      {
+        "question": "برای کپی کردن قسمت انتخاب‌شده در هنگام استفاده از ابزار Move کدام کلید را باید نگه داشت؟",
+        "selected": null,
+        "correct": "Alt"
+      }
+    ],
+    "date": "2026-12-29T18:23:27.247Z"
   }
 ]
