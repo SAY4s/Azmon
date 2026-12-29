@@ -21080,5 +21080,88 @@
       }
     ],
     "date": "2026-12-29T12:37:55.242Z"
+  },
+  {
+    "name": "مهدی خشکبارفروشها",
+    "nationalId": "4320794567",
+    "exam": "dip_typing",
+    "score": 9,
+    "total": 14,
+    "percent": 64,
+    "wrong": 5,
+    "unanswered": 0,
+    "answers": [
+      {
+        "question": "برای رمزگذاری فایل در هنگام ذخیره سازی کدام گزینه باید انتخاب شود؟",
+        "selected": "Security Options",
+        "correct": "General Option"
+      },
+      {
+        "question": "برای ایجاد سبک از کدام گزینه باید استفاده کرد؟",
+        "selected": "Style",
+        "correct": "Style"
+      },
+      {
+        "question": "برای تعیین فاصله ی معمولی بین خطوط از کدام گزینه استفاده میشود؟",
+        "selected": "Multiple",
+        "correct": "Single"
+      },
+      {
+        "question": "با استفاده از کدام گزینه میتوان عمل جایگزینی را به صورت یکجا بر روی کلیه ی كلمات متن انجام داد؟",
+        "selected": "Find All",
+        "correct": "Replace All"
+      },
+      {
+        "question": "جهت تنظیم Tab از کدام گزینه می توان استفاده نمود؟",
+        "selected": "Set",
+        "correct": "Set"
+      },
+      {
+        "question": "با کلیک بر روی کدام ابزار متن به صورت اندیس بالا نوشته میشود؟",
+        "selected": "Superscript",
+        "correct": "Superscript"
+      },
+      {
+        "question": "کدام دستور ستونها را حذف می کند؟",
+        "selected": "Delete Columns",
+        "correct": "Delete Columns"
+      },
+      {
+        "question": "کدام گزینه یک سطر به بالای سطر انتخاب شده اضافه می کند",
+        "selected": "Insert Rows Above",
+        "correct": "Insert Rows Above"
+      },
+      {
+        "question": "برای چاپ رکورد جاری در یک ترکیب پستی کدام گزینه انتخاب می شود؟",
+        "selected": "Current Record",
+        "correct": "Current Record"
+      },
+      {
+        "question": "کدام گزینه برای ایجاد سبکهای عنوان استفاده می شود ؟",
+        "selected": "Title",
+        "correct": "Title"
+      },
+      {
+        "question": "از کدام گزینه برای تعیین نحوه ی نمایش و قالب بندی شماره ها استفاده میشود؟",
+        "selected": "Bullets",
+        "correct": "Number Format"
+      },
+      {
+        "question": "کدام گزینه جهت درج پاصفحه میباشد؟",
+        "selected": "Footer",
+        "correct": "Footer"
+      },
+      {
+        "question": "برای اعمال تورفتگی به سطرهای دوم به بعد یک پاراگراف کدام گزینه مناسب است؟",
+        "selected": "First Line Indent",
+        "correct": "Hanging Indent"
+      },
+      {
+        "question": "با انتخاب کدام گزینه میتوان متن را به صورت اندیس پایین نمایش داد؟",
+        "selected": "Subscript",
+        "correct": "Subscript"
+      }
+    ],
+    "date": "2026-12-29T12:46:29.632Z"
   }
 ]
