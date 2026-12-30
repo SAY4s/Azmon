@@ -26309,5 +26309,88 @@
       }
     ],
     "date": "2026-12-30T03:33:58.436Z"
+  },
+  {
+    "name": "زهرا الیاسی",
+    "nationalId": "0314322019",
+    "exam": "dip_typing",
+    "score": 8,
+    "total": 14,
+    "percent": 57,
+    "wrong": 6,
+    "unanswered": 0,
+    "answers": [
+      {
+        "question": "کدام نوع تب ، تب میله ای نام دارد؟",
+        "selected": "Bar",
+        "correct": "Bar"
+      },
+      {
+        "question": "برای تغییر وضعیت تایپ به حالت فارسی راست به چپ از کدام کلید استفاده میشود؟",
+        "selected": "Alt + Shift",
+        "correct": "Ctrl + Shift راست"
+      },
+      {
+        "question": "انتخاب کدام گزینه سبب نادیده گرفتن خطاهای یک کلمه در سند می شود؟",
+        "selected": "Change",
+        "correct": "Ignore All"
+      },
+      {
+        "question": "برای تغییر رنگ پس زمینه ی خانه های جدول از کدام گزینه استفاده میشود؟",
+        "selected": "Pattern",
+        "correct": "Shading"
+      },
+      {
+        "question": "در کدام زبانه گزینه های مربوط به درج منابع و فهرست قرار دارد؟",
+        "selected": "Insert",
+        "correct": "References"
+      },
+      {
+        "question": "پسوند فایلهای الگو در نرم افزار Word2019 چیست؟",
+        "selected": "Docx",
+        "correct": "Dotx"
+      },
+      {
+        "question": "جهت پاکسازی دیسک و حذف فایلهای اضافی و موقت از کدام گزینه استفاده میشود؟",
+        "selected": "Disk Cleanup",
+        "correct": "Disk Cleanup"
+      },
+      {
+        "question": "برای درج سطر یا سطرها در پایین سطر جاری کدام گزینه کاربرد دارد؟",
+        "selected": "Insert Rows Below",
+        "correct": "Insert Rows Below"
+      },
+      {
+        "question": "کلید میان بر مخفی کردن نوار ریبون Ribbon کدام گزینه است؟",
+        "selected": "Alt+F1",
+        "correct": "CTRL+F1"
+      },
+      {
+        "question": "با فشردن کدام دکمه میتوان به ابتدای سطر جاری منتقل شد؟",
+        "selected": "Home",
+        "correct": "Home"
+      },
+      {
+        "question": "برای شکستگی متن در اطراف یک تصویر از کدام گزینه استفاده می شود؟",
+        "selected": "Wrap Text",
+        "correct": "Wrap Text"
+      },
+      {
+        "question": "کدام گزینه جهت چرخش اشکال کاربرد دارد؟",
+        "selected": "Rotate",
+        "correct": "Rotate"
+      },
+      {
+        "question": "برای فقط خواندنی کردن یک فایل از کدام گزینه استفاده می شود؟",
+        "selected": "Read Only",
+        "correct": "Read Only"
+      },
+      {
+        "question": "با فشردن کدام کلید محتویات جدول پاک میشود؟",
+        "selected": "Delete",
+        "correct": "Delete"
+      }
+    ],
+    "date": "2026-12-30T03:36:01.511Z"
   }
 ]
