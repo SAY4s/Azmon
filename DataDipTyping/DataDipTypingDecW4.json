@@ -247,5 +247,88 @@
       }
     ],
     "date": "2026-12-30T06:37:09.481Z"
+  },
+  {
+    "name": "شیدا سبحانی",
+    "nationalId": "4311885431",
+    "exam": "dip_typing",
+    "score": 11,
+    "total": 14,
+    "percent": 79,
+    "wrong": 3,
+    "unanswered": 0,
+    "answers": [
+      {
+        "question": "با فشردن کدام دکمه میتوان به ابتدای سطر جاری منتقل شد؟",
+        "selected": "Home",
+        "correct": "Home"
+      },
+      {
+        "question": "کدام گزینه سبب میشود تا یک خانه به جدول اضافه شود و بقیه ی خانه ها به پایین حرکت کنند؟",
+        "selected": "Shift Cells Up",
+        "correct": "Shift Cells Down"
+      },
+      {
+        "question": "فرمان CutPaste برای ............کاربرد دارد.",
+        "selected": "انتقال فایل",
+        "correct": "انتقال فایل"
+      },
+      {
+        "question": "برای قرار دادن شماره صفحه در حاشیه های کاغذ یا اطراف آن کدام گزینه کاربرد دارد؟",
+        "selected": "Page Margins",
+        "correct": "Page Margins"
+      },
+      {
+        "question": "با انتخاب کدام گزینه فقط صفحه ای که در آن هستید چاپ می شود؟",
+        "selected": "Print Current Page",
+        "correct": "Print Current Page"
+      },
+      {
+        "question": "با استفاده از کدام قابلیت میتوان عبارتها را به صورت خلاصه تایپ کرد و تکمیل آن را به برنامه ی Word سپرد؟",
+        "selected": "Auto Text",
+        "correct": "Auto Correct"
+      },
+      {
+        "question": "برای ایجاد کادر دور صفحه کدام تب از پنجره Border And Shading را انتخاب می کنیم ؟",
+        "selected": "Page Border",
+        "correct": "Page Border"
+      },
+      {
+        "question": "با نگه داشتن کدام کلید و دابل کلیک کردن در خانه خالی کل جدول انتخاب می شود؟",
+        "selected": "Alt",
+        "correct": "Alt"
+      },
+      {
+        "question": "کدام گزینه یک سطر به بالای سطر انتخاب شده اضافه می کند",
+        "selected": "Insert Rows Below",
+        "correct": "Insert Rows Above"
+      },
+      {
+        "question": "در کدام زبانه گزینه های مربوط به درج منابع و فهرست قرار دارد؟",
+        "selected": "References",
+        "correct": "References"
+      },
+      {
+        "question": "برای لغو آخرین عمل از کدام فرمان استفاده میکنیم؟",
+        "selected": "Undo",
+        "correct": "Undo"
+      },
+      {
+        "question": "از کدام گزینه برای تعیین نحوه ی نمایش و قالب بندی شماره ها استفاده میشود؟",
+        "selected": "Number Format",
+        "correct": "Number Format"
+      },
+      {
+        "question": "در کادر محاوره ای Border and Shading چه عملی را نمی توان انجام داد؟",
+        "selected": "تعیین رنگ متن داخل جدول",
+        "correct": "تعیین رنگ متن داخل جدول"
+      },
+      {
+        "question": "منظور از خط راهنما چیست؟",
+        "selected": "Leader",
+        "correct": "Leader"
+      }
+    ],
+    "date": "2026-12-30T17:10:27.044Z"
   }
 ]
