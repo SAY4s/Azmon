@@ -14689,5 +14689,88 @@
       }
     ],
     "date": "2026-12-30T10:18:25.931Z"
+  },
+  {
+    "name": "فاطمه ماشاءاله",
+    "nationalId": "0481598049",
+    "exam": "dip_user",
+    "score": 8,
+    "total": 14,
+    "percent": 57,
+    "wrong": 6,
+    "unanswered": 0,
+    "answers": [
+      {
+        "question": "کدام گزینه درباره Taskbar نادرست است؟",
+        "selected": "لیست برنامه های نصب شده روی ویندوز را نمایش میدهد",
+        "correct": "لیست برنامه های نصب شده روی ویندوز را نمایش میدهد"
+      },
+      {
+        "question": "جایگاه ذخیره سازی اطلاعات حذف شده به طور موقت، در کدام قسمت است؟",
+        "selected": "Recycle Bin",
+        "correct": "Recycle Bin"
+      },
+      {
+        "question": "کدام گزینه پنجره ها را به صورت افقی یا کاشی افقی مرتب می کند؟",
+        "selected": "Show Windows Side by Side",
+        "correct": "Show Windows Stacked"
+      },
+      {
+        "question": "کدام گزینه آیکن ها را بصورت لیست همراه با جزئیات نمایش می دهد؟",
+        "selected": "Details",
+        "correct": "Details"
+      },
+      {
+        "question": "کدام گزینه جهت نمایش دائمی تذکرهای برنامه ی فعال در سینی نوار وظیفه می باشد؟",
+        "selected": "Only show notifications",
+        "correct": "Show icon and notification"
+      },
+      {
+        "question": "مسیر پیش فرض ذخیره سازی فایل ها در اکثر نرم افزارها کدام گزینه می باشد؟",
+        "selected": "Documents",
+        "correct": "Documents"
+      },
+      {
+        "question": "کلید میان بر برای چاپ یک فایل چیست؟",
+        "selected": "Ctrl+ P",
+        "correct": "Ctrl+ P"
+      },
+      {
+        "question": "عمل کشیدن و رها کردن یک آیکن با ماوس چه نام دارد؟",
+        "selected": "Double-Click",
+        "correct": "Drag& Drop"
+      },
+      {
+        "question": "کاربرد برنامه Sound Recorder چیست؟",
+        "selected": "ضبط صدا",
+        "correct": "ضبط صدا"
+      },
+      {
+        "question": "زمان انتظار سیستم بر حسب دقیقه در کدام قسمت محافظ صفحه نمایش تنظیم می شود؟",
+        "selected": "Wait",
+        "correct": "Wait"
+      },
+      {
+        "question": "کدام گزینه باعث ادامه عملیات چاپ از نقطه توقف میشود؟",
+        "selected": "Cancel",
+        "correct": "Resume"
+      },
+      {
+        "question": "کدام گزینه برای نمایش ابزارک های ویندوز کاربرد دارد؟",
+        "selected": "Personalize",
+        "correct": "Show Desktop gadgets"
+      },
+      {
+        "question": "کدام برنامه مخرب نیاز به برنامه ی میزبان ندارد و بدون استفاده از یک برنامه ی حامل به تمامی سطوح سیستم رایانه ای خزیده و نفوذ میکنند؟",
+        "selected": "Virus",
+        "correct": "Worm"
+      },
+      {
+        "question": "کدام گزینه جهت فشرده سازی اطلاعات کاربرد دارد؟",
+        "selected": "Compressed Folder",
+        "correct": "Compressed Folder"
+      }
+    ],
+    "date": "2026-12-30T10:21:16.735Z"
   }
 ]
