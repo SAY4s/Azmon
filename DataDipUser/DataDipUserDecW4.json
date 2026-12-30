@@ -15187,5 +15187,88 @@
       }
     ],
     "date": "2026-12-30T16:37:42.146Z"
+  },
+  {
+    "name": "هادی داودی",
+    "nationalId": "0053414209",
+    "exam": "dip_user",
+    "score": 6,
+    "total": 14,
+    "percent": 43,
+    "wrong": 8,
+    "unanswered": 0,
+    "answers": [
+      {
+        "question": "کدام یک از پسوندهای زیر جهت فایل های اجرایی می باشد؟",
+        "selected": ".jpg",
+        "correct": ".exe"
+      },
+      {
+        "question": "کدام گزینه کادر محاورهی وضعیت اتصال سرعت نقل و انتقال داده ها را نمایش میدهد؟",
+        "selected": "Duration",
+        "correct": "Speed"
+      },
+      {
+        "question": "کدام یک از موارد زیر برای نام یک پوشه مجاز است؟",
+        "selected": "pbn.exe",
+        "correct": "pbn.exe"
+      },
+      {
+        "question": "کدام کلید روی Case جهت راه اندازی دوباره رایانه میباشد؟",
+        "selected": "Reset",
+        "correct": "Reset"
+      },
+      {
+        "question": "دستور پاک سازی صفحه ورودی Dos چیست؟",
+        "selected": "DIR",
+        "correct": "CLS"
+      },
+      {
+        "question": "کدام گزینه درباره Taskbar نادرست است؟",
+        "selected": "برنامه های در حال اجرا را نمایش میدهد",
+        "correct": "لیست برنامه های نصب شده روی ویندوز را نمایش میدهد"
+      },
+      {
+        "question": "در برنامه نقاشی، کلید میان بر جهت بازکردن فایل های دیگر کدام گزینه است؟",
+        "selected": "Ctrl+N",
+        "correct": "Ctrl+O"
+      },
+      {
+        "question": "وجود علامت پیکان کوچک کنار یک آیکن، نشانه چیست؟",
+        "selected": "آیکن میانبر",
+        "correct": "آیکن میانبر"
+      },
+      {
+        "question": "کدام کلید میان بر برای دوباره باز شدن سایت مورد استفاده قرار می گیرد؟",
+        "selected": "Ctrl+F5",
+        "correct": "F5"
+      },
+      {
+        "question": "در یک ریزپردازنده کدام واحد کنترل کلیه ی عملیات سیستم رایانه ای را بر عهده دارد؟",
+        "selected": "CU",
+        "correct": "CU"
+      },
+      {
+        "question": "کدام گزینه جهت نمایش دائمی تذکرهای برنامه ی فعال در سینی نوار وظیفه می باشد؟",
+        "selected": "Show icon and notification",
+        "correct": "Show icon and notification"
+      },
+      {
+        "question": "کلید میانبر برای نمایش پنجره Help and support چیست؟",
+        "selected": "F5",
+        "correct": "F1"
+      },
+      {
+        "question": "کدام نوار ابزار، امکان تغییر زبان را به کار میدهد؟",
+        "selected": "Language Bar",
+        "correct": "Language Bar"
+      },
+      {
+        "question": "کلید میان بر برای ذخیره سازی یک سند کدام گزینه می باشد؟",
+        "selected": "Ctrl+N",
+        "correct": "Ctrl+S"
+      }
+    ],
+    "date": "2026-12-30T16:42:10.251Z"
   }
 ]
