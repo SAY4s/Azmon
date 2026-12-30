@@ -330,5 +330,88 @@
       }
     ],
     "date": "2026-12-30T17:10:27.044Z"
+  },
+  {
+    "name": "شیدا سبحانی",
+    "nationalId": "4311885431",
+    "exam": "dip_typing",
+    "score": 11,
+    "total": 14,
+    "percent": 79,
+    "wrong": 3,
+    "unanswered": 0,
+    "answers": [
+      {
+        "question": "کدام گزینه جهت کاغذ را عمودی و ایستاده تنظیم می کند؟",
+        "selected": "Landscape",
+        "correct": "Portrait"
+      },
+      {
+        "question": "برای چسباندن همه اطلاعات موجود در حافظه موقت به نقطه ی جاری از کدام گزینه میتوان استفاده کرد؟",
+        "selected": "Paste Special",
+        "correct": "Paste All"
+      },
+      {
+        "question": "برای ذخیره یک فایل با نام دیگر و یا در مسیر دیگر کدام گزینه مناسب است؟",
+        "selected": "Save As",
+        "correct": "Save As"
+      },
+      {
+        "question": "کلید میان بر جهت وسط چین کردن پاراگراف کدام گزینه است؟",
+        "selected": "Ctrl+E",
+        "correct": "Ctrl+E"
+      },
+      {
+        "question": "کدام دستور برای تقسیم کردن یک سلول به چند سلول مناسب است؟",
+        "selected": "دستور Split Cells",
+        "correct": "دستور Split Cells"
+      },
+      {
+        "question": "کدام گزینه جهت درج پاصفحه میباشد؟",
+        "selected": "Footer",
+        "correct": "Footer"
+      },
+      {
+        "question": "با استفاده از کدام گزینه می توان سطری را که مکان نما در آن قرار دارد انتخاب نمود؟",
+        "selected": "Select Column",
+        "correct": "Select Row"
+      },
+      {
+        "question": "برای درج یا افزودن یک یا چند سلول به سلولهای جدول از کدام گزینه استفاده می شود؟",
+        "selected": "Insert Cells",
+        "correct": "Insert Cells"
+      },
+      {
+        "question": "کاربرد گزینه ی Check Grammar در پنجره ی Spelling & Grammar چیست؟",
+        "selected": "چک کردن لغتها از نظر غلط دستوری",
+        "correct": "چک کردن لغتها از نظر غلط دستوری"
+      },
+      {
+        "question": "با فشردن کدام دکمه مکان نما به انتهای سطر منتقل میشود؟",
+        "selected": "End",
+        "correct": "End"
+      },
+      {
+        "question": "برای تغییر متن Word Art کدام گزینه صحیح است؟",
+        "selected": "کلیک راست روی متن -- Edit Text",
+        "correct": "کلیک راست روی متن -- Edit Text"
+      },
+      {
+        "question": "در کدام زبانه گزینه های مربوط به درج منابع و فهرست قرار دارد؟",
+        "selected": "References",
+        "correct": "References"
+      },
+      {
+        "question": "کلید میانبر ۱.۵ برابر کردن فاصله ی بین خطوط پاراگراف چیست؟",
+        "selected": "Ctrl + 5",
+        "correct": "Ctrl + 5"
+      },
+      {
+        "question": "برای تغییر یک تصویر در ابزار Picture از کدام گزینه ی منوی کلیک راست باید استفاده کرد؟",
+        "selected": "Change Picture",
+        "correct": "Change Picture"
+      }
+    ],
+    "date": "2026-12-30T17:22:19.375Z"
   }
 ]
